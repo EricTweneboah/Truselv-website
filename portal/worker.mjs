@@ -208,23 +208,24 @@ async function api(request,env,url){
  if(url.pathname==='/api/invitations/resend'&&request.method==='POST'){permitted(user,manage);const v=await input(request),f=scope(user,v.facilityId),email=text(v.email,254)?.toLowerCase();if(!f||!email)return fail('Choose an authorised email.',400);const facility=await env.DB.prepare('SELECT name FROM facilities WHERE id=? AND status=\'active\'').bind(f).first(),invited=await env.DB.prepare('SELECT id,email,role FROM facility_users WHERE facility_id=? AND email=? AND active=1').bind(f,email).first();if(!facility||!invited)return fail('This email does not have active portal access.',404);if(!await sendInvitation(env,{email:invited.email,facilityName:facility.name,role:invited.role,userId:invited.id,attemptId:id()}))return fail('The invitation email could not be accepted. Check the Resend sender configuration.',502);await audit(env,user,'user.invitation_resent','user',invited.id,{email});return json({email,portalUrl:`https://${env.PORTAL_HOST}`});}
  return fail('Not found.',404);
 }
+const familyAssistanceCapabilities=new Set(['familyLiveView','familyLiveAssist']);
 const tileCapabilityCatalog={
-  chatroom:['textChat','voiceConversation'],
+  chatroom:['textChat','voiceConversation','familyLiveView','familyLiveAssist'],
   'conversation-starters':['conversationPrompts'],
-  communication:['yesNoPrompts','signLanguage'],
+  communication:['yesNoPrompts','signLanguage','familyLiveView'],
   caregiver:['aboutMe','whatMatters','careNotes'],
-  faith:['books','audio'],
-  health:['exerciseVideos','relaxation'],
-  games:['cognitiveActivities'],
-  radio:['liveRadio'],
-  'live-tv':['liveChannels'],
-  youtube:['videoLibrary'],
-  music:['streamingMusic'],
-  books:['readingLibrary'],
-  podcasts:['podcastLibrary'],
-  moments:['familyInvitations','mediaSharing','voiceCalling','videoCalling'],
-  places:['placesLibrary'],
-  'british-sign-language':['signDictionary'],
+  faith:['books','audio','familyLiveView'],
+  health:['exerciseVideos','relaxation','familyLiveView','familyLiveAssist'],
+  games:['cognitiveActivities','familyLiveView','familyLiveAssist'],
+  radio:['liveRadio','familyLiveView'],
+  'live-tv':['liveChannels','familyLiveView'],
+  youtube:['videoLibrary','familyLiveView'],
+  music:['streamingMusic','familyLiveView'],
+  books:['readingLibrary','familyLiveView'],
+  podcasts:['podcastLibrary','familyLiveView'],
+  moments:['familyInvitations','mediaSharing','voiceCalling','videoCalling','familyLiveView'],
+  places:['placesLibrary','familyLiveView'],
+  'british-sign-language':['signDictionary','familyLiveView'],
   browser:['approvedWebsites'],
 };
 
@@ -235,7 +236,9 @@ function normalisedTiles(value){
     const label=text(candidate.label,40);
     const rawCapabilities=object(candidate.capabilities);
     const capabilities=Object.fromEntries((tileCapabilityCatalog[feature]||[]).map(capability=>[
-      capability,rawCapabilities[capability]!==false,
+      capability,familyAssistanceCapabilities.has(capability)
+        ? rawCapabilities[capability]===true
+        : rawCapabilities[capability]!==false,
     ]));
     return [feature,{visible:candidate.visible!==false,...(label?{label}:{}),capabilities}];
   }));
@@ -244,7 +247,7 @@ function normalisedTiles(value){
 const defaultOrganisationConfigV1=defaultOrganisationConfig;
 defaultOrganisationConfig=function(d){
   const config=defaultOrganisationConfigV1(d);
-  return {...config,schemaVersion:2,tiles:normalisedTiles({})};
+  return {...config,schemaVersion:3,tiles:normalisedTiles({})};
 };
 
 const validatedOrganisationConfigV1=validatedOrganisationConfig;
@@ -252,7 +255,7 @@ validatedOrganisationConfig=function(value,facility){
   const legacy=validatedOrganisationConfigV1(value,facility);
   const tiles=normalisedTiles(value?.tiles);
   const homeTiles=legacy.homeTiles.filter(feature=>tiles[feature]?.visible!==false);
-  return {...legacy,schemaVersion:2,homeTiles,tiles};
+  return {...legacy,schemaVersion:3,homeTiles,tiles};
 };
 
 export default {async fetch(request,env){const url=new URL(request.url),deviceHost=env.DEVICE_HOST||'device-api.truselv.co.uk';if(url.hostname===deviceHost&&!url.pathname.startsWith('/api/device/'))return fail('Not found.',404);if(url.pathname.startsWith('/api/')){try{if(!['GET','POST'].includes(request.method))return fail('Method not allowed.',405);if(request.method==='POST'&&!url.pathname.startsWith('/api/device/'))sameOrigin(request);return await api(request,env,url);}catch(e){return fail(e.message||'The request could not be completed.',e.status||500);}}return env.ASSETS.fetch(request);}};
