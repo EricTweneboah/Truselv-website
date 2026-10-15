@@ -5,7 +5,7 @@ const fail=(error,status=400)=>json({error},status), id=()=>crypto.randomUUID(),
 const roles=['truselv_admin','facility_admin','facility_head','activities_lead','viewer','ward_analytics'];
 const ticketCategories=['device','login-access','licence','app-feature','connectivity','resident-records','billing','training','other'];
 const ticketStatuses=['new','open','waiting','resolved','closed'],ticketPriorities=['low','normal','high','urgent'];
-const manage=r=>['truselv_admin','facility_admin'].includes(r),facilityStructure=r=>['facility_admin','facility_head'].includes(r),residents=r=>['truselv_admin','facility_admin','facility_head','activities_lead'].includes(r);
+const manage=r=>['truselv_admin','facility_admin'].includes(r),facilityStructure=r=>['truselv_admin','facility_admin','facility_head'].includes(r),residents=r=>['truselv_admin','facility_admin','facility_head','activities_lead'].includes(r);
 const outcomeTags=['enjoyment','social_connection','communication','cognitive_stimulation','physical_movement','relaxation','independence_choice'];
 const wellbeingChanges=['improved','unchanged','declined','not_observed'];
 const text=(v,max)=>typeof v==='string'&&v.trim()&&v.trim().length<=max?v.trim():null;
