@@ -170,14 +170,43 @@ const facilitiesDirectoryView=facilities;
 facilities=async()=>{await facilitiesDirectoryView();enhanceServerDirectory('facilities',apiPagination.get('facilities'),facilities,{label:'organisations'})};
 views.facilities=facilities;
 
+const globalAdminViews=new Set(['overview','facilities','licences','sales','resources','marketing','support']);
+const facilityViews=new Set(['analytics','residents','wards','devices','configuration','content','team','audit','platform-controls']);
+const platformControlsNavigation=document.querySelector('[data-view="platform-controls"]'),organisationNavigation=document.querySelector('[data-facility-view]'),configurationNavigation=document.querySelector('[data-view="configuration"]');
+if(platformControlsNavigation&&organisationNavigation){platformControlsNavigation.dataset.facilityView='';configurationNavigation?configurationNavigation.before(platformControlsNavigation):organisationNavigation.append(platformControlsNavigation);}
+function setSelectedSidebarView(view){const sidebarView=view==='facility-overview'?'overview':view==='facility-licences'?'licences':view;document.querySelectorAll('[data-view]').forEach(button=>button.removeAttribute('aria-current'));document.querySelector(`[data-view="${CSS.escape(sidebarView)}"]`)?.setAttribute('aria-current','page');}
+function clearFacilityContext(){facilityId=null;selectedFacilityName=null;sessionStorage.removeItem('tess-selected-facility');}
+async function navigatePortal(view,{facilityId:nextFacilityId,facilityName,replace=false,fromHistory=false}={}){
+ if(nextFacilityId){facilityId=nextFacilityId;selectedFacilityName=facilityName?.trim()||selectedFacilityName;sessionStorage.setItem('tess-selected-facility',JSON.stringify({id:facilityId,name:selectedFacilityName}));}
+ if(me?.role==='truselv_admin'&&globalAdminViews.has(view)&&!nextFacilityId)clearFacilityContext();
+ nav();
+ facilityContext.onclick=selectedFacilityName?()=>navigatePortal('facility-overview',{facilityId,facilityName:selectedFacilityName}).catch(showError):null;
+ setSelectedSidebarView(view);
+ if(!fromHistory){const route=view==='facility-overview'?'overview':view,queryValue=facilityId?`?facility=${encodeURIComponent(facilityId)}`:'';history[replace?'replaceState':'pushState']({view:route,facilityId},'',`#${encodeURIComponent(route)}${queryValue}`);}
+ if(me?.role==='truselv_admin'&&facilityViews.has(view)&&!selectedFacilityName){app.innerHTML='<p class="eyebrow">TruSelv administration</p><h1>Choose an organisation first</h1><p>This page applies to one organisation. Choose an organisation before continuing.</p><button class="primary" id="choose-organisation" type="button">Choose organisation</button>';document.querySelector('#choose-organisation').onclick=()=>navigatePortal('overview').catch(showError);return;}
+ setPortalLoading(view==='facility-overview'?selectedFacilityName||'organisation':document.querySelector(`[data-view="${CSS.escape(view)}"]`)?.textContent.trim()||'workspace');
+ if(view==='facility-overview')return facilityOverview();
+ if(view==='facility-licences')return licences('facility');
+ return views[view]();
+}
+openFacility=(id,name)=>navigatePortal('facility-overview',{facilityId:id,facilityName:name}).catch(showError);
+const facilityOverviewScreen=facilityOverview;
+facilityOverview=async()=>{await facilityOverviewScreen();document.querySelector('#back-portfolio')?.addEventListener('click',()=>navigatePortal('overview').catch(showError));document.querySelectorAll('[data-workspace-view]').forEach(button=>button.onclick=()=>navigatePortal(button.dataset.workspaceView).catch(showError));};
+views.overview=overview;
+document.querySelectorAll('[data-view]').forEach(button=>button.onclick=()=>navigatePortal(button.dataset.view).catch(showError));
 async function restorePortalRoute(){
  if(!location.hash||!me)return;
  const match=/^#([^?]+)(?:\?facility=([^&]+))?/.exec(location.hash);if(!match)return;
- const view=decodeURIComponent(match[1]),routeFacility=match[2]?decodeURIComponent(match[2]):null,stored=JSON.parse(sessionStorage.getItem('tess-selected-facility')||'null');
- if(routeFacility&&stored?.id===routeFacility){facilityId=stored.id;selectedFacilityName=stored.name;nav();}
- const button=[...document.querySelectorAll(`#sidebar [data-view="${CSS.escape(view)}"]`)].find(item=>!item.hidden&&!item.closest('[hidden]'));
- if(!button||!views[view])return;
- document.querySelectorAll('[data-view]').forEach(item=>item.removeAttribute('aria-current'));button.setAttribute('aria-current','page');setPortalLoading(button.textContent.trim());await views[view]();
+ let view=decodeURIComponent(match[1]),routeFacility=match[2]?decodeURIComponent(match[2]):null,facilityName=null;
+ if(routeFacility&&me.role==='truselv_admin'){
+  const stored=JSON.parse(sessionStorage.getItem('tess-selected-facility')||'null');
+  if(stored?.id===routeFacility)facilityName=stored.name;
+  else{const directory=await api('facilities'),facility=directory.facilities.find(item=>item.id===routeFacility);facilityName=facility?.name||null;}
+  if(!facilityName){routeFacility=null;view='overview';}
+ }
+ if(view==='overview'&&routeFacility)view='facility-overview';
+ if(view!=='facility-overview'&&view!=='facility-licences'&&!views[view])return;
+ await navigatePortal(view,{facilityId:routeFacility||undefined,facilityName,fromHistory:true});
 }
 let routeAttempts=0;const routeTimer=setInterval(()=>{if(me){clearInterval(routeTimer);restorePortalRoute().catch(showError)}else if(++routeAttempts>40)clearInterval(routeTimer)},100);
 addEventListener('popstate',()=>restorePortalRoute().catch(showError));
