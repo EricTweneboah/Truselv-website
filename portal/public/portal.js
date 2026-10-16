@@ -173,7 +173,8 @@ views.facilities=facilities;
 const globalAdminViews=new Set(['overview','facilities','licences','sales','resources','marketing','support']);
 const facilityViews=new Set(['analytics','residents','wards','devices','configuration','content','team','audit','platform-controls']);
 const platformControlsNavigation=document.querySelector('[data-view="platform-controls"]'),organisationNavigation=document.querySelector('[data-facility-view]'),configurationNavigation=document.querySelector('[data-view="configuration"]');
-if(platformControlsNavigation&&organisationNavigation){platformControlsNavigation.dataset.facilityView='';configurationNavigation?configurationNavigation.before(platformControlsNavigation):organisationNavigation.append(platformControlsNavigation);}
+if(platformControlsNavigation&&organisationNavigation){platformControlsNavigation.dataset.facilityView='';platformControlsNavigation.dataset.role='admin';configurationNavigation?configurationNavigation.before(platformControlsNavigation):organisationNavigation.append(platformControlsNavigation);}
+if(configurationNavigation)configurationNavigation.querySelector('span').textContent='Organisation controls';
 function setSelectedSidebarView(view){const sidebarView=view==='facility-overview'?'overview':view==='facility-licences'?'licences':view;document.querySelectorAll('[data-view]').forEach(button=>button.removeAttribute('aria-current'));document.querySelector(`[data-view="${CSS.escape(sidebarView)}"]`)?.setAttribute('aria-current','page');}
 function clearFacilityContext(){facilityId=null;selectedFacilityName=null;sessionStorage.removeItem('tess-selected-facility');}
 async function navigatePortal(view,{facilityId:nextFacilityId,facilityName,replace=false,fromHistory=false}={}){
