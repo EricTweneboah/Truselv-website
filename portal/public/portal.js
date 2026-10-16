@@ -170,7 +170,7 @@ facilities=async()=>{await facilitiesDirectoryView();enhanceServerDirectory('fac
 views.facilities=facilities;
 
 const globalAdminViews=new Set(['overview','facilities','licences','sales','resources','marketing','support']);
-const facilityViews=new Set(['analytics','residents','wards','devices','configuration','content','roles','team','audit','platform-controls']);
+const facilityViews=new Set(['analytics','residents','wards','devices','configuration','roles','team','audit','platform-controls']);
 const platformControlsNavigation=document.querySelector('[data-view="platform-controls"]'),organisationNavigation=document.querySelector('[data-facility-view]'),configurationNavigation=document.querySelector('[data-view="configuration"]');
 if(platformControlsNavigation&&organisationNavigation){platformControlsNavigation.dataset.facilityView='';platformControlsNavigation.dataset.role='admin';configurationNavigation?configurationNavigation.before(platformControlsNavigation):organisationNavigation.append(platformControlsNavigation);}
 if(configurationNavigation)configurationNavigation.querySelector('span').textContent='Organisation controls';
