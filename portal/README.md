@@ -61,6 +61,20 @@ tablet seats, preserves existing device/licence links, and adds versioned
 organisation configuration, customer-owned device support, dedicated resident
 assignments, device commands and encrypted resident profile forms.
 
+## Upgrade: device identity and asset records
+
+Apply the device identity migration before deploying the Worker update:
+
+```powershell
+npx wrangler d1 execute tess-facility-portal --remote --file=migrations/012_device_identity.sql
+npx wrangler deploy
+```
+
+Facilities may record an optional asset serial number when registering a
+tablet. Activated Android tablets report manufacturer, model, Android version
+and TESS app version. Android and app-installation identifiers are stored only
+as keyed hashes; IP addresses are not retained as device identity.
+
 The operating model is:
 
 - **TESS Standard** is the maintained personal/family experience.

@@ -54,9 +54,20 @@ CREATE TABLE IF NOT EXISTS devices (
   activation_token_hash TEXT NOT NULL,
   last_seen_at TEXT,
   app_version TEXT,
+  serial_number TEXT,
+  manufacturer TEXT,
+  model TEXT,
+  os_version TEXT,
+  android_id_hash TEXT,
+  installation_id_hash TEXT,
+  first_activated_at TEXT,
+  last_identity_reported_at TEXT,
   created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
 CREATE INDEX IF NOT EXISTS devices_facility ON devices(facility_id);
+CREATE UNIQUE INDEX IF NOT EXISTS devices_facility_serial
+  ON devices(facility_id, serial_number)
+  WHERE serial_number IS NOT NULL;
 
 CREATE TABLE IF NOT EXISTS residents (
   id TEXT PRIMARY KEY,
