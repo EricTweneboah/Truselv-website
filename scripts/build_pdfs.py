@@ -4,7 +4,10 @@ from html.parser import HTMLParser
 from html import escape
 import shutil
 import json
-from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, KeepTogether, HRFlowable
+from io import BytesIO
+from PIL import Image as PILImage
+from reportlab.lib.utils import ImageReader
+from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, KeepTogether, HRFlowable, PageBreak, Table, TableStyle, Flowable
 from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
 from reportlab.lib.colors import HexColor
 from reportlab.lib.enums import TA_LEFT
@@ -29,30 +32,63 @@ styles.add(ParagraphStyle(name='HeadTru',fontName='Manrope',fontSize=15,leading=
 styles.add(ParagraphStyle(name='BodyTru',fontName='SourceSans3',fontSize=11,leading=16,textColor=HexColor('#14283b'),spaceAfter=10))
 styles.add(ParagraphStyle(name='SmallTru',fontName='SourceSans3',fontSize=9,leading=13,textColor=HexColor('#49606f'),spaceAfter=10))
 
+class SectionIcon(Flowable):
+    def __init__(self, number):
+        Flowable.__init__(self); self.number=number; self.width=32; self.height=32
+    def draw(self):
+        c=self.canv; c.setFillColor(HexColor('#e4f4ee')); c.roundRect(0,0,30,30,8,fill=1,stroke=0)
+        c.setStrokeColor(HexColor('#08786f')); c.setLineWidth(1.5)
+        c.roundRect(9,6,13,19,2,fill=0,stroke=1)
+        c.line(12,19,19,19); c.line(12,15,19,15); c.line(12,11,17,11)
+
+LOGO=ROOT/'images/TruSelv_Brand_Kit/01_Logos/PNG/Primary/truselv-logo-horizontal-primary-2400.png'
 def decoration(canvas,doc):
     canvas.saveState(); w,h=doc.pagesize
     canvas.setFillColor(HexColor('#f7f3ea')); canvas.rect(0,h-78,w,78,fill=1,stroke=0)
-    logo=ROOT/'images/TruSelv_Brand_Kit/01_Logos/PNG/Primary/truselv-logo-horizontal-primary-2400.png'
-    canvas.drawImage(str(logo),44,h-62,width=106,height=36,mask='auto',preserveAspectRatio=True)
+    canvas.drawImage(str(LOGO),44,h-62,width=106,height=36,mask='auto',preserveAspectRatio=True)
     canvas.setFont('SourceSans3',9); canvas.setFillColor(HexColor('#49606f')); canvas.drawRightString(w-44,h-46,'Human-centred digital healthcare')
-    canvas.setStrokeColor(HexColor('#d9dedb')); canvas.line(44,43,w-44,43)
-    canvas.setFont('SourceSans3',8); canvas.drawString(44,28,'TruSelv  |  15 September 2026  |  v1.0'); canvas.drawRightString(w-44,28,f'truselv.co.uk  /  {doc.page}')
+    canvas.setStrokeColor(HexColor('#10afa3')); canvas.line(44,62,w-44,62)
+    canvas.setFont('SourceSans3',7); canvas.drawString(44,48,'TRUSELV LTD | Registered in England and Wales | Company 17224419 | VAT 522632515')
+    canvas.drawString(44,37,'Registered office: 9 Moorland Road, Weston-super-Mare, United Kingdom, BS23 4HW')
+    canvas.drawString(44,26,'7 October 2026 | truselv.co.uk | support@truselv.co.uk'); canvas.drawRightString(w-44,26,f'{doc.page}')
     canvas.restoreState()
 
+def cover(canvas,doc,title,intro,image):
+    canvas.saveState();w,h=doc.pagesize
+    canvas.setFillColor(HexColor('#14283b'));canvas.rect(0,0,w,h,fill=1,stroke=0)
+    canvas.setFillColor(HexColor('#08786f'));canvas.circle(w+55,190,290,fill=1,stroke=0)
+    canvas.setFillColor(HexColor('#f7f3ea'));canvas.roundRect(42,h-105,175,66,12,fill=1,stroke=0)
+    canvas.drawImage(str(LOGO),56,h-94,width=145,height=48,mask='auto',preserveAspectRatio=True)
+    canvas.setFillColor(HexColor('#8be3d6'));canvas.setFont('SourceSans3',11);canvas.drawString(44,h-153,'TRUSELV  /  SOLUTIONS & GUIDANCE')
+    style=ParagraphStyle(name='CoverTitle',fontName='Manrope',fontSize=32,leading=40,textColor=HexColor('#ffffff'))
+    para=Paragraph(escape(title),style);_,height=para.wrap(w-88,220);para.drawOn(canvas,44,h-184-height)
+    sub=Paragraph(escape(intro),ParagraphStyle(name='CoverIntro',fontName='SourceSans3',fontSize=12,leading=18,textColor=HexColor('#e4f4ee')))
+    _,sh=sub.wrap(w-100,150);sub.drawOn(canvas,44,h-208-height-sh)
+    if image.exists():
+        canvas.setFillColor(HexColor('#ffffff'));canvas.roundRect(44,115,w-88,265,16,fill=1,stroke=0)
+        photo=PILImage.open(image).convert('RGB'); photo.thumbnail((1200,900))
+        encoded=BytesIO();photo.save(encoded,format='JPEG',quality=88);encoded.seek(0)
+        canvas.drawImage(ImageReader(encoded),56,127,width=w-112,height=241,preserveAspectRatio=True,anchor='c')
+    canvas.setFillColor(HexColor('#ffffff'));canvas.setFont('SourceSans3',10);canvas.drawString(44,72,'The person beyond the diagnosis.')
+    canvas.setFont('SourceSans3',8);canvas.drawString(44,49,'TRUSELV LTD  |  7 October 2026  |  truselv.co.uk');canvas.restoreState()
+
 def pdf(file,title,intro,sections,closing=True):
-    compact=file in ('cancellation-form.pdf','truselv-company-overview.pdf')
+    compact=file=='cancellation-form.pdf'
     body_style=ParagraphStyle(name='CompactBody',parent=styles['BodyTru'],fontSize=10,leading=13,spaceAfter=7) if compact else styles['BodyTru']
-    head_style=ParagraphStyle(name='CompactHead',parent=styles['HeadTru'],fontSize=13,leading=17,spaceBefore=12,spaceAfter=6) if compact else styles['HeadTru']
-    sub_style=ParagraphStyle(name='CompactSub',parent=styles['SubTru'],fontSize=11,leading=15,spaceAfter=15) if compact else styles['SubTru']
-    story=[Paragraph(escape(title),styles['TitleTru']),Paragraph(escape(intro),sub_style)]
-    for heading,paragraphs in sections:
-        story.append(Paragraph(escape(heading),head_style))
-        for paragraph in paragraphs:
-            story.append(Paragraph(paragraph,body_style))
-    if closing:
-        story += [Spacer(1,15),HRFlowable(width='100%',thickness=1,color=HexColor('#10afa3')),Spacer(1,12),Paragraph('A useful next step',styles['HeadTru']),Paragraph('Discuss your setting with TruSelv: <link href="mailto:support@truselv.co.uk" color="#08786f">support@truselv.co.uk</link><br/><link href="https://truselv.co.uk/book-demo.html" color="#08786f">truselv.co.uk/book-demo.html</link>',styles['BodyTru'])]
-    doc=SimpleDocTemplate(str(OUT/file),pagesize=(595.28,841.89),rightMargin=48,leftMargin=48,topMargin=104,bottomMargin=65,title=title,author='TruSelv',subject=intro)
-    doc.build(story,onFirstPage=decoration,onLaterPages=decoration)
+    image=ROOT/'assets'/('bedbord-room.png' if file.startswith('bedbord') else 'tess-dashboard-tablet-medical-cart.png' if file.startswith('tess') else 'tess-care-session.webp')
+    story=[] if compact else [Spacer(1,1),PageBreak()]
+    story += [Paragraph(escape(title),styles['TitleTru']),Paragraph(escape(intro),styles['SubTru'])]
+    for i,(heading,paragraphs) in enumerate(sections):
+        heading_table=Table([[SectionIcon(i+1),Paragraph(escape(heading),styles['HeadTru'])]],colWidths=[42,450])
+        heading_table.setStyle(TableStyle([('VALIGN',(0,0),(-1,-1),'MIDDLE'),('LEFTPADDING',(0,0),(-1,-1),0),('BOTTOMPADDING',(0,0),(-1,-1),8)]))
+        heading_table.keepWithNext=True
+        story.append(heading_table)
+        for paragraph in paragraphs: story.append(Paragraph(paragraph,body_style))
+        story.append(Spacer(1,9))
+    if closing and file not in ('security.pdf','responsible-ai.pdf','sustainability.pdf','code-of-conduct.pdf','raising-concerns.pdf'):
+        story += [Spacer(1,15),HRFlowable(width='100%',thickness=2,color=HexColor('#10afa3')),Spacer(1,12),Paragraph('Let?s talk about your setting',styles['HeadTru']),Paragraph('Contact <link href="mailto:support@truselv.co.uk" color="#08786f">support@truselv.co.uk</link> or call +44 7920 693839.<br/><link href="https://truselv.co.uk/book-demo" color="#08786f">Book a demonstration at truselv.co.uk/book-demo</link>',styles['BodyTru'])]
+    doc=SimpleDocTemplate(str(OUT/file),pagesize=(595.28,841.89),rightMargin=48,leftMargin=48,topMargin=104,bottomMargin=82,title=title,author='TRUSELV LTD',subject=intro)
+    doc.build(story,onFirstPage=decoration if compact else lambda c,d:cover(c,d,title,intro,image),onLaterPages=decoration)
 
 pdf('bedbord-product-brief.pdf','Bedbord. A clearer, more personal bedside.','A product brief for hospitals, care homes and care teams exploring the move from handwritten bedside boards to a digital display.',[
  ('What Bedbord is',['Bedbord is a TruSelv product for bedside information and communication. It brings useful information and personal preferences into a clear digital view. The final hardware, software release and deployment configuration are agreed during discovery.']),
@@ -128,15 +164,19 @@ class PrivacyParser(HTMLParser):
             self.inside=False
 
 parser=PrivacyParser(); parser.feed((ROOT/'privacy.html').read_text(encoding='utf-8'))
-pdf('website-privacy-notice.pdf','Website privacy notice','How information is handled when you browse truselv.co.uk, enquire about a product or ask for help. This PDF reproduces the website notice dated 15 September 2026.',parser.sections,closing=False)
-pdf('truselv-company-overview.pdf','The person beyond the diagnosis.','TruSelv develops human-centred digital healthcare experiences through two flagship products: Bedbord and TESS.',[
+pdf('website-privacy-notice.pdf','Website privacy notice','How information is handled when you browse truselv.co.uk, enquire about a product or ask for help. This PDF reproduces the website privacy notice.',parser.sections,closing=False)
+pdf('truselv-company-overview.pdf','The person beyond the diagnosis.','TruSelv develops human-centred digital healthcare experiences through two flagship solutions: Bedbord and TESS.',[
+ ('Company information',['TRUSELV LTD. Registered in England and Wales. Company number: 17224419. VAT registration number: 522632515.','Registered office: 9 Moorland Road, Weston-super-Mare, United Kingdom, BS23 4HW.','Contact support@truselv.co.uk or +44 7920 693839.']),
  ('Our purpose',['Make important information clearer, support participation and help care environments feel more connected. Our focus is the person receiving care and the people who make that care possible.']),
  ('Bedbord',['A digital bedside information display that offers a more legible and personal alternative to handwritten boards. Deployment requires a scoped discussion of current features, integration and local safety and governance.']),
  ('TESS',['An approachable tablet experience for communication, games, entertainment, reminiscence and radio. Product and commercial options are discussed after a demonstration.']),
  ('Our founding team',['Eric Tweneboah — Founder and Chief Executive Officer.','Michaela Reynolds — Co-founder and Chief Operations Officer.','Osam-Frimpong Schandorf — Co-founder and Chief Technology Officer.']),
  ('Partnership approach',['Listen, scope, assess, pilot and review. A useful partnership begins with an agreed problem and measurable questions. Costs, timelines and support responsibilities are agreed in a written proposal.']),
  ('Evidence and claims',['This overview makes no claim of NHS approval, certification, completed clinical deployment or proven clinical outcomes. Product assurance and conformity evidence must be verified for the exact product, release and setting.'])])
+from company_pages import GUIDES
+for slug,(title,symbol,intro,sections) in GUIDES.items():
+    pdf(slug+'.pdf',title,intro,[(heading,[escape(copy)]) for heading,copy in sections])
 # Replace historic downloadable claims at their existing URLs with current material.
 shutil.copyfile(OUT/'bedbord-product-brief.pdf',ROOT/'documents/Bedbord-solution.pdf')
 shutil.copyfile(OUT/'truselv-company-overview.pdf',ROOT/'documents/TruSelv-Investor-ready.pdf')
-print('Generated 8 branded PDFs and updated 2 legacy document URLs.')
+print("Generated", len(list(OUT.glob("*.pdf"))), "branded PDFs and updated 2 legacy document URLs.")

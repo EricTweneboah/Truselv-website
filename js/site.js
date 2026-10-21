@@ -185,6 +185,10 @@
     if (option) select.value = option.value;
   }
   setOption($('#product'), params.get('product'));
+  const requestedPlan = params.get('plan');
+  if (['Standard', 'Organisation', 'Dedicated'].includes(requestedPlan) && $('#message')) {
+    $('#message').value = `I would like to book a demo of TESS ${requestedPlan}. `;
+  }
   const topic = params.get('topic');
   if (topic) {
     setOption($('#topic'), topic);

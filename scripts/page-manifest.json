@@ -86,5 +86,33 @@
   "safety.html": {
     "title": "Product safety & responsible deployment",
     "description": "Practical safety considerations for introducing Bedbord or TESS into a care setting."
+  },
+  "integrations.html": {
+    "title": "Integrations",
+    "description": "Explore TESS device connections, facility workflows and scoped integration options for TruSelv solutions."
+  },
+  "security.html": {
+    "title": "Security & information handling",
+    "description": "Clear responsibilities. Appropriate access. A considered deployment."
+  },
+  "responsible-ai.html": {
+    "title": "Responsible use of AI",
+    "description": "Useful assistance, with people in control."
+  },
+  "sustainability.html": {
+    "title": "Sustainability & responsible technology",
+    "description": "Consider the whole life of the technology."
+  },
+  "code-of-conduct.html": {
+    "title": "Code of conduct",
+    "description": "Respect, honesty and care in how we work together."
+  },
+  "raising-concerns.html": {
+    "title": "Raising concerns",
+    "description": "A clear route for concerns about conduct, safety or service."
+  },
+  "pricing.html": {
+    "title": "TESS pricing & packages",
+    "description": "Compare TESS Standard, Organisation and Dedicated packages. Book a demo for personal use, managed care or your own server and integration."
   }
 }

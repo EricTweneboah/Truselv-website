@@ -140,7 +140,16 @@ export function createApi({config, env, fetcher = fetch, rateLimit} = {}) {
           // Never accept client-supplied amounts, Price IDs, shipping or redirect URLs.
           const price = await stripe(`prices/${encodeURIComponent(env.STRIPE_PRICE_ID)}`);
           if (!price.active || price.type !== 'one_time' || price.currency !== 'gbp' || price.unit_amount !== config.tessUnitPrice * 100) return json(503, { error: 'The product price needs review. Please contact TruSelv.' });
+          if (config.vatRate && price.tax_behavior === 'inclusive') return json(503, {error: 'The product tax setting needs review. Please contact TruSelv.'});
           const fields = new URLSearchParams({ mode: 'payment', ui_mode: 'form', 'line_items[0][price]': env.STRIPE_PRICE_ID, 'line_items[0][quantity]': String(data.quantity), billing_address_collection: 'auto', submit_type: 'auto', 'phone_number_collection[enabled]': 'false', 'automatic_tax[enabled]': 'false', integration_identifier: 'custom_embedded_web_0001' });
+          if (config.vatRate) {
+            // The server supplies the UK VAT rate; the browser cannot override it.
+            const listed = await stripe('tax_rates?active=true&inclusive=false&limit=100');
+            let tax = listed.data?.find(rate => rate.active && !rate.inclusive && rate.country === 'GB' && Number(rate.percentage) === config.vatRate && rate.tax_type === 'vat');
+            if (!tax) tax = await stripe('tax_rates', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded','Idempotency-Key':`truselv-gb-vat-${config.vatRate}-exclusive`}, body:new URLSearchParams({display_name:'VAT',description:'UK standard VAT',country:'GB',jurisdiction:'United Kingdom',percentage:String(config.vatRate),inclusive:'false',tax_type:'vat'}).toString()});
+            if (!tax.id || !tax.active || tax.inclusive || Number(tax.percentage) !== config.vatRate || tax.country !== 'GB') return json(503, {error:'VAT could not be confirmed. Please contact TruSelv.'});
+            fields.set('line_items[0][tax_rates][0]', tax.id);
+          }
           // Shipping is charged once per order, with free standard delivery first.
           [{name:'Standard UK delivery (3-5 working days)',amount:0}, {name:'Next working day (order before 6pm UK time)',amount:499}].forEach((option,index) => {
             const prefix = `shipping_options[${index}][shipping_rate_data]`;

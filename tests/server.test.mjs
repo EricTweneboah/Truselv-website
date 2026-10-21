@@ -79,6 +79,7 @@ test('resource access rejects personal email domains and issues a signed access 
 test('resource marketing consent enrols the work contact in the configured Resend segment', async t => {
   const calls=[];
   const api=await fixture(t,base,{RESEND_API_KEY:'secret-email-key',INQUIRY_FROM:'website@truselv.co.uk',RESOURCE_ACCESS_SECRET:'test-resource-secret',RESEND_MARKETING_SEGMENT_ID:'segment-123'},async(url,options)=>{
+    if (url.includes('/tax_rates')) return Response.json({data:[{id:'txr_uk20',active:true,inclusive:false,country:'GB',percentage:20,tax_type:'vat'}]});
     calls.push([url,options]);
     return new Response(JSON.stringify({id:'accepted'}),{status:url.endsWith('/contacts')?201:200});
   });
@@ -97,12 +98,14 @@ test('cross-origin requests, invalid quantities and unacknowledged terms are rej
 test('embedded checkout uses verified server price and configured parameters, ignoring client amounts', async t => {
   const calls = [];
   const api = await fixture(t, ready, enabledEnv, async (url, options) => {
+    if (url.includes('/tax_rates')) return Response.json({data:[{id:'txr_uk20',active:true,inclusive:false,country:'GB',percentage:20,tax_type:'vat'}]});
     calls.push([url,options]);
     return new Response(JSON.stringify(url.includes('/prices/') ? { active: true, type: 'one_time', currency: 'gbp', unit_amount: 11900, tax_behavior: 'unspecified' } : { client_secret: 'cs_test_secret', id: 'cs_test_12345678901' }), { status: 200 });
   });
   const response = await api.post('/api/checkout', { quantity: 2, email: 'buyer@example.com', purchaseToken, termsAccepted: true, shippingAddress: {line1:'1 Test Road',city:'London',postal_code:'SW1A 1AA',country:'GB'}, amount: 1, shippingAmount: 1, price: 'cheap', success_url: 'https://bad.example' });
   assert.equal(response.status, 200);
   const fields = new URLSearchParams(calls[1][1].body);
+  assert.equal(fields.get('line_items[0][tax_rates][0]'), 'txr_uk20');
   assert.equal(fields.get('line_items[0][quantity]'), '2'); assert.equal(fields.get('line_items[0][price]'), 'price_test');
   assert.deepEqual(fields.getAll('shipping_address_collection[allowed_countries][0]'), ['GB']);
   assert.equal(fields.has('shipping_address_collection[allowed_countries][1]'), false);
@@ -120,6 +123,25 @@ test('checkout rejects absent, altered, wrong-email and over-limit purchase invi
   assert.equal((await api.post('/api/checkout', {...order,email:'someone@example.com',purchaseToken})).status, 403);
   const oneTablet = await createPurchaseToken(purchaseSecret, {email:'buyer@example.com',maxQuantity:1,expiresAt:new Date(Date.now()+86400000).toISOString()});
   assert.equal((await api.post('/api/checkout', {...order,purchaseToken:oneTablet})).status, 403);
+});
+
+test('checkout creates and applies exclusive UK VAT, and fails closed for a wrong rate', async t => {
+  const order = {quantity:1,email:'buyer@example.com',purchaseToken,termsAccepted:true,shippingAddress:{line1:'1 Test Road',city:'London',postal_code:'SW1A 1AA',country:'GB'}};
+  let sessionFields, rateFields;
+  const api = await fixture(t, ready, enabledEnv, async (url, options) => {
+    if (url.includes('/prices/')) return Response.json({active:true,type:'one_time',currency:'gbp',unit_amount:11900,tax_behavior:'unspecified'});
+    if (url.includes('/tax_rates?')) return Response.json({data:[]});
+    if (url.endsWith('/tax_rates')) {rateFields=new URLSearchParams(options.body);return Response.json({id:'txr_new',active:true,inclusive:false,country:'GB',percentage:20,tax_type:'vat'});}
+    sessionFields=new URLSearchParams(options.body);return Response.json({client_secret:'test',id:'cs_test_created'});
+  });
+  assert.equal((await api.post('/api/checkout',order)).status,200);
+  assert.equal(rateFields.get('percentage'),'20');assert.equal(rateFields.get('inclusive'),'false');
+  assert.equal(sessionFields.get('line_items[0][tax_rates][0]'),'txr_new');
+  const bad = await fixture(t, ready, enabledEnv, async url => {
+    if(url.includes('/prices/'))return Response.json({active:true,type:'one_time',currency:'gbp',unit_amount:11900,tax_behavior:'inclusive'});
+    throw new Error('Inclusive price must not reach checkout');
+  });
+  assert.equal((await bad.post('/api/checkout',order)).status,503);
 });
 test('a changed price or recurring price cannot be charged', async t => {
   const api = await fixture(t, ready, enabledEnv, async () => new Response(JSON.stringify({ active: true, type: 'recurring', currency: 'gbp', unit_amount: 11900, tax_behavior: 'unspecified' })));
