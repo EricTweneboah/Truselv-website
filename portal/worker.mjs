@@ -332,7 +332,11 @@ defaultOrganisationConfig=function(d){
 const validatedOrganisationConfigV1=validatedOrganisationConfig;
 validatedOrganisationConfig=function(value,facility){
   const legacy=validatedOrganisationConfigV1(value,facility);
+  const personTerms=['resident','patient','person','service-user','client'],unitTerms=['ward','unit','bay','room','bed','floor','household'];
+  if(!personTerms.includes(legacy.terminology.person)||!unitTerms.includes(legacy.terminology.unit))throw Object.assign(Error('Choose a person term and location structure from the approved lists.'),{status:400});
   const tiles=normalisedTiles(value?.tiles);
+  const requestedHomeTiles=Array.isArray(value?.homeTiles)?value.homeTiles.filter(feature=>configurableFeatures.includes(feature)&&legacy.features?.[feature]&&tiles[feature]?.visible!==false):[];
+  if(new Set(requestedHomeTiles).size!==requestedHomeTiles.length)throw Object.assign(Error('Each visible home tile must have its own position.'),{status:400});
   const homeTiles=legacy.homeTiles.filter(feature=>tiles[feature]?.visible!==false);
   return {...legacy,schemaVersion:3,homeTiles,tiles};
 };
