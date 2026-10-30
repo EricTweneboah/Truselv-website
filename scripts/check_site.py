@@ -40,8 +40,9 @@ def run():
             if target.stat().st_size==0:errors.append(f'{name}: empty {href}')
             if u.fragment and target.suffix=='.html':
                 if unquote(u.fragment) not in docs.get(target.resolve(),Document()).ids:errors.append(f'{name}: missing fragment {href}')
-    for old in ['home-improvements.html','careers.html','folda.html','ngage.html','teevy.html']:
-        if 'http-equiv="refresh"' not in (ROOT/old).read_text(encoding='utf-8'):errors.append(f'{old}: missing legacy redirect')
+    redirects=(ROOT/'_redirects').read_text(encoding='utf-8')
+    for old in ['/home-improvements','/careers','/folda','/ngage','/teevy']:
+        if old not in redirects: errors.append(f'{old}: missing legacy redirect')
     for path in (ROOT/'downloads').glob('*.pdf'):
         if not path.read_bytes().startswith(b'%PDF-'):errors.append(f'{path.name}: not a PDF')
     if errors:
