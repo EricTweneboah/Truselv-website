@@ -12,6 +12,8 @@ CONFIG = json.loads((ROOT / 'site.config.json').read_text(encoding='utf-8'))
 E = html.escape
 DATE = '15 September 2026'
 PAGES = {}
+TESS_SITE_URL = 'https://tess.truselv.co.uk'
+TESS_PORTAL_URL = f'{TESS_SITE_URL}/login'
 
 ICONS = {
  'board':'<rect x="4" y="4" width="24" height="19" rx="3"/><path d="M10 28h12M16 23v5M9 10h7M9 15h14M9 19h9"/>',
@@ -36,7 +38,7 @@ def icon(name):
 
 def button(label, href, style=''):
     if label == 'Facility login':
-        label, href = 'Facility portal', 'https://portal.truselv.co.uk'
+        label, href = 'TESS portal', TESS_PORTAL_URL
     return f'<a class="btn {style}" href="{E(href)}">{label}</a>'
 
 def textlink(label, href):
@@ -73,11 +75,11 @@ def header(active):
     return f'''<a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="container header-inner">
 <a class="logo" href="index.html" aria-label="TruSelv home"><img src="assets/logo.svg" width="164" height="57" alt="TruSelv"></a>
 <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button>
-<nav class="navigation" id="navigation" aria-label="Main navigation"><details class="nav-products"><summary>Our solutions <span aria-hidden="true">⌄</span></summary><div class="product-menu"><a href="bedbord.html"><strong>Bedbord</strong><small>A clearer picture at the bedside.</small></a><a href="tess.html"><strong>TESS</strong><small>More moments that matter.</small></a></div></details>{nav('Pricing','pricing.html')}{nav('Our purpose','about.html')}{nav('Resources','resources.html')}{nav('Trust centre','trust.html')}<details class="nav-products nav-portals"><summary>Portal <span aria-hidden="true">&#8964;</span></summary><div class="product-menu"><a href="https://portal.truselv.co.uk"><strong>Facility portal</strong><small>For care teams and organisations.</small></a><a href="https://family.truselv.co.uk/family/"><strong>Family portal</strong><small>Share Moments and stay connected.</small></a></div></details>{button('Book a demo','book-demo.html')}</nav></div></header>'''
+<nav class="navigation" id="navigation" aria-label="Main navigation"><details class="nav-products"><summary>Our solutions <span aria-hidden="true">⌄</span></summary><div class="product-menu"><a href="bedbord.html"><strong>Bedbord</strong><small>A clearer picture at the bedside.</small></a><a href="{TESS_SITE_URL}"><strong>TESS</strong><small>More moments that matter.</small></a></div></details>{nav('Pricing','pricing.html')}{nav('Our purpose','about.html')}{nav('Resources','resources.html')}{nav('Trust centre','trust.html')}{button('Book a demo','book-demo.html')}</nav></div></header>'''
 
 def footer():
     cols = [
-        ('Products',[('Bedbord','bedbord.html'),('TESS','tess.html'),('Time & ROI calculator','roi-calculator.html'),('Get the TESS app','tess.html#download')]),
+        ('Products',[('Bedbord','bedbord.html'),('TESS',TESS_SITE_URL),('Time & ROI calculator','roi-calculator.html'),('TESS portal',TESS_PORTAL_URL)]),
         ('Explore',[('Our purpose','about.html'),('Our team','team.html'),('Partnerships','partnerships.html'),('Resources','resources.html'),('FAQs & support','support.html'),('Contact us','contact.html')]),
         ('Trust & safety',[('Trust centre','trust.html'),('Product safety','safety.html'),('Accessibility','accessibility.html'),('Acceptable use','acceptable-use.html'),('Book a demo','book-demo.html')]),
         ('Legal',[('Privacy notice','privacy.html'),('Cookie policy','cookies.html'),('Website terms','terms.html'),('Sales terms','sales-terms.html'),('Delivery & returns','returns.html'),('Company information','legal.html')])
@@ -95,6 +97,8 @@ def page(file, title, description, body, active=None, noindex=False):
     doc = f'''<!doctype html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{E(title)} | TruSelv</title><meta name="description" content="{E(description)}"><meta name="theme-color" content="#14283b"><link rel="canonical" href="{url}"><meta property="og:type" content="website"><meta property="og:title" content="{E(title)} | TruSelv"><meta property="og:description" content="{E(description)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{CONFIG['siteUrl']}/assets/tess-care-session.webp"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="assets/favicon.ico"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png"><link rel="preload" href="assets/Manrope.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="css/site.css">{'<link rel="stylesheet" href="css/tess-spec.css">' if file == 'shop.html' else ''}{'<link rel="stylesheet" href="css/facility.css">' if file == 'facility.html' else ''}{'<meta name="robots" content="noindex,follow">' if noindex else ''}<script type="application/ld+json">{json.dumps(schema)}</script><script src="js/site-config.js" defer></script><script src="js/site.js" defer></script>{'<script src="js/tess-home-carousel.js" defer></script>' if file == 'index.html' else ''}{'<script src="js/tess-carousel.js" defer></script>' if file == 'tess.html' else ''}</head><body>{header(active or file)}<main id="main" tabindex="-1">{body}</main>{footer()}</body></html>'''
     doc=doc.replace('</head>',no_js+'</head>')
+    # TESS now has its own AWS-hosted product site and portal.
+    doc=re.sub(r'href="(?:/)?tess\.html(?:#[^"]*)?"', f'href="{TESS_SITE_URL}"', doc)
     doc=re.sub(r'href="(?:/)?([a-zA-Z0-9-]+)\.html([?\#][^"]*)?"', lambda m: 'href="'+('/' if m[1]=='index' else '/'+m[1])+(m[2] or '')+'"', doc)
     (ROOT/file).write_text(doc.replace('><','>\n<'),encoding='utf-8')
     if not noindex: PAGES[file]={'title':title,'description':description}
@@ -274,19 +278,46 @@ def build_redirects():
         redirect_lines.append('/'+old+' /'+new.replace('../','')+' 301')
         if '/' not in old: redirect_lines.append('/'+old.removesuffix('.html')+' /'+new+' 301')
     redirect_lines = [re.sub(r' /([^ ]+)\.html ', lambda m: ' '+('/' if m[1]=='index' else '/'+m[1])+' ', line) for line in redirect_lines]
-    redirect_lines += ['/index.html / 301']
+    redirect_lines += [
+        '/index.html / 301',
+        f'/tess {TESS_SITE_URL} 301',
+        f'/tess.html {TESS_SITE_URL} 301',
+        f'/facility {TESS_PORTAL_URL} 301',
+        f'/facility.html {TESS_PORTAL_URL} 301',
+    ]
     (ROOT/'_redirects').write_text('\n'.join(redirect_lines)+'\n/more/ /resources 301\n',encoding='utf-8')
+
+def update_legacy_public_pages():
+    """Keep hand-maintained legacy pages aligned with the current global navigation."""
+    portal_menu = re.compile(
+        r'<details class="nav-products nav-portals">.*?</details>',
+        flags=re.DOTALL,
+    )
+    for path in ROOT.glob('*.html'):
+        content = path.read_text(encoding='utf-8')
+        content = portal_menu.sub('', content)
+        content = re.sub(
+            r'href="(?:https://truselv\.co\.uk)?/(?:tess(?:\.html)?)(?:#[^"]*)?"',
+            f'href="{TESS_SITE_URL}"',
+            content,
+        )
+        path.write_text(content, encoding='utf-8')
 
 def main():
     (ROOT/'js/site-config.js').write_text('window.TRUSELV_CONFIG = '+json.dumps(CONFIG,ensure_ascii=False,indent=2)+';\n',encoding='utf-8')
     build_home(); build_bedbord(); build_tess(); build_contact(); build_about(); build_resources(); build_roi(); build_shop(); build_support(); build_facility()
     from site_policies import build_policies
     build_policies(page,hero,cta,CONFIG,DATE)
+    from company_pages import build_company_pages
+    build_company_pages(page,hero,cta,icon,CONFIG)
+    from pricing_page import build_pricing
+    build_pricing(page,hero,cta,faq)
     body='<section class="not-found"><div class="container narrow"><p class="number">404</p><h1>Let’s get you<br>back to something useful.</h1><p class="lead">This page is no longer here. Explore Bedbord and TESS, or get in touch with our team.</p><div class="actions">'+button('Back to TruSelv','index.html')+textlink('Contact us','contact.html')+'</div></div></section>'
     page('404.html','Page not found','Find your way back to TruSelv, Bedbord and TESS.',body,noindex=True)
     # Root-relative links are needed on a 404 served for an arbitrary nested URL.
     p=ROOT/'404.html'; t=p.read_text(encoding='utf-8'); t=re.sub(r'(href|src)="(?!https?:|mailto:|tel:|#|/)([^"]+)"',r'\1="/\2"',t); p.write_text(t,encoding='utf-8')
     build_redirects()
+    update_legacy_public_pages()
     (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+CONFIG['siteUrl']+('/' if f=='index.html' else '/'+f.removesuffix('.html'))+'</loc></url>' for f in PAGES)+'</urlset>\n',encoding='utf-8')
     (ROOT/'robots.txt').write_text('User-agent: *\nAllow: /\nDisallow: /order-status\nDisallow: /shop\nSitemap: '+CONFIG['siteUrl']+'/sitemap.xml\n',encoding='utf-8')
     (ROOT/'scripts/page-manifest.json').write_text(json.dumps(PAGES,indent=2),encoding='utf-8')

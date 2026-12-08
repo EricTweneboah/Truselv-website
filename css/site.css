@@ -35,6 +35,3 @@
 @media(min-width:821px) and (max-width:1200px){.header-inner{gap:15px}.navigation{gap:13px}.navigation>a,.nav-products>summary{font-size:14px}.navigation .btn{font-size:14px;padding:12px}.logo img{width:125px}}
 @media(max-width:1100px){.pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pricing-card-head h2{font-size:32px}.pricing-card-head{min-height:345px}.pricing-strap{min-height:54px}}
 @media(max-width:600px){.pricing-grid{grid-template-columns:1fr}.pricing-card-head{min-height:0;padding:28px}.pricing-audience,.pricing-strap{min-height:0}.pricing-card-body{padding:28px}.pricing-section{padding-top:32px}}
-
-/* Portal chooser uses the same accessible disclosure as Our solutions. */
-.nav-portals>summary{border:1px solid #a8b7bc;border-radius:8px;padding:12px 20px}.nav-portals .product-menu{left:auto;right:0}.nav-portals[open]>summary{background:#edf1ed}@media(max-width:820px){.nav-portals>summary{margin-top:15px;padding:15px}.nav-portals .product-menu{margin-top:8px}}

@@ -1,4 +1,6 @@
-# TESS facility portal
+# Archived Cloudflare TESS facility portal
+
+> Archived on 10 November 2026. This Worker is retained as migration and audit reference only. New facility-portal development and public links use the AWS/Laravel TESS service at `https://tess.truselv.co.uk/login`. Do not add new product features or public navigation to this flow.
 
 This is the separate service for `portal.truselv.co.uk`, `admin.truselv.co.uk`, and `device-api.truselv.co.uk`. The browser portals are protected by Cloudflare Access; the device API uses a unique device activation key and has no browser interface.
 
