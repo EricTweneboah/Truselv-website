@@ -23,7 +23,7 @@ for font in ['Manrope', 'SourceSans3']:
     f.flavor = 'woff2'
     f.save(OUT / f'{font}.woff2')
     shutil.copyfile(BRAND / f'03_Typography/Fonts/OFL-{font}.txt', OUT / f'OFL-{font}.txt')
-for src, dst in [('images/products/bedbord.png','bedbord-room'),('images/products/bedbordui.png','bedbord-screen'),('images/ERIC.png','eric'),('images/OSAM.png','osam')]:
+for src, dst in [('images/products/bedbord.png','bedbord-room'),('images/products/bedbordui.png','bedbord-screen'),('images/ERIC.jpg','eric'),('images/OSAM.png','osam')]:
     im = Image.open(ROOT / src).convert('RGBA')
     im.thumbnail((1600, 1400))
     im.save(OUT / f'{dst}.webp', quality=87)
