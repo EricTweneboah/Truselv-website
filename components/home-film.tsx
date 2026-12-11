@@ -38,7 +38,6 @@ export function HomeFilm(){
       <div className="absolute inset-0 bg-gradient-to-r from-[#102839]/95 via-[#102839]/75 to-[#102839]/15 max-sm:bg-gradient-to-t max-sm:from-[#102839]/95 max-sm:via-[#102839]/70 max-sm:to-[#102839]/25" aria-hidden="true"/>
       <div className="relative z-10 flex min-h-[610px] flex-col justify-center px-7 pb-28 pt-16 text-white sm:min-h-[590px] sm:px-12 lg:min-h-[620px] lg:px-20">
         <div className="max-w-[650px]">
-          <span className="eyebrow !text-[#a7ebdd]">Human-centred digital healthcare</span>
           <h1 className="mt-6 max-w-[620px] font-display text-[clamp(3rem,5.2vw,5rem)] font-semibold leading-[1.05] tracking-[-0.055em]">The person beyond the <span className="text-[#91e2d1]">diagnosis.</span></h1>
           <p className="mt-6 max-w-[480px] text-lg leading-relaxed text-[#e2eeee] sm:text-xl">Clearer information. Meaningful connection. Technology that makes room for both.</p>
           <Link href="#solutions" style={{color:'#14283b'}} className={buttonVariants({size:'lg',className:'mt-8 h-12 bg-white px-6 hover:bg-[#e9f3ee]'})}>Meet our products <ArrowRight size={18}/></Link>
