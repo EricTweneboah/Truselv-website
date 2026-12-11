@@ -1,0 +1,4695 @@
+{
+  "index": {
+    "title": "The person beyond the diagnosis",
+    "description": "Meet Bedbord and TESS: digital bedside information and meaningful engagement, designed around the person receiving care.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Human-centred digital healthcare"
+          },
+          {
+            "type": "h1",
+            "text": "The person beyond the diagnosis."
+          },
+          {
+            "type": "p",
+            "text": "Clearer information. Meaningful connection. Technology that makes room for both."
+          },
+          {
+            "type": "link",
+            "text": "Meet our products",
+            "href": "#products"
+          },
+          {
+            "type": "link",
+            "text": "Let’s find your fit",
+            "href": "/book-demo"
+          }
+        ]
+      },
+      {
+        "id": "products",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Two products. One purpose."
+          },
+          {
+            "type": "h2",
+            "text": "Thoughtful technology. Everyday human difference."
+          },
+          {
+            "type": "p",
+            "text": "Designed around the people receiving care, and the people who make it possible."
+          },
+          {
+            "type": "h3",
+            "text": "Bedbord"
+          },
+          {
+            "type": "p",
+            "text": "Move beyond the handwritten whiteboard. Bring useful bedside information and what matters to the person into one clear view."
+          },
+          {
+            "type": "link",
+            "text": "Discover Bedbord",
+            "href": "/bedbord"
+          },
+          {
+            "type": "image",
+            "src": "/assets/bedbord-room.png",
+            "alt": "Bedbord digital display mounted above a hospital bed"
+          },
+          {
+            "type": "h3",
+            "text": "TESS"
+          },
+          {
+            "type": "p",
+            "text": "Give carers time back. Keep residents engaged. Bring family into activities, wherever they are."
+          },
+          {
+            "type": "link",
+            "text": "Discover TESS",
+            "href": "https://tess.truselv.co.uk"
+          },
+          {
+            "type": "image",
+            "src": "/assets/tess-dashboard-tablet-medical-cart.png",
+            "alt": "TESS dashboard displayed on a tablet and a screen mounted on a medical cart"
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The thinking behind TruSelv"
+          },
+          {
+            "type": "h2",
+            "text": "A person is more than a name on a board. Care should feel that way, too."
+          },
+          {
+            "type": "link",
+            "text": "Our purpose",
+            "href": "/about"
+          },
+          {
+            "type": "p",
+            "text": "Being seen. Understanding what’s happening. Choosing something you enjoy."
+          },
+          {
+            "type": "p",
+            "text": "These small things shape the experience of care. TruSelv develops digital tools that help make them part of the everyday, from a clearer bedside view to an activity shared with someone who knows you."
+          },
+          {
+            "type": "p",
+            "text": "Bedbord and TESS bring that purpose to life in two different, complementary ways."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Built around real life"
+          },
+          {
+            "type": "h2",
+            "text": "More space for what matters."
+          },
+          {
+            "type": "h3",
+            "text": "For the person receiving care"
+          },
+          {
+            "type": "p",
+            "text": "See useful information, express preferences and take part in the day in a way that feels comfortable."
+          },
+          {
+            "type": "h3",
+            "text": "For the people providing care"
+          },
+          {
+            "type": "p",
+            "text": "Spend less time on routine tasks and more time with residents."
+          },
+          {
+            "type": "h3",
+            "text": "For families and loved ones"
+          },
+          {
+            "type": "p",
+            "text": "Call in remotely and join activities together."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "image",
+            "src": "/assets/tess-care-session.webp",
+            "alt": "An older person and care worker using TESS together in a care home"
+          },
+          {
+            "type": "image",
+            "src": "/assets/tess-care-bedside.webp",
+            "alt": "A hospital patient using the TESS communication screen from their bedside"
+          },
+          {
+            "type": "image",
+            "src": "/assets/tess-care-game.webp",
+            "alt": "A patient and nurse sharing a game on TESS"
+          },
+          {
+            "type": "image",
+            "src": "/assets/tess-care-team.webp",
+            "alt": "Two care team members with a TESS screen showing British Sign Language"
+          },
+          {
+            "type": "image",
+            "src": "/assets/tess-care-ward.webp",
+            "alt": "Care team members standing beside a TESS screen in a ward"
+          },
+          {
+            "type": "p",
+            "text": "Image 1 of 5"
+          },
+          {
+            "type": "p",
+            "text": "Meet TESS"
+          },
+          {
+            "type": "h2",
+            "text": "Little moments. Lasting meaning."
+          },
+          {
+            "type": "p",
+            "text": "Something to listen to. Something to talk about. Something to enjoy together."
+          },
+          {
+            "type": "p",
+            "text": "Residents can explore activities with carers or family joining remotely. Care teams can use TESS engagement analytics to support CQC evidence."
+          },
+          {
+            "type": "link",
+            "text": "Explore TESS",
+            "href": "https://tess.truselv.co.uk"
+          },
+          {
+            "type": "link",
+            "text": "Book a demo",
+            "href": "/book-demo?product=TESS"
+          },
+          {
+            "type": "p",
+            "text": "Illustrative care-setting imagery."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "h3",
+            "text": "Good care technology starts with trust."
+          },
+          {
+            "type": "p",
+            "text": "Our approach to safety, privacy and responsible implementation."
+          },
+          {
+            "type": "link",
+            "text": "Visit the trust centre",
+            "href": "/trust"
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A conversation is a good start"
+          },
+          {
+            "type": "h2",
+            "text": "Make more room for person-centred care."
+          },
+          {
+            "type": "p",
+            "text": "Let’s explore what Bedbord and TESS could bring to your setting."
+          },
+          {
+            "type": "link",
+            "text": "Book a demo",
+            "href": "/book-demo"
+          }
+        ]
+      }
+    ]
+  },
+  "bedbord": {
+    "title": "Bedbord — a clearer, more personal bedside",
+    "description": "Explore the digital alternative to bedside whiteboards: clearer information, personal preferences and a practical time-saving calculator.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Bedbord by TruSelv"
+          },
+          {
+            "type": "h1",
+            "text": "A clearer picture. A more personal bedside."
+          },
+          {
+            "type": "p",
+            "text": "Replace the handwritten whiteboard with a digital bedside display that makes important information easier to see, and the person easier to know."
+          },
+          {
+            "type": "link",
+            "text": "From whiteboard to Bedbord",
+            "href": "#comparison"
+          },
+          {
+            "type": "p",
+            "text": "Your browser cannot play this video. Download the video."
+          },
+          {
+            "type": "link",
+            "text": "Download the video",
+            "href": "/assets/bedbord.mp4"
+          },
+          {
+            "type": "p",
+            "text": "See what this could look like in your care setting."
+          },
+          {
+            "type": "link",
+            "text": "Book a demo",
+            "href": "/book-demo?product=Bedbord"
+          }
+        ]
+      },
+      {
+        "id": "benefits",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "From a task to a useful conversation"
+          },
+          {
+            "type": "h2",
+            "text": "Less rewriting. More understanding."
+          },
+          {
+            "type": "p",
+            "text": "A whiteboard is only useful when it is readable and up to date. Bedbord gives teams a different way to approach that daily work."
+          },
+          {
+            "type": "h3",
+            "text": "Clarity at a glance"
+          },
+          {
+            "type": "p",
+            "text": "A consistent, legible layout gives useful bedside information a clear home, without fading marker or smudged handwriting."
+          },
+          {
+            "type": "h3",
+            "text": "Time back for care"
+          },
+          {
+            "type": "p",
+            "text": "Explore how digital updates could reduce time spent erasing and rewriting boards. Measure the difference in your own setting."
+          },
+          {
+            "type": "h3",
+            "text": "The person, made visible"
+          },
+          {
+            "type": "p",
+            "text": "Make space for preferences, interests and “what matters to me”, alongside agreed bedside information."
+          },
+          {
+            "type": "h3",
+            "text": "Rethink consumables"
+          },
+          {
+            "type": "p",
+            "text": "Reduce reliance on board markers and paper labels. Assess this alongside device energy, hardware life and disposal."
+          }
+        ]
+      },
+      {
+        "id": "comparison",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A practical comparison"
+          },
+          {
+            "type": "h2",
+            "text": "Keep the purpose. Change the board."
+          },
+          {
+            "type": "table",
+            "rows": [
+              [
+                "At the bedside",
+                "Traditional whiteboard",
+                "With Bedbord"
+              ],
+              [
+                "Readability",
+                "Depends on handwriting, marker condition and available space.",
+                "A consistent digital layout with clear text and structured sections."
+              ],
+              [
+                "Updating information",
+                "Erase, rewrite and check each board.",
+                "Digital updates; connected workflows subject to local integration and validation."
+              ],
+              [
+                "Knowing the person",
+                "Limited space for interests and preferences.",
+                "Dedicated room for what matters to the person."
+              ],
+              [
+                "Materials & upkeep",
+                "Markers, board erasers and replacement labels.",
+                "Less need for writing consumables; the display still needs approved cleaning."
+              ],
+              [
+                "Operational needs",
+                "Works without power or a network.",
+                "Requires power, appropriate connectivity and an agreed downtime process."
+              ],
+              [
+                "Information safety",
+                "Manual checks and local privacy practices.",
+                "Agreed visibility, update responsibilities and checks for stale or incorrect information."
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "A digital display supports communication. Staff must still verify identity and clinical information using the organisation’s approved records and procedures."
+          }
+        ]
+      },
+      {
+        "id": "person",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "What matters to me"
+          },
+          {
+            "type": "h2",
+            "text": "See the individual. Start a conversation."
+          },
+          {
+            "type": "p",
+            "text": "“Please call me Janie.” “I love being in my garden.”"
+          },
+          {
+            "type": "p",
+            "text": "Small details can open the door to more personal care. Bedbord makes room for preferences and familiar interests so the person is present in the conversation."
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Preferred name and communication preferences",
+              "Personal interests and what matters today",
+              "Locally agreed information and daily goals"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Display only information agreed with the person and care team. Photos and personal details need appropriate permission and visibility controls."
+          },
+          {
+            "type": "image",
+            "src": "/assets/bedbord-screen.webp",
+            "alt": "Illustrative Bedbord interface with patient information and a What Matters to Me section"
+          },
+          {
+            "type": "p",
+            "text": "Illustrative interface. Configuration and available features are confirmed during discovery."
+          }
+        ]
+      },
+      {
+        "id": "value",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Make a measured decision"
+          },
+          {
+            "type": "h2",
+            "text": "What could a few minutes give back?"
+          },
+          {
+            "type": "p",
+            "text": "Use your own bed count and daily board-maintenance time to estimate hours that could be released. Add staffing costs and a supplier quote to explore a first-year business case."
+          },
+          {
+            "type": "p",
+            "text": "Count only avoidable erasing and rewriting. Device cleaning and clinical verification remain part of safe care."
+          },
+          {
+            "type": "link",
+            "text": "Explore the time & ROI calculator",
+            "href": "/roi-calculator"
+          },
+          {
+            "type": "p",
+            "text": "An illustrative starting point"
+          },
+          {
+            "type": "p",
+            "text": "per year if a 24-bed ward saves 5 minutes per occupied bed, per day, at 100% occupancy."
+          },
+          {
+            "type": "p",
+            "text": "24 × 5 × 365 ÷ 60. An example calculation, not a measured TruSelv result or a promise of savings."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "From discovery to a considered pilot"
+          },
+          {
+            "type": "h2",
+            "text": "Designed to fit your setting."
+          },
+          {
+            "type": "h3",
+            "text": "Start with the workflow"
+          },
+          {
+            "type": "p",
+            "text": "Look at how your team updates boards today, who uses the information and where the friction is."
+          },
+          {
+            "type": "h3",
+            "text": "Agree the safeguards"
+          },
+          {
+            "type": "p",
+            "text": "Review information governance, display placement, clinical safety, cleaning and downtime arrangements."
+          },
+          {
+            "type": "h3",
+            "text": "Test what changes"
+          },
+          {
+            "type": "p",
+            "text": "Agree a small pilot, train the team and compare readability, maintenance time and user feedback."
+          },
+          {
+            "type": "link",
+            "text": "Download the Bedbord brief",
+            "href": "/downloads/bedbord-product-brief.pdf"
+          },
+          {
+            "type": "link",
+            "text": "Review our safety approach",
+            "href": "/safety"
+          }
+        ]
+      },
+      {
+        "id": "questions",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Good questions"
+          },
+          {
+            "type": "h2",
+            "text": "Before you change the board."
+          },
+          {
+            "type": "faq",
+            "question": "Does Bedbord automatically connect to our records system?",
+            "answer": "Integration depends on your records system, available interfaces and local approvals. Discovery establishes what can be connected and how data will be validated. We do not promise universal plug-and-play integration."
+          },
+          {
+            "type": "faq",
+            "question": "Does a digital board still need cleaning?",
+            "answer": "Yes. The display and any touch surfaces still need cleaning using the approved device instructions and your infection prevention policy. The time calculator concerns avoidable board writing and erasing, not essential hygiene."
+          },
+          {
+            "type": "faq",
+            "question": "Can Bedbord replace the clinical record?",
+            "answer": "No. Bedbord is a communication display. Use your approved clinical record, patient identity checks and local escalation procedures for clinical decisions."
+          },
+          {
+            "type": "faq",
+            "question": "What happens if power or connectivity is lost?",
+            "answer": "Agree a local fallback before use. Staff need to know when information is unavailable or stale and return to approved records and communication processes. Ask for the release-specific downtime behaviour during assessment."
+          },
+          {
+            "type": "faq",
+            "question": "How much does Bedbord cost?",
+            "answer": "We quote for your setting, device requirements, installation, software and any integration. Book a demonstration to start a scoped conversation."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A conversation is a good start"
+          },
+          {
+            "type": "h2",
+            "text": "A more connected bedside starts with a conversation."
+          },
+          {
+            "type": "p",
+            "text": "Tell us about your ward, care home or care organisation."
+          },
+          {
+            "type": "link",
+            "text": "Book a demo",
+            "href": "/book-demo"
+          }
+        ]
+      }
+    ]
+  },
+  "tess": {
+    "title": "TESS — activities, connection and family",
+    "description": "TESS gives carers more ways to engage residents and lets family join activities remotely.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "TESS by TruSelv"
+          },
+          {
+            "type": "h1",
+            "text": "More moments that matter."
+          },
+          {
+            "type": "p",
+            "text": "Activities that bring residents, carers and family together. Family can call in remotely and join in."
+          },
+          {
+            "type": "link",
+            "text": "Book a TESS demo",
+            "href": "/book-demo?product=TESS"
+          },
+          {
+            "type": "link",
+            "text": "Explore the benefits",
+            "href": "#benefits"
+          },
+          {
+            "type": "image",
+            "src": "/assets/tess-care-session.webp",
+            "alt": "An older person and care worker using TESS together in a care home"
+          },
+          {
+            "type": "image",
+            "src": "/assets/tess-care-bedside.webp",
+            "alt": "A hospital patient using the TESS communication screen from their bedside"
+          },
+          {
+            "type": "image",
+            "src": "/assets/tess-care-game.webp",
+            "alt": "A patient and nurse sharing a game on TESS"
+          },
+          {
+            "type": "image",
+            "src": "/assets/tess-care-team.webp",
+            "alt": "Two care team members with a TESS screen showing British Sign Language"
+          },
+          {
+            "type": "image",
+            "src": "/assets/tess-care-ward.webp",
+            "alt": "Care team members standing beside a TESS screen in a ward"
+          },
+          {
+            "type": "p",
+            "text": "Image 1 of 5"
+          },
+          {
+            "type": "p",
+            "text": "See what this could look like in your care setting."
+          },
+          {
+            "type": "link",
+            "text": "Book a demo",
+            "href": "/book-demo?product=TESS"
+          }
+        ]
+      },
+      {
+        "id": "benefits",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Care is personal. So is connection."
+          },
+          {
+            "type": "h2",
+            "text": "Connect. Take part. Share a moment."
+          },
+          {
+            "type": "p",
+            "text": "TESS gives carers more ways to engage residents in everyday activities."
+          },
+          {
+            "type": "p",
+            "text": "Family members can call in remotely and take part in activities together."
+          },
+          {
+            "type": "p",
+            "text": "Choose touch, a keyboard, a mouse or a stylus to find a comfortable way to take part, using compatible accessories."
+          },
+          {
+            "type": "image",
+            "src": "/assets/tess-care-game.webp",
+            "alt": "A patient and nurse sharing a game on a TESS screen"
+          },
+          {
+            "type": "p",
+            "text": "Illustrative care-setting imagery."
+          }
+        ]
+      },
+      {
+        "id": "activities",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Follow what interests you"
+          },
+          {
+            "type": "h2",
+            "text": "Different ways to connect. One place to begin."
+          },
+          {
+            "type": "p",
+            "text": "Explore the available activities in a demo. Features, content and compatibility vary by app release and plan."
+          },
+          {
+            "type": "h3",
+            "text": "Conversation & AI chat"
+          },
+          {
+            "type": "p",
+            "text": "Prompts and conversation to explore together. AI can get things wrong; use it for engagement, never as clinical advice."
+          },
+          {
+            "type": "h3",
+            "text": "Communication & signs"
+          },
+          {
+            "type": "p",
+            "text": "Explore communication tools and sign-based activities with support suited to the person. These do not replace a qualified interpreter."
+          },
+          {
+            "type": "h3",
+            "text": "Games & discovery"
+          },
+          {
+            "type": "p",
+            "text": "Choose an activity that matches the person’s interests, energy and preferences. Enjoy taking part without pressure to perform."
+          },
+          {
+            "type": "h3",
+            "text": "Reminiscence"
+          },
+          {
+            "type": "p",
+            "text": "Make room for familiar subjects, shared stories and the experiences that matter to someone."
+          },
+          {
+            "type": "h3",
+            "text": "Radio & entertainment"
+          },
+          {
+            "type": "p",
+            "text": "Listen, watch and share favourites. Available services depend on connectivity, location and any third-party accounts or licences."
+          },
+          {
+            "type": "h3",
+            "text": "Shared participation"
+          },
+          {
+            "type": "p",
+            "text": "Family can join remotely, share an activity and spend time together."
+          }
+        ]
+      },
+      {
+        "id": "tablet",
+        "blocks": [
+          {
+            "type": "image",
+            "src": "/assets/tess-care-team.webp",
+            "alt": "Care team members using a TESS screen to support communication"
+          },
+          {
+            "type": "p",
+            "text": "Start with your setting"
+          },
+          {
+            "type": "h2",
+            "text": "See TESS in action."
+          },
+          {
+            "type": "p",
+            "text": "Every care environment is different. We begin with a demonstration so we can understand who will use TESS, how it will fit into everyday care and which setup is appropriate."
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Explore communication and engagement features",
+              "Discuss shared and resident-dedicated use",
+              "Review implementation, support and device options"
+            ]
+          },
+          {
+            "type": "link",
+            "text": "Book a TESS demo",
+            "href": "/book-demo?product=TESS"
+          }
+        ]
+      },
+      {
+        "id": "download",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Already have a tablet?"
+          },
+          {
+            "type": "h2",
+            "text": "Make room for TESS on your own device."
+          },
+          {
+            "type": "p",
+            "text": "The app is intended for compatible iPad and Android tablets, with a free download."
+          },
+          {
+            "type": "p",
+            "text": "Check availability and device requirements with us. Ask us which features are available for your device."
+          },
+          {
+            "type": "link",
+            "text": "Ask about availability on App Store",
+            "href": "/contact?topic=TESS%20iPad%20app%20availability"
+          },
+          {
+            "type": "link",
+            "text": "Ask about availability on Google Play",
+            "href": "/contact?topic=TESS%20Android%20app%20availability"
+          },
+          {
+            "type": "p",
+            "text": "Store listings and minimum operating-system requirements have not yet been published on this website. The links above help you ask about the right version for your device."
+          }
+        ]
+      },
+      {
+        "id": "questions",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A little more detail"
+          },
+          {
+            "type": "h2",
+            "text": "Your TESS questions."
+          },
+          {
+            "type": "faq",
+            "question": "How do we choose the right TESS setup?",
+            "answer": "Book a demonstration so we can understand who will use TESS, how it will fit into everyday care and whether personal, shared or resident-dedicated use is appropriate."
+          },
+          {
+            "type": "faq",
+            "question": "Is TESS a medical treatment?",
+            "answer": "TESS is presented here as an engagement and communication experience. We do not claim it diagnoses, treats or prevents any condition. Activities should be chosen around individual preferences and support needs."
+          },
+          {
+            "type": "faq",
+            "question": "Can we use TESS in a care home?",
+            "answer": "TESS is designed with shared and supported use in care settings in mind. Ask us about device management, hygiene instructions, account permissions and shared-device use before ordering for your organisation."
+          },
+          {
+            "type": "faq",
+            "question": "Can I try it before buying?",
+            "answer": "Yes—request a free demonstration and tell us who will be using TESS. We can discuss the activities, interaction options and requirements relevant to your setting."
+          },
+          {
+            "type": "faq",
+            "question": "Do I need an internet connection?",
+            "answer": "Online features, downloads and streaming require a suitable internet connection. Ask us to confirm any offline activities in the current app release."
+          },
+          {
+            "type": "link",
+            "text": "Download the TESS product brief",
+            "href": "/downloads/tess-product-brief.pdf"
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A conversation is a good start"
+          },
+          {
+            "type": "h2",
+            "text": "Let’s find your next shared moment."
+          },
+          {
+            "type": "p",
+            "text": "See TESS with your residents, patients or family in mind."
+          },
+          {
+            "type": "link",
+            "text": "Book a demo",
+            "href": "/book-demo"
+          }
+        ]
+      }
+    ]
+  },
+  "book-demo": {
+    "title": "Book a free product demo",
+    "description": "Request a free demonstration of Bedbord or TESS for your hospital, care home or family.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Let’s make care feel more human"
+          },
+          {
+            "type": "h1",
+            "text": "See it. Ask questions. Find your fit."
+          },
+          {
+            "type": "p",
+            "text": "Book a free demonstration of Bedbord, TESS or both. Tell us what matters in your setting and we’ll start there."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A conversation, built around you"
+          },
+          {
+            "type": "h2",
+            "text": "A useful first step."
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "Tell us about your setting Your people, your current workflow and what you would like to explore.",
+              "See the product in context Discuss the features, interaction options and practical requirements.",
+              "Choose what comes next A product question, a tailored quote or a scoped pilot. There’s no obligation to purchase."
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "Prefer to email?"
+          },
+          {
+            "type": "link",
+            "text": "support@truselv.co.uk",
+            "href": "mailto:support@truselv.co.uk"
+          },
+          {
+            "type": "h2",
+            "text": "Let’s arrange your demo."
+          },
+          {
+            "type": "p",
+            "text": "A free product conversation, tailored to your setting. We will agree a time with you by email."
+          },
+          {
+            "type": "p",
+            "text": "Please do not include patient details, medical records or other sensitive information."
+          },
+          {
+            "type": "link",
+            "text": "privacy notice",
+            "href": "/privacy"
+          },
+          {
+            "type": "p",
+            "text": "Review your request, then send it using your email app. No booking is made until we confirm a time."
+          }
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact us",
+    "description": "Contact TruSelv about Bedbord, TESS, product support, privacy or partnerships.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Contact TruSelv"
+          },
+          {
+            "type": "h1",
+            "text": "A good place to start talking."
+          },
+          {
+            "type": "p",
+            "text": "Product questions, partnerships or support. Tell us what you need and we’ll help you find the right next step."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "h3",
+            "text": "Email us"
+          },
+          {
+            "type": "link",
+            "text": "support@truselv.co.uk",
+            "href": "mailto:support@truselv.co.uk"
+          },
+          {
+            "type": "h3",
+            "text": "Call us"
+          },
+          {
+            "type": "link",
+            "text": "+44 7920 693839",
+            "href": "tel:+447920693839"
+          },
+          {
+            "type": "h3",
+            "text": "Correspondence address"
+          },
+          {
+            "type": "p",
+            "text": "We Are Super, High St, Weston-super-Mare BS23 1HL, United Kingdom"
+          },
+          {
+            "type": "p",
+            "text": "Please contact us before visiting or sending a product return."
+          },
+          {
+            "type": "h3",
+            "text": "Want to see the products?"
+          },
+          {
+            "type": "link",
+            "text": "Book a product demo",
+            "href": "/book-demo"
+          },
+          {
+            "type": "p",
+            "text": "This is a product enquiry channel, not an emergency or clinical advice service. If a product issue affects care, follow your organisation’s escalation procedure first."
+          },
+          {
+            "type": "h2",
+            "text": "How can we help?"
+          },
+          {
+            "type": "p",
+            "text": "For urgent care needs, use your care provider’s usual contact route."
+          },
+          {
+            "type": "p",
+            "text": "Please do not include patient details, medical records or other sensitive information."
+          },
+          {
+            "type": "link",
+            "text": "privacy notice",
+            "href": "/privacy"
+          },
+          {
+            "type": "p",
+            "text": "Review your request, then send it using your email app. No booking is made until we confirm a time."
+          }
+        ]
+      }
+    ]
+  },
+  "about": {
+    "title": "Our purpose",
+    "description": "Why TruSelv exists: digital healthcare designed around identity, dignity, connection and the person receiving care.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Our purpose"
+          },
+          {
+            "type": "h1",
+            "text": "Digital healthcare. Person-centred only."
+          },
+          {
+            "type": "p",
+            "text": "TruSelv develops digital experiences around the person receiving care. We want important information to feel clearer, participation to feel easier and care environments to feel more connected."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Why we exist"
+          },
+          {
+            "type": "h2",
+            "text": "Technology should leave room for humanity."
+          },
+          {
+            "type": "p",
+            "text": "TruSelv grew from experience on hospital wards, where small communication gaps can shape someone’s day."
+          },
+          {
+            "type": "p",
+            "text": "A name that is hard to read. A preference that gets missed. An opportunity for a conversation that never quite happens."
+          },
+          {
+            "type": "p",
+            "text": "Our focus is practical: Bedbord for a clearer and more personal bedside view, and TESS for communication and meaningful engagement. Each gives people another way to be seen and involved."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "What guides us"
+          },
+          {
+            "type": "h2",
+            "text": "Useful. Considered. Human."
+          },
+          {
+            "type": "h3",
+            "text": "Start with the person"
+          },
+          {
+            "type": "p",
+            "text": "Listen to individual preferences and lived experience. Make space for choice, agency and dignity."
+          },
+          {
+            "type": "h3",
+            "text": "Make things clearer"
+          },
+          {
+            "type": "p",
+            "text": "Use plain language, a calm interface and a clear purpose. Useful technology should be understandable."
+          },
+          {
+            "type": "h3",
+            "text": "Earn confidence"
+          },
+          {
+            "type": "p",
+            "text": "Be precise about capabilities, evidence and responsibilities. Good decisions need honest information."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "People behind the products"
+          },
+          {
+            "type": "h2",
+            "text": "Care experience. Shared purpose."
+          },
+          {
+            "type": "p",
+            "text": "Our founding team brings nursing, leadership, medicine and technology together around one idea: the person beyond the diagnosis."
+          },
+          {
+            "type": "link",
+            "text": "Meet our team",
+            "href": "/team"
+          },
+          {
+            "type": "p",
+            "text": "“To help every patient feel seen, informed, and cared for — beyond the diagnosis.”"
+          },
+          {
+            "type": "p",
+            "text": "Eric Tweneboah Founder, TruSelv"
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A conversation is a good start"
+          },
+          {
+            "type": "h2",
+            "text": "Make more room for person-centred care."
+          },
+          {
+            "type": "p",
+            "text": "Let’s explore what Bedbord and TESS could bring to your setting."
+          },
+          {
+            "type": "link",
+            "text": "Book a demo",
+            "href": "/book-demo"
+          }
+        ]
+      }
+    ]
+  },
+  "team": {
+    "title": "Our team",
+    "description": "Meet the people behind TruSelv, Bedbord and TESS.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Our team"
+          },
+          {
+            "type": "h1",
+            "text": "Different experience. The same human purpose."
+          },
+          {
+            "type": "p",
+            "text": "Meet the founding team behind Bedbord and TESS."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "image",
+            "src": "/assets/eric.webp",
+            "alt": "Eric Tweneboah"
+          },
+          {
+            "type": "p",
+            "text": "Founder & Chief Executive Officer"
+          },
+          {
+            "type": "h2",
+            "text": "Eric Tweneboah"
+          },
+          {
+            "type": "p",
+            "text": "Eric’s experience on hospital wards shaped TruSelv’s focus on the small communication gaps that affect patients and staff. He brings the company’s purpose into product direction: helping every person feel seen, informed and cared for."
+          },
+          {
+            "type": "image",
+            "src": "/assets/osam.webp",
+            "alt": "Osam-Frimpong Schandorf"
+          },
+          {
+            "type": "p",
+            "text": "Co-founder & Chief Technology Officer"
+          },
+          {
+            "type": "h2",
+            "text": "Osam-Frimpong Schandorf"
+          },
+          {
+            "type": "p",
+            "text": "A medical doctor and technologist, Osam-Frimpong brings medicine and programming together in TruSelv’s product architecture and clinical integration approach, with a focus on useful and understandable technology."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A conversation is a good start"
+          },
+          {
+            "type": "h2",
+            "text": "Let’s build a more personal care experience."
+          },
+          {
+            "type": "p",
+            "text": "Talk to us about your care setting, a pilot or a partnership."
+          },
+          {
+            "type": "link",
+            "text": "Book a demo",
+            "href": "/book-demo"
+          }
+        ]
+      }
+    ]
+  },
+  "partnerships": {
+    "title": "Partnerships",
+    "description": "Explore a Bedbord or TESS pilot, from discovery and local assessment to training, measurement and review.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Partnerships"
+          },
+          {
+            "type": "h1",
+            "text": "Better care technology starts with listening."
+          },
+          {
+            "type": "p",
+            "text": "Work with us to explore Bedbord or TESS in your hospital, care home or care organisation. A useful partnership starts with a shared understanding of the problem."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "An approach, not a fixed timetable"
+          },
+          {
+            "type": "h2",
+            "text": "From first conversation to an informed decision."
+          },
+          {
+            "type": "h3",
+            "text": "Listen & understand"
+          },
+          {
+            "type": "p",
+            "text": "Map the people, setting and current workflow. Agree the problem worth addressing and the product that fits."
+          },
+          {
+            "type": "h3",
+            "text": "Scope & assess"
+          },
+          {
+            "type": "p",
+            "text": "Review infrastructure, information governance, accessibility, safety and commercial requirements with the right people."
+          },
+          {
+            "type": "h3",
+            "text": "Pilot & learn"
+          },
+          {
+            "type": "p",
+            "text": "Define a small pilot, training and success measures. Compare a baseline with feedback and observations during use."
+          },
+          {
+            "type": "h3",
+            "text": "Review & decide"
+          },
+          {
+            "type": "p",
+            "text": "Consider benefits, burden, costs and any unresolved risks. Decide together whether to refine, expand or stop."
+          },
+          {
+            "type": "p",
+            "text": "Timelines, responsibilities and support arrangements are agreed in the proposal. We do not assume access to patient data or approval to deploy from a product enquiry."
+          },
+          {
+            "type": "link",
+            "text": "Discuss a partnership",
+            "href": "/contact?topic=Partnership"
+          },
+          {
+            "type": "link",
+            "text": "Download the pilot planning guide",
+            "href": "/downloads/pilot-planning-guide.pdf"
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A conversation is a good start"
+          },
+          {
+            "type": "h2",
+            "text": "Make more room for person-centred care."
+          },
+          {
+            "type": "p",
+            "text": "Let’s explore what Bedbord and TESS could bring to your setting."
+          },
+          {
+            "type": "link",
+            "text": "Book a demo",
+            "href": "/book-demo"
+          }
+        ]
+      }
+    ]
+  },
+  "resources": {
+    "title": "Resources & downloads",
+    "description": "Download Bedbord and TESS product briefs, a pilot planning guide, a procurement checklist and consumer cancellation form.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Resources"
+          },
+          {
+            "type": "h1",
+            "text": "Useful reading. Clear next steps."
+          },
+          {
+            "type": "p",
+            "text": "Practical product briefs and planning tools to help you explore Bedbord and TESS with your team."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "8 resources"
+          },
+          {
+            "type": "h2",
+            "text": "Bedbord product brief"
+          },
+          {
+            "type": "p",
+            "text": "The digital whiteboard alternative, its practical benefits and questions for your first conversation."
+          },
+          {
+            "type": "p",
+            "text": "September 2026 · Version 1.0"
+          },
+          {
+            "type": "link",
+            "text": "Download PDF",
+            "href": "/downloads/bedbord-product-brief.pdf"
+          },
+          {
+            "type": "h2",
+            "text": "TESS product brief"
+          },
+          {
+            "type": "p",
+            "text": "Explore the TESS experience, activities and questions to discuss during a demonstration."
+          },
+          {
+            "type": "p",
+            "text": "September 2026 · Version 1.0"
+          },
+          {
+            "type": "link",
+            "text": "Download PDF",
+            "href": "/downloads/tess-product-brief.pdf"
+          },
+          {
+            "type": "h2",
+            "text": "TESS Standard and Organisation guide"
+          },
+          {
+            "type": "p",
+            "text": "Understand who each TESS service is for, how accounts and tablets work, and which management controls organisations receive."
+          },
+          {
+            "type": "p",
+            "text": "September 2026 · Version 1.0"
+          },
+          {
+            "type": "link",
+            "text": "Download PDF",
+            "href": "/downloads/tess-standard-and-organisation-guide.pdf"
+          },
+          {
+            "type": "h2",
+            "text": "Pilot planning guide"
+          },
+          {
+            "type": "p",
+            "text": "A practical framework for agreeing scope, responsibilities, a baseline and success measures."
+          },
+          {
+            "type": "p",
+            "text": "September 2026 · Version 1.0"
+          },
+          {
+            "type": "link",
+            "text": "Download PDF",
+            "href": "/downloads/pilot-planning-guide.pdf"
+          },
+          {
+            "type": "h2",
+            "text": "Procurement discussion checklist"
+          },
+          {
+            "type": "p",
+            "text": "Questions for safety, data protection, integration, accessibility and ongoing support."
+          },
+          {
+            "type": "p",
+            "text": "September 2026 · Version 1.0"
+          },
+          {
+            "type": "link",
+            "text": "Download PDF",
+            "href": "/downloads/procurement-checklist.pdf"
+          },
+          {
+            "type": "h2",
+            "text": "Cancellation form"
+          },
+          {
+            "type": "p",
+            "text": "A simple printable form for consumers who want to cancel an eligible distance order."
+          },
+          {
+            "type": "p",
+            "text": "September 2026 · Version 1.0"
+          },
+          {
+            "type": "link",
+            "text": "Download PDF",
+            "href": "/downloads/cancellation-form.pdf"
+          },
+          {
+            "type": "h2",
+            "text": "Website privacy notice"
+          },
+          {
+            "type": "p",
+            "text": "A downloadable copy of the website privacy notice, including enquiry handling and your rights."
+          },
+          {
+            "type": "p",
+            "text": "September 2026 · Version 1.0"
+          },
+          {
+            "type": "link",
+            "text": "Download PDF",
+            "href": "/downloads/website-privacy-notice.pdf"
+          },
+          {
+            "type": "h2",
+            "text": "TruSelv company overview"
+          },
+          {
+            "type": "p",
+            "text": "Our purpose, two flagship products, founding team and approach to partnership in one short introduction."
+          },
+          {
+            "type": "p",
+            "text": "September 2026 · Version 1.0"
+          },
+          {
+            "type": "link",
+            "text": "Download PDF",
+            "href": "/downloads/truselv-company-overview.pdf"
+          },
+          {
+            "type": "p",
+            "text": "No resources match your search. Try another word or select All."
+          },
+          {
+            "type": "p",
+            "text": "These guides support discovery and discussion. They are not product certifications, release-specific operating instructions or evidence of a clinical deployment. Accessible web versions of the product information and privacy notice are available on this site; contact us for another format."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Build a considered business case"
+          },
+          {
+            "type": "h2",
+            "text": "Use your numbers. Explore the difference."
+          },
+          {
+            "type": "p",
+            "text": "Estimate the time associated with board maintenance and compare it with your proposed digital workflow."
+          },
+          {
+            "type": "link",
+            "text": "Open the time & ROI calculator",
+            "href": "/roi-calculator"
+          },
+          {
+            "type": "h3",
+            "text": "Looking for release-specific evidence?"
+          },
+          {
+            "type": "p",
+            "text": "Tell us which product and care setting you are assessing. We can discuss the required information, current availability and who needs to review it."
+          },
+          {
+            "type": "link",
+            "text": "Visit the trust centre",
+            "href": "/trust"
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A conversation is a good start"
+          },
+          {
+            "type": "h2",
+            "text": "Make more room for person-centred care."
+          },
+          {
+            "type": "p",
+            "text": "Let’s explore what Bedbord and TESS could bring to your setting."
+          },
+          {
+            "type": "link",
+            "text": "Book a demo",
+            "href": "/book-demo"
+          }
+        ]
+      }
+    ]
+  },
+  "roi-calculator": {
+    "title": "Bedbord time & ROI calculator",
+    "description": "Estimate potential staff time released and model Bedbord costs using your own assumptions, with transparent formulas and printable results.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Bedbord · Time & ROI calculator"
+          },
+          {
+            "type": "h1",
+            "text": "A few minutes. A bigger picture."
+          },
+          {
+            "type": "p",
+            "text": "Explore an illustrative business case using your own assumptions. This calculator estimates released staff capacity; it does not predict clinical outcomes or guaranteed cash savings."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Include only avoidable writing and erasing in board-work time. Keep essential device cleaning and clinical checks in your digital estimate. Running costs should include software, support, energy and replacement provision."
+          },
+          {
+            "type": "p",
+            "text": "Please enter valid numbers within the displayed limits."
+          },
+          {
+            "type": "p",
+            "text": "Your illustrative annual estimate"
+          },
+          {
+            "type": "p",
+            "text": "Illustrative only. Validate assumptions in a pilot. Negative values mean the proposed workflow uses more time or costs more than the estimated benefit."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Transparent by design"
+          },
+          {
+            "type": "h2",
+            "text": "What goes into the estimate."
+          },
+          {
+            "type": "h3",
+            "text": "Annual hours"
+          },
+          {
+            "type": "p",
+            "text": "Beds × occupancy ÷ 100 × operating days × (current minutes − digital minutes) ÷ 60."
+          },
+          {
+            "type": "h3",
+            "text": "First-year value"
+          },
+          {
+            "type": "p",
+            "text": "Released hours × staff cost, plus avoidable consumables, minus annual running costs and one-off project costs."
+          },
+          {
+            "type": "h3",
+            "text": "ROI and payback"
+          },
+          {
+            "type": "p",
+            "text": "First-year ROI = net modelled value ÷ total first-year costs × 100. Payback = one-off costs ÷ annual net benefit before one-off costs × 12 months. Payback is only shown when annual net benefit is positive and an upfront cost has been entered."
+          },
+          {
+            "type": "h3",
+            "text": "What this leaves out"
+          },
+          {
+            "type": "p",
+            "text": "Financing, discounting, tax, cost inflation and any unentered costs. Time released is staff capacity and only becomes a cash saving if your organisation can actually reduce expenditure. This is not a product performance study."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A conversation is a good start"
+          },
+          {
+            "type": "h2",
+            "text": "Put the assumptions to the test."
+          },
+          {
+            "type": "p",
+            "text": "Talk to us about a scoped Bedbord pilot and a tailored quote."
+          },
+          {
+            "type": "link",
+            "text": "Book a demo",
+            "href": "/book-demo"
+          }
+        ]
+      }
+    ]
+  },
+  "support": {
+    "title": "FAQs & product support",
+    "description": "Answers to common Bedbord and TESS questions, plus practical routes for product support, accessibility and order help.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Help & support"
+          },
+          {
+            "type": "h1",
+            "text": "A little help. A clearer next step."
+          },
+          {
+            "type": "p",
+            "text": "Find answers about Bedbord, TESS, ordering and product support."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "faq",
+            "question": "Which product should I explore?",
+            "answer": "Bedbord is for bedside information and a more personal alternative to whiteboards. TESS is for tablet-based communication and engagement. A demo can cover either product or both."
+          },
+          {
+            "type": "faq",
+            "question": "How do I request a demonstration?",
+            "answer": "Use the demo request form. Tell us about your setting, product of interest and what you want to see. We’ll agree a time with you by email."
+          },
+          {
+            "type": "link",
+            "text": "demo request form",
+            "href": "/book-demo"
+          },
+          {
+            "type": "faq",
+            "question": "Where can I find the TESS app?",
+            "answer": "Visit the TESS app section for current availability information. We will publish verified App Store and Google Play listings there when available."
+          },
+          {
+            "type": "link",
+            "text": "TESS app section",
+            "href": "https://tess.truselv.co.uk"
+          },
+          {
+            "type": "faq",
+            "question": "How do I report a product issue?",
+            "answer": "Contact support@truselv.co.uk with the product, device model, app version, approximate time and a description. Do not include patient records or screenshots containing personal information."
+          },
+          {
+            "type": "link",
+            "text": "support@truselv.co.uk",
+            "href": "mailto:support@truselv.co.uk"
+          },
+          {
+            "type": "faq",
+            "question": "What if displayed information looks wrong?",
+            "answer": "Use your approved source record and local clinical checks. Follow your organisation’s escalation and downtime process. Then report the issue to your local product lead and TruSelv without sharing patient data through this website."
+          },
+          {
+            "type": "faq",
+            "question": "How do I clean a device?",
+            "answer": "Follow the supplied manufacturer’s instructions and your organisation’s infection prevention policy. Do not infer cleaning compatibility from product photographs or use an unapproved chemical."
+          },
+          {
+            "type": "faq",
+            "question": "Can I request a more accessible document?",
+            "answer": "Yes. Tell us the document and format you need using the contact page. We will discuss an accessible alternative."
+          },
+          {
+            "type": "link",
+            "text": "contact page",
+            "href": "/contact?topic=Accessibility%20request"
+          },
+          {
+            "type": "faq",
+            "question": "How do I cancel or return an order?",
+            "answer": "Visit delivery & returns for the process and a downloadable cancellation form. Please contact us before sending hardware to our correspondence address."
+          },
+          {
+            "type": "link",
+            "text": "delivery & returns",
+            "href": "/returns"
+          },
+          {
+            "type": "faq",
+            "question": "Do you offer 24-hour support?",
+            "answer": "Support hours, response targets and escalation routes are agreed in the relevant product or organisation contract. This website does not promise 24-hour monitoring or emergency support."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A conversation is a good start"
+          },
+          {
+            "type": "h2",
+            "text": "Let’s answer your product questions."
+          },
+          {
+            "type": "p",
+            "text": "Book a demo to explore Bedbord or TESS in your setting."
+          },
+          {
+            "type": "link",
+            "text": "Book a demo",
+            "href": "/book-demo"
+          }
+        ]
+      }
+    ]
+  },
+  "facility": {
+    "title": "TESS facility access",
+    "description": "Information for care homes using TESS, including facility onboarding, device and licence management, and responsible usage insight.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For TESS care facilities"
+          },
+          {
+            "type": "h1",
+            "text": "One clear view. For your whole setting."
+          },
+          {
+            "type": "p",
+            "text": "Facility access is provided after onboarding. Your authorised team can review TESS activity, manage devices and maintain the resident profiles needed for a more personal experience."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Designed for authorised teams"
+          },
+          {
+            "type": "h2",
+            "text": "Understand the experience. Support the people using it."
+          },
+          {
+            "type": "p",
+            "text": "Give each care home a clear, private view of its own TESS service—without mixing its information with another organisation."
+          },
+          {
+            "type": "link",
+            "text": "Arrange facility onboarding",
+            "href": "/book-demo?product=TESS"
+          },
+          {
+            "type": "link",
+            "text": "Contact support",
+            "href": "/contact?topic=Product%20support"
+          },
+          {
+            "type": "p",
+            "text": "Facility portal"
+          },
+          {
+            "type": "h3",
+            "text": "Your secure workspace"
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For care teams"
+          },
+          {
+            "type": "h2",
+            "text": "Activity and engagement."
+          },
+          {
+            "type": "p",
+            "text": "Use CQC-relevant analytics to support evidence and service improvement."
+          },
+          {
+            "type": "h3",
+            "text": "Maintain resident profiles"
+          },
+          {
+            "type": "p",
+            "text": "Record the minimum information needed to personalise TESS, such as name and date of birth, only for residents with an approved lawful basis and authorised access."
+          },
+          {
+            "type": "h3",
+            "text": "Manage devices & licences"
+          },
+          {
+            "type": "p",
+            "text": "Register each tablet, assign it to a facility, monitor licence status and keep a clear inventory of active devices."
+          },
+          {
+            "type": "h3",
+            "text": "Review service insight"
+          },
+          {
+            "type": "p",
+            "text": "See aggregate activity and engagement trends. Analytics support your evidence; they do not determine compliance."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Access is issued after onboarding"
+          },
+          {
+            "type": "h2",
+            "text": "A safer way to start."
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "Agree your facility setup Confirm the organisation, the authorised administrators, devices and licence terms.",
+              "Invite named users Each administrator receives their own account. Shared usernames and passwords should not be used.",
+              "Register devices & residents Set up TESS tablets and only the resident data needed for the agreed service.",
+              "Review and improve Use facility-level trends to guide training, activity planning and support conversations."
+            ]
+          },
+          {
+            "type": "h3",
+            "text": "Already an onboarded facility?"
+          },
+          {
+            "type": "p",
+            "text": "Your facility administrator can provide the secure portal address and help with access. If you have lost access, contact TruSelv support from your registered work email."
+          },
+          {
+            "type": "link",
+            "text": "Request access support",
+            "href": "mailto:support@truselv.co.uk?subject=Facility%20portal%20access"
+          },
+          {
+            "type": "p",
+            "text": "Never send usernames, passwords, resident records or date-of-birth information by email."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Privacy and governance"
+          },
+          {
+            "type": "h2",
+            "text": "Built for responsible use."
+          },
+          {
+            "type": "p",
+            "text": "The facility portal must be a separate, protected application. Resident data stays within the facility boundary, access is role based, and every sensitive action is auditable."
+          },
+          {
+            "type": "link",
+            "text": "Read our privacy notice",
+            "href": "/privacy"
+          },
+          {
+            "type": "link",
+            "text": "Visit the trust centre",
+            "href": "/trust"
+          }
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Privacy notice",
+    "description": "How TruSelv handles information from this website and the TESS and TESS Family services.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Trust & legal"
+          },
+          {
+            "type": "h1",
+            "text": "Privacy notice"
+          },
+          {
+            "type": "p",
+            "text": "How TruSelv handles information from this website and the TESS and TESS Family services."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "h2",
+            "text": "On this page"
+          },
+          {
+            "type": "link",
+            "text": "Who this notice covers",
+            "href": "#section-0"
+          },
+          {
+            "type": "link",
+            "text": "TESS Family, calls and shared moments",
+            "href": "#section-1"
+          },
+          {
+            "type": "link",
+            "text": "TESS information and providers",
+            "href": "#section-2"
+          },
+          {
+            "type": "link",
+            "text": "Information you provide",
+            "href": "#section-3"
+          },
+          {
+            "type": "link",
+            "text": "Browsing and providers",
+            "href": "#section-4"
+          },
+          {
+            "type": "link",
+            "text": "Why we use it",
+            "href": "#section-5"
+          },
+          {
+            "type": "link",
+            "text": "Sharing and international processing",
+            "href": "#section-6"
+          },
+          {
+            "type": "link",
+            "text": "Order emails",
+            "href": "#section-7"
+          },
+          {
+            "type": "link",
+            "text": "How long information is kept",
+            "href": "#section-8"
+          },
+          {
+            "type": "link",
+            "text": "TESS retention and deletion",
+            "href": "#section-9"
+          },
+          {
+            "type": "link",
+            "text": "Your rights",
+            "href": "#section-10"
+          },
+          {
+            "type": "link",
+            "text": "Changes and contact",
+            "href": "#section-11"
+          },
+          {
+            "type": "h2",
+            "text": "Who this notice covers"
+          },
+          {
+            "type": "p",
+            "text": "This notice covers the TruSelv marketing website and product, demo, support and order enquiries, plus the TESS app and TESS Family companion app and web service. Contact support@truselv.co.uk or write to We Are Super, High St, Weston-super-Mare BS23 1HL, United Kingdom for privacy questions. See company information for the website operator and contracting details."
+          },
+          {
+            "type": "link",
+            "text": "support@truselv.co.uk",
+            "href": "mailto:support@truselv.co.uk"
+          },
+          {
+            "type": "link",
+            "text": "company information",
+            "href": "/legal"
+          },
+          {
+            "type": "p",
+            "text": "Where a care organisation provides TESS to a resident or patient, that organisation is responsible for the information it decides to place in TESS and for giving its users relevant privacy information. TruSelv processes information needed to operate the service under the applicable agreement. This notice explains TruSelvâ€™s product handling and does not replace an organisationâ€™s own notice or deployment assessment."
+          },
+          {
+            "type": "h2",
+            "text": "TESS Family, calls and shared moments"
+          },
+          {
+            "type": "p",
+            "text": "TESS Family lets approved family connections share photos, videos and messages and make voice or video calls. To provide this, TESS processes connected account identifiers, display names, shared-media files and captions, call type, call status, call date and time, and technical information needed to establish a call. Camera and microphone permission is requested only when a person chooses to make or answer a voice or video call, or chooses media to share. Shared moments are available only to the approved people connected to that family space."
+          },
+          {
+            "type": "h2",
+            "text": "TESS information and providers"
+          },
+          {
+            "type": "p",
+            "text": "TESS account and feature use may involve names, email addresses, authentication information, profile and accessibility preferences, approved family connections, favourites, reminders, content selected or created in the app, camera and microphone input, approximate or precise location, care or contact information, and AI chat content. We use this information to authenticate users, provide the selected features, maintain security and diagnose service problems. Device permissions are optional and can be changed in device settings; a feature that needs a permission may not work if it is declined."
+          },
+          {
+            "type": "p",
+            "text": "TESS uses its own account service and Resend for transactional email delivery. Google Firebase Cloud Messaging may deliver optional app push notifications; Firebase is not used to authenticate TESS portal accounts. Calls use WebRTC technology and connection services needed to establish a call. Feature-specific providers may process information only when that feature is used, including weather, media and AI services. We do not sell personal information or use it for third-party advertising."
+          },
+          {
+            "type": "h2",
+            "text": "Information you provide"
+          },
+          {
+            "type": "p",
+            "text": "Enquiries may include your name, email, organisation, role, product of interest, postcode or ODS code, referral source and the message you choose to write. An order enquiry also includes the requested quantity and delivery postcode. Do not send patient records, health details, identity documents or payment-card information through these forms."
+          },
+          {
+            "type": "p",
+            "text": "Form information remains in the current page’s memory until you choose to send it. It is not saved to browser storage. In email mode, the site prepares a message for your email application; you choose whether to send it. Copying a message places it on your clipboard at your request."
+          },
+          {
+            "type": "h2",
+            "text": "Browsing and providers"
+          },
+          {
+            "type": "p",
+            "text": "The website serves its own fonts, images and videos and does not include advertising pixels, analytics trackers or embedded third-party video players. Hosting and network providers can receive ordinary request information, such as IP address, requested URL, user agent and time, to deliver and secure the site."
+          },
+          {
+            "type": "p",
+            "text": "The current static site is intended for GitHub Pages hosting. Read GitHub’s privacy statement for provider information. If the site is served through another provider, that deployment’s hosting arrangements must be reflected in this notice."
+          },
+          {
+            "type": "link",
+            "text": "GitHub’s privacy statement",
+            "href": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+          },
+          {
+            "type": "p",
+            "text": "Your email service processes messages you send. TruSelv’s email and, where enabled, form delivery providers process enquiries to deliver them to us. Enabled enquiry forms use Resend to deliver your message and reply address to support@truselv.co.uk. Delivery addresses are entered manually and passed to Stripe when opening secure checkout. Secure checkout embeds Stripe, which processes payment and delivery details; TruSelv does not receive card numbers. Read the Resend privacy notice and Stripe privacy notice."
+          },
+          {
+            "type": "link",
+            "text": "Resend privacy notice",
+            "href": "https://resend.com/legal/privacy-policy"
+          },
+          {
+            "type": "link",
+            "text": "Stripe privacy notice",
+            "href": "https://stripe.com/privacy"
+          },
+          {
+            "type": "h2",
+            "text": "Why we use it"
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Product and demo enquiries: to respond and arrange a conversation. Our basis is legitimate interests in handling business enquiries, or steps at your request before entering a contract where applicable.",
+              "Orders and support: to discuss or fulfil the relevant contract, resolve issues and maintain appropriate business records.",
+              "Security and service operation: legitimate interests in delivering and protecting the website and communications.",
+              "Legal requirements: to meet applicable accounting, tax, consumer or other legal obligations."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Acknowledging this notice is not consent to marketing. These forms do not subscribe you to a marketing list. We do not use these enquiries for automated decisions with legal or similarly significant effects."
+          },
+          {
+            "type": "h2",
+            "text": "Sharing and international processing"
+          },
+          {
+            "type": "p",
+            "text": "Information is shared only as needed with people handling the enquiry, service providers supporting delivery, or advisers and authorities where required by law or to establish or defend legal rights. We do not sell enquiry information for advertising."
+          },
+          {
+            "type": "p",
+            "text": "Provider infrastructure may process information outside the UK. Where a restricted international transfer is involved, an appropriate transfer mechanism must be in place. Contact us for information about the recipients and safeguards relevant to your enquiry. Do not infer UK-only hosting or a specific product data location from this marketing site."
+          },
+          {
+            "type": "h2",
+            "text": "Order emails"
+          },
+          {
+            "type": "p",
+            "text": "After Stripe confirms a paid TESS order, we use Resend to send the buyer an order confirmation and our support team an order notification. These messages include the order reference, items, amount paid, delivery option and shipping address. Email processing identifiers are retained with the Stripe order to prevent duplicate notifications. Payment-card details are not included in these emails."
+          },
+          {
+            "type": "h2",
+            "text": "How long information is kept"
+          },
+          {
+            "type": "p",
+            "text": "Enquiry information is kept while the conversation or support issue is active and for the period needed to handle follow-up, complaints or relevant legal obligations. Order and accounting records may need to be retained for statutory periods. Information that is no longer needed should be deleted or anonymised."
+          },
+          {
+            "type": "p",
+            "text": "Retention is determined by the type of enquiry, any resulting contract and applicable obligations. Ask us for the retention period or criteria that apply to your information. The marketing website itself does not store a persistent copy of form data or a shopping basket in your browser."
+          },
+          {
+            "type": "h2",
+            "text": "TESS retention and deletion"
+          },
+          {
+            "type": "p",
+            "text": "TESS account information is retained while the account is active. Shared moments and call-history records are retained until they are deleted by an authorised user, the related account is deleted, or they are removed under the applicable retention settings. You can request deletion of your TESS account and associated data through the app or the available account-deletion route. Some limited records may be retained when legally required or for security and fraud prevention."
+          },
+          {
+            "type": "h2",
+            "text": "Your rights"
+          },
+          {
+            "type": "p",
+            "text": "Depending on the circumstances, you can request access, correction, erasure, restriction or portability of your personal information, or object to processing based on legitimate interests. If processing relies on consent, you can withdraw it without affecting earlier lawful processing."
+          },
+          {
+            "type": "p",
+            "text": "Send a request to support@truselv.co.uk. We may need proportionate information to verify identity. Rights have conditions and exceptions; we will explain any that apply. You can also raise a concern with the Information Commissioner’s Office."
+          },
+          {
+            "type": "link",
+            "text": "support@truselv.co.uk",
+            "href": "mailto:support@truselv.co.uk"
+          },
+          {
+            "type": "link",
+            "text": "Information Commissioner’s Office",
+            "href": "https://ico.org.uk/for-the-public/"
+          },
+          {
+            "type": "h2",
+            "text": "Changes and contact"
+          },
+          {
+            "type": "p",
+            "text": "This version is dated 15 September 2026. Review the notice when providing new information, as services and providers may change. Product-data questions should also be directed to the care organisation responsible for your care."
+          },
+          {
+            "type": "p",
+            "text": "Contact: support@truselv.co.uk. A PDF copy of this notice is available."
+          },
+          {
+            "type": "link",
+            "text": "support@truselv.co.uk",
+            "href": "mailto:support@truselv.co.uk"
+          },
+          {
+            "type": "link",
+            "text": "PDF copy of this notice",
+            "href": "/downloads/website-privacy-notice.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  "cookies": {
+    "title": "Cookies & local storage",
+    "description": "A straightforward explanation of the technology used by this website.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Trust & legal"
+          },
+          {
+            "type": "h1",
+            "text": "Cookies & local storage"
+          },
+          {
+            "type": "p",
+            "text": "A straightforward explanation of the technology used by this website."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "h2",
+            "text": "On this page"
+          },
+          {
+            "type": "link",
+            "text": "What this website uses",
+            "href": "#section-0"
+          },
+          {
+            "type": "link",
+            "text": "Cookie preferences",
+            "href": "#section-1"
+          },
+          {
+            "type": "link",
+            "text": "Other websites and services",
+            "href": "#section-2"
+          },
+          {
+            "type": "link",
+            "text": "Your browser controls",
+            "href": "#section-3"
+          },
+          {
+            "type": "h2",
+            "text": "What this website uses"
+          },
+          {
+            "type": "p",
+            "text": "The marketing website code does not set cookies, use localStorage or sessionStorage, or install analytics, advertising or social media tracking scripts. When you choose secure checkout, Stripe’s embedded payment form loads and may use cookies and similar technology necessary for payment and fraud prevention. See Stripe’s cookie policy. It does not use third-party video embeds. Its fonts, images and videos are served as site assets."
+          },
+          {
+            "type": "link",
+            "text": "Stripe’s cookie policy",
+            "href": "https://stripe.com/legal/cookies-policy"
+          },
+          {
+            "type": "p",
+            "text": "A temporary basket quantity, calculator values and form entries are held in the current page’s memory. Reloading or leaving the page clears them. Browsers may independently retain autofill details under your own browser settings."
+          },
+          {
+            "type": "h2",
+            "text": "Cookie preferences"
+          },
+          {
+            "type": "p",
+            "text": "There are no optional tracking categories to accept or reject in this version. The Cookie preferences control in the footer explains this. It does not write a consent cookie because there are no optional tracking services to activate."
+          },
+          {
+            "type": "p",
+            "text": "If optional tracking is introduced later, this policy and any necessary controls must be updated before it runs."
+          },
+          {
+            "type": "h2",
+            "text": "Other websites and services"
+          },
+          {
+            "type": "p",
+            "text": "Opening an email application or app-store page takes you into another service. Payment checkout embeds Stripe within the shop page. That service may use its own storage, cookies and privacy controls. Your browser also caches downloaded resources to improve performance."
+          },
+          {
+            "type": "p",
+            "text": "Hosting infrastructure may process connection information to deliver and secure the site. See the privacy notice for more detail."
+          },
+          {
+            "type": "link",
+            "text": "privacy notice",
+            "href": "/privacy"
+          },
+          {
+            "type": "h2",
+            "text": "Your browser controls"
+          },
+          {
+            "type": "p",
+            "text": "You can control cookies, saved form data and cache through your browser. The information and product pages remain readable without optional storage. Contact support@truselv.co.uk if you notice a service that does not match this description."
+          },
+          {
+            "type": "link",
+            "text": "support@truselv.co.uk",
+            "href": "mailto:support@truselv.co.uk"
+          },
+          {
+            "type": "p",
+            "text": "Learn more from the ICO’s explanation of cookies."
+          },
+          {
+            "type": "link",
+            "text": "ICO’s explanation of cookies",
+            "href": "https://ico.org.uk/for-the-public/online/cookies/"
+          }
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Website terms",
+    "description": "The terms for browsing and using the TruSelv marketing website.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Trust & legal"
+          },
+          {
+            "type": "h1",
+            "text": "Website terms"
+          },
+          {
+            "type": "p",
+            "text": "The terms for browsing and using the TruSelv marketing website."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "h2",
+            "text": "On this page"
+          },
+          {
+            "type": "link",
+            "text": "Using this site",
+            "href": "#section-0"
+          },
+          {
+            "type": "link",
+            "text": "Product information",
+            "href": "#section-1"
+          },
+          {
+            "type": "link",
+            "text": "Resources and estimates",
+            "href": "#section-2"
+          },
+          {
+            "type": "link",
+            "text": "Intellectual property",
+            "href": "#section-3"
+          },
+          {
+            "type": "link",
+            "text": "Availability and external links",
+            "href": "#section-4"
+          },
+          {
+            "type": "link",
+            "text": "Liability and applicable law",
+            "href": "#section-5"
+          },
+          {
+            "type": "link",
+            "text": "Contact and updates",
+            "href": "#section-6"
+          },
+          {
+            "type": "h2",
+            "text": "Using this site"
+          },
+          {
+            "type": "p",
+            "text": "This website introduces TruSelv, Bedbord and TESS and provides routes to product enquiries and support. Use it lawfully and with respect for other people’s privacy. If you cannot use the site, contact us for an alternative route."
+          },
+          {
+            "type": "p",
+            "text": "A demo request is a request for contact. It does not confirm a meeting, deployment, purchase, delivery date or support service level. An order enquiry is not a contract of sale."
+          },
+          {
+            "type": "h2",
+            "text": "Product information"
+          },
+          {
+            "type": "p",
+            "text": "Product descriptions explain intended uses and areas to explore during discovery. The applicable specification, app release, included accessories, compatibility, pricing and terms must be confirmed before purchase or deployment. Images and films may be illustrative or synthetic and are not evidence of a clinical deployment, customer endorsement or final production bundle."
+          },
+          {
+            "type": "p",
+            "text": "Bedbord is presented as a bedside communication display and TESS as an engagement experience. Content on this website is not medical advice or a substitute for professional assessment, clinical records or emergency services."
+          },
+          {
+            "type": "h2",
+            "text": "Resources and estimates"
+          },
+          {
+            "type": "p",
+            "text": "Product briefs and planning checklists support discussion; they are not certifications, safety cases or release-specific instructions. The calculator uses user-entered assumptions to model time and value. It does not guarantee savings, clinical benefits or environmental improvements."
+          },
+          {
+            "type": "p",
+            "text": "Care organisations remain responsible for their local assessment, clinical decisions, procurement approvals and deployment responsibilities."
+          },
+          {
+            "type": "h2",
+            "text": "Intellectual property"
+          },
+          {
+            "type": "p",
+            "text": "TruSelv branding, site design and authored content are protected by applicable intellectual-property rights. You may read, download and share our published PDFs internally for product evaluation, with attribution and without altering their meaning. Do not imply an endorsement or use our brand as your own."
+          },
+          {
+            "type": "p",
+            "text": "Third-party marks remain the property of their owners. Local fonts are distributed under their supplied SIL Open Font Licences. Other uses of site material require permission unless permitted by law."
+          },
+          {
+            "type": "h2",
+            "text": "Availability and external links"
+          },
+          {
+            "type": "p",
+            "text": "We aim to keep information useful and accurate, but website access and content may change or be interrupted. We cannot guarantee uninterrupted availability. External links are provided for convenience and reference; their operators control their content and services."
+          },
+          {
+            "type": "p",
+            "text": "Do not attempt to disrupt the website, bypass security, introduce malicious software or collect information about other visitors."
+          },
+          {
+            "type": "h2",
+            "text": "Liability and applicable law"
+          },
+          {
+            "type": "p",
+            "text": "Nothing in these terms excludes liability that cannot lawfully be excluded, including for fraud or death or personal injury caused by negligence, or limits mandatory consumer rights. Product purchases are subject to the applicable sale agreement and statutory rights."
+          },
+          {
+            "type": "p",
+            "text": "These website terms are governed by the law of England and Wales. This does not take away mandatory consumer protections or rights to bring proceedings in a court available under applicable law."
+          },
+          {
+            "type": "h2",
+            "text": "Contact and updates"
+          },
+          {
+            "type": "p",
+            "text": "Contact support@truselv.co.uk with website questions. The date at the top identifies this version. Separate sales terms, the privacy notice and the acceptable use guidance explain other relevant matters."
+          },
+          {
+            "type": "link",
+            "text": "support@truselv.co.uk",
+            "href": "mailto:support@truselv.co.uk"
+          },
+          {
+            "type": "link",
+            "text": "sales terms",
+            "href": "/sales-terms"
+          },
+          {
+            "type": "link",
+            "text": "privacy notice",
+            "href": "/privacy"
+          },
+          {
+            "type": "link",
+            "text": "acceptable use guidance",
+            "href": "/acceptable-use"
+          }
+        ]
+      }
+    ]
+  },
+  "sales-terms": {
+    "title": "TESS sales & enquiry terms",
+    "description": "What the TESS offer means, how an enquiry works and what must be agreed before a purchase.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Trust & legal"
+          },
+          {
+            "type": "h1",
+            "text": "TESS sales & enquiry terms"
+          },
+          {
+            "type": "p",
+            "text": "What the TESS offer means, how an enquiry works and what must be agreed before a purchase."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "h2",
+            "text": "On this page"
+          },
+          {
+            "type": "link",
+            "text": "Enquiries and contract formation",
+            "href": "#section-0"
+          },
+          {
+            "type": "link",
+            "text": "The TESS offer",
+            "href": "#section-1"
+          },
+          {
+            "type": "link",
+            "text": "Price, taxes and delivery",
+            "href": "#section-2"
+          },
+          {
+            "type": "link",
+            "text": "Apps and digital content",
+            "href": "#section-3"
+          },
+          {
+            "type": "link",
+            "text": "Suitability and use",
+            "href": "#section-4"
+          },
+          {
+            "type": "link",
+            "text": "Cancellation, faults and returns",
+            "href": "#section-5"
+          },
+          {
+            "type": "link",
+            "text": "Help and complaints",
+            "href": "#section-6"
+          },
+          {
+            "type": "h2",
+            "text": "Enquiries and contract formation"
+          },
+          {
+            "type": "p",
+            "text": "The current shopping journey prepares an order enquiry unless an identified payment checkout is available. An enquiry, automated acknowledgement or review screen does not accept an order, reserve stock or create a subscription."
+          },
+          {
+            "type": "p",
+            "text": "Before you pay, the seller must provide its legal identity and address, the exact goods and services, full price and taxes, delivery arrangements, applicable cancellation information and the terms governing acceptance. Your written order confirmation will identify when the sale contract is formed. Keep the terms, quote and receipt."
+          },
+          {
+            "type": "h2",
+            "text": "The TESS offer"
+          },
+          {
+            "type": "p",
+            "text": "TESS product, device, accessory, support and service options are confirmed in the private offer supplied after a demonstration."
+          },
+          {
+            "type": "p",
+            "text": "Photography is illustrative. It does not establish a contractual hardware specification, accessory list, colour, packaging or stock availability. The written specification supplied before payment takes precedence over an illustrative image."
+          },
+          {
+            "type": "h2",
+            "text": "Price, taxes and delivery"
+          },
+          {
+            "type": "p",
+            "text": "The applicable price, VAT position, delivery options and timescale are shown in the private purchase invitation and confirmed before payment."
+          },
+          {
+            "type": "p",
+            "text": "The complete payable price, including applicable taxes and compulsory charges, must be disclosed before the customer commits to buy. Payment methods and the proposed delivery period will be stated in the offer or checkout. Unless a different delivery period is agreed, consumer goods must normally be delivered within 30 days of contract formation."
+          },
+          {
+            "type": "h2",
+            "text": "Apps and digital content"
+          },
+          {
+            "type": "p",
+            "text": "The activation date, supported devices, account rules, included features, update arrangements and service availability must be specified before purchase. A free app download is not a promise that all features are free."
+          },
+          {
+            "type": "p",
+            "text": "No consent to immediate digital supply or waiver of cancellation rights is collected by this website enquiry. If immediate supply affects cancellation rights, the applicable information and any required express consent and acknowledgement must be provided separately before supply starts. Hardware cancellation rights must not be treated as automatically lost when an app is opened."
+          },
+          {
+            "type": "h2",
+            "text": "Suitability and use"
+          },
+          {
+            "type": "p",
+            "text": "Check the device and current app requirements for the intended user and setting. Some activities may need internet connectivity, third-party accounts or separate licences. Shared organisational use, safeguarding, device management and hygiene need local assessment."
+          },
+          {
+            "type": "p",
+            "text": "TESS is not offered here as diagnosis, treatment, emergency monitoring or a replacement for human support. Follow the supplied device instructions and applicable organisational policies."
+          },
+          {
+            "type": "h2",
+            "text": "Cancellation, faults and returns"
+          },
+          {
+            "type": "p",
+            "text": "Eligible UK consumers purchasing at a distance normally have 14 days after receiving goods to notify cancellation, then another 14 days to send them back. Separate rights apply to faulty, misdescribed or unfit goods, and to digital content or services. Mandatory rights are not replaced by any manufacturer warranty."
+          },
+          {
+            "type": "p",
+            "text": "See delivery & returns for details and the cancellation form. Business purchases and negotiated organisational contracts may have different cancellation terms; those must be agreed in writing."
+          },
+          {
+            "type": "link",
+            "text": "delivery & returns",
+            "href": "/returns"
+          },
+          {
+            "type": "link",
+            "text": "cancellation form",
+            "href": "/downloads/cancellation-form.pdf"
+          },
+          {
+            "type": "h2",
+            "text": "Help and complaints"
+          },
+          {
+            "type": "p",
+            "text": "Contact support@truselv.co.uk with your order reference and a short description of the issue. Do not send card details or sensitive care information. We will discuss the applicable resolution route and any further information needed."
+          },
+          {
+            "type": "link",
+            "text": "support@truselv.co.uk",
+            "href": "mailto:support@truselv.co.uk"
+          },
+          {
+            "type": "p",
+            "text": "These terms do not exclude statutory rights or liability that cannot lawfully be excluded. The governing law and seller’s jurisdiction will be identified in the final contract, subject to mandatory consumer protections."
+          },
+          {
+            "type": "p",
+            "text": "Reference: GOV.UK distance selling guidance."
+          },
+          {
+            "type": "link",
+            "text": "GOV.UK distance selling guidance",
+            "href": "https://www.gov.uk/online-and-distance-selling-for-businesses"
+          }
+        ]
+      }
+    ]
+  },
+  "returns": {
+    "title": "Delivery, cancellation & returns",
+    "description": "Practical information for TESS orders and a clear way to ask for help.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Trust & legal"
+          },
+          {
+            "type": "h1",
+            "text": "Delivery, cancellation & returns"
+          },
+          {
+            "type": "p",
+            "text": "Practical information for TESS orders and a clear way to ask for help."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "h2",
+            "text": "On this page"
+          },
+          {
+            "type": "link",
+            "text": "Before delivery",
+            "href": "#section-0"
+          },
+          {
+            "type": "link",
+            "text": "Changing your mind",
+            "href": "#section-1"
+          },
+          {
+            "type": "link",
+            "text": "How to cancel or return",
+            "href": "#section-2"
+          },
+          {
+            "type": "link",
+            "text": "Refunds",
+            "href": "#section-3"
+          },
+          {
+            "type": "link",
+            "text": "Faults and digital services",
+            "href": "#section-4"
+          },
+          {
+            "type": "link",
+            "text": "Organisations and further help",
+            "href": "#section-5"
+          },
+          {
+            "type": "h2",
+            "text": "Before delivery"
+          },
+          {
+            "type": "p",
+            "text": "Standard UK delivery is free and takes 3–5 working days. Next working day delivery is available for £4.99 per order for orders placed before 6pm UK time. Online checkout accepts UK delivery addresses only. Choose your delivery option at checkout. For consumer goods, delivery is normally due within 30 days unless you agree a different period."
+          },
+          {
+            "type": "p",
+            "text": "Inspect the package when it arrives and contact us if the item is damaged, missing or incorrect. Keep your order confirmation. Please do not publish order documents containing personal information."
+          },
+          {
+            "type": "h2",
+            "text": "Changing your mind"
+          },
+          {
+            "type": "p",
+            "text": "For an eligible UK consumer distance purchase of goods, tell us within 14 days after receipt if you want to cancel. You then normally have a further 14 days to send the goods back. You do not have to give a reason."
+          },
+          {
+            "type": "p",
+            "text": "You may inspect goods as you would in a shop. A lawful deduction may apply for diminished value caused by handling beyond what is needed to establish their nature, characteristics and functioning. Original packaging is helpful but is not a blanket condition for exercising statutory rights."
+          },
+          {
+            "type": "p",
+            "text": "We do not apply a general “opened technology cannot be returned” exclusion. Any lawful exception relevant to a specific item must be explained before purchase."
+          },
+          {
+            "type": "h2",
+            "text": "How to cancel or return"
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "Email support@truselv.co.uk with your order reference, name, the items concerned and a clear statement that you want to cancel or report a fault.",
+              "You can use the downloadable cancellation form, but it is not compulsory.",
+              "Ask for the correct return address and instructions. The published correspondence address is not automatically a hardware returns depot. A request for instructions does not extend the legal return period.",
+              "Before returning a device, follow the appropriate account removal and data-erasure instructions. Do not send a device containing patient information without an agreed secure process."
+            ]
+          },
+          {
+            "type": "link",
+            "text": "support@truselv.co.uk",
+            "href": "mailto:support@truselv.co.uk"
+          },
+          {
+            "type": "link",
+            "text": "downloadable cancellation form",
+            "href": "/downloads/cancellation-form.pdf"
+          },
+          {
+            "type": "p",
+            "text": "Return shipping for a change-of-mind cancellation is payable by the consumer only if this was properly disclosed before purchase. Reasonable return costs for faulty goods are handled under applicable consumer rights."
+          },
+          {
+            "type": "h2",
+            "text": "Refunds"
+          },
+          {
+            "type": "p",
+            "text": "For an eligible cancellation, refunds are due within the applicable statutory period, normally within 14 days after the returned goods are received or evidence of return is provided, whichever comes first. We may withhold a refund until that point where the law permits."
+          },
+          {
+            "type": "p",
+            "text": "The refund includes the original standard delivery cost. An additional amount paid for a premium delivery option need not be refunded. Refunds normally use the same payment method unless otherwise agreed without a fee."
+          },
+          {
+            "type": "h2",
+            "text": "Faults and digital services"
+          },
+          {
+            "type": "p",
+            "text": "If goods are faulty, not as described or not fit for purpose, you have separate statutory remedies. For most goods, UK consumers have a short-term right to reject within 30 days; repair, replacement or further remedies may apply after that. Warranty terms cannot remove statutory rights."
+          },
+          {
+            "type": "p",
+            "text": "Digital content and service rights are separate from goods cancellation. The digital supply terms must explain any relevant cancellation consequences; submitting an enquiry does not waive them."
+          },
+          {
+            "type": "h2",
+            "text": "Organisations and further help"
+          },
+          {
+            "type": "p",
+            "text": "Business and organisational purchases may be governed by negotiated terms. Review the written agreement for delivery, acceptance and cancellation arrangements."
+          },
+          {
+            "type": "p",
+            "text": "Contact support@truselv.co.uk for help. Read GOV.UK guidance on returns and refunds for an independent overview of consumer rights."
+          },
+          {
+            "type": "link",
+            "text": "support@truselv.co.uk",
+            "href": "mailto:support@truselv.co.uk"
+          },
+          {
+            "type": "link",
+            "text": "GOV.UK guidance on returns and refunds",
+            "href": "https://www.gov.uk/accepting-returns-and-giving-refunds"
+          }
+        ]
+      }
+    ]
+  },
+  "acceptable-use": {
+    "title": "Acceptable use",
+    "description": "Practical boundaries for using the website and discussing Bedbord and TESS.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Trust & legal"
+          },
+          {
+            "type": "h1",
+            "text": "Acceptable use"
+          },
+          {
+            "type": "p",
+            "text": "Practical boundaries for using the website and discussing Bedbord and TESS."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "h2",
+            "text": "On this page"
+          },
+          {
+            "type": "link",
+            "text": "Respect people and information",
+            "href": "#section-0"
+          },
+          {
+            "type": "link",
+            "text": "Care and professional judgement",
+            "href": "#section-1"
+          },
+          {
+            "type": "link",
+            "text": "Accounts and devices",
+            "href": "#section-2"
+          },
+          {
+            "type": "link",
+            "text": "Reporting a concern",
+            "href": "#section-3"
+          },
+          {
+            "type": "h2",
+            "text": "Respect people and information"
+          },
+          {
+            "type": "p",
+            "text": "Do not submit another person’s medical records, health information or identifying screenshots through the marketing website. Share only the information necessary for the enquiry and only information you are entitled to share."
+          },
+          {
+            "type": "p",
+            "text": "Do not use the website or products to harass, discriminate, exploit, impersonate or distribute unlawful content. Respect intellectual property and the privacy of residents, patients, families and staff."
+          },
+          {
+            "type": "h2",
+            "text": "Care and professional judgement"
+          },
+          {
+            "type": "p",
+            "text": "Bedbord does not replace approved records, patient identification or clinical verification. TESS activities do not replace a clinician, carer, qualified interpreter or safeguarding process."
+          },
+          {
+            "type": "p",
+            "text": "AI-generated content can be inaccurate or unsuitable. Do not use it for diagnosis, medication, treatment or emergency decisions. Supervise use where appropriate, and stop an activity if it causes discomfort or distress."
+          },
+          {
+            "type": "h2",
+            "text": "Accounts and devices"
+          },
+          {
+            "type": "p",
+            "text": "Follow the product’s supplied instructions and your organisation’s access policies. Do not share staff credentials, bypass controls, install unapproved software or attempt to access another person’s information."
+          },
+          {
+            "type": "p",
+            "text": "Before shared use, confirm appropriate accounts, content, permissions, cleaning and secure reset procedures. Only use approved power supplies and compatible accessories."
+          },
+          {
+            "type": "h2",
+            "text": "Reporting a concern"
+          },
+          {
+            "type": "p",
+            "text": "If a concern affects immediate care, use the local clinical or emergency escalation route first. For product issues, contact support@truselv.co.uk with a factual description that excludes patient data. Product-specific contractual enforcement and suspension provisions must be set out in the relevant service agreement."
+          },
+          {
+            "type": "link",
+            "text": "support@truselv.co.uk",
+            "href": "mailto:support@truselv.co.uk"
+          }
+        ]
+      }
+    ]
+  },
+  "legal": {
+    "title": "Company & website information",
+    "description": "Contact and contracting information for the TruSelv website.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Trust & legal"
+          },
+          {
+            "type": "h1",
+            "text": "Company & website information"
+          },
+          {
+            "type": "p",
+            "text": "Contact and contracting information for the TruSelv website."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "h2",
+            "text": "On this page"
+          },
+          {
+            "type": "link",
+            "text": "Website operator",
+            "href": "#section-0"
+          },
+          {
+            "type": "link",
+            "text": "Our product focus",
+            "href": "#section-1"
+          },
+          {
+            "type": "link",
+            "text": "Marks, imagery and evidence",
+            "href": "#section-2"
+          },
+          {
+            "type": "link",
+            "text": "Policies and contact",
+            "href": "#section-3"
+          },
+          {
+            "type": "h2",
+            "text": "Website operator"
+          },
+          {
+            "type": "p",
+            "text": "Legal entity: TRUSELV LTD Company number: 17224419 Registered office: 9 Moorland Road, Weston-super-Mare, United Kingdom, BS23 4HW"
+          },
+          {
+            "type": "p",
+            "text": "Website: https://truselv.co.uk Email: support@truselv.co.uk Telephone: +44 7920 693839 Correspondence: We Are Super, High St, Weston-super-Mare BS23 1HL, United Kingdom"
+          },
+          {
+            "type": "link",
+            "text": "support@truselv.co.uk",
+            "href": "mailto:support@truselv.co.uk"
+          },
+          {
+            "type": "link",
+            "text": "+44 7920 693839",
+            "href": "tel:+447920693839"
+          },
+          {
+            "type": "p",
+            "text": "Please contact us before visiting or sending hardware. A correspondence address is not necessarily a registered office or returns depot."
+          },
+          {
+            "type": "h2",
+            "text": "Our product focus"
+          },
+          {
+            "type": "p",
+            "text": "This website focuses on Bedbord and TESS. Legacy URLs may redirect to current product or information pages. Historic descriptions of other services are not part of the current offer."
+          },
+          {
+            "type": "h2",
+            "text": "Marks, imagery and evidence"
+          },
+          {
+            "type": "p",
+            "text": "TruSelv, Bedbord and TESS are product and brand names used on this site. No registration status is implied by their presentation. Apple, App Store, Google Play and other third-party names belong to their respective owners; their mention does not imply endorsement."
+          },
+          {
+            "type": "p",
+            "text": "Product films, interface examples and synthetic marketing photographs are illustrative. They are not evidence of a real customer deployment, NHS approval or measured clinical outcome. The trust centre describes the distinction between product discussion and assurance evidence."
+          },
+          {
+            "type": "link",
+            "text": "trust centre",
+            "href": "/trust"
+          },
+          {
+            "type": "h2",
+            "text": "Policies and contact"
+          },
+          {
+            "type": "p",
+            "text": "Read the website terms, privacy notice, sales terms and returns information for the relevant subject."
+          },
+          {
+            "type": "link",
+            "text": "website terms",
+            "href": "/terms"
+          },
+          {
+            "type": "link",
+            "text": "privacy notice",
+            "href": "/privacy"
+          },
+          {
+            "type": "link",
+            "text": "sales terms",
+            "href": "/sales-terms"
+          },
+          {
+            "type": "link",
+            "text": "returns information",
+            "href": "/returns"
+          },
+          {
+            "type": "p",
+            "text": "Report an error or ask a company question through support@truselv.co.uk."
+          },
+          {
+            "type": "link",
+            "text": "support@truselv.co.uk",
+            "href": "mailto:support@truselv.co.uk"
+          }
+        ]
+      }
+    ]
+  },
+  "accessibility": {
+    "title": "Accessibility",
+    "description": "Our approach to making this website understandable and usable, and how to request an alternative.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Trust & legal"
+          },
+          {
+            "type": "h1",
+            "text": "Accessibility"
+          },
+          {
+            "type": "p",
+            "text": "Our approach to making this website understandable and usable, and how to request an alternative."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "h2",
+            "text": "On this page"
+          },
+          {
+            "type": "link",
+            "text": "Using this website",
+            "href": "#section-0"
+          },
+          {
+            "type": "link",
+            "text": "Our target and limitations",
+            "href": "#section-1"
+          },
+          {
+            "type": "link",
+            "text": "Product accessibility",
+            "href": "#section-2"
+          },
+          {
+            "type": "link",
+            "text": "Request an alternative",
+            "href": "#section-3"
+          },
+          {
+            "type": "link",
+            "text": "Review and reference",
+            "href": "#section-4"
+          },
+          {
+            "type": "h2",
+            "text": "Using this website"
+          },
+          {
+            "type": "p",
+            "text": "The website uses clear headings, readable local fonts, visible focus states, labelled form fields and a skip-to-content link. Navigation, product gallery controls, FAQs and forms can be used with a keyboard. Content adapts to smaller screens, and browser zoom is not restricted."
+          },
+          {
+            "type": "p",
+            "text": "Motion follows your device’s reduced-motion preference. The welcome film has pause and sound controls; product films use native playback controls. Sound is not started automatically. Product information is also explained in the page text."
+          },
+          {
+            "type": "h2",
+            "text": "Our target and limitations"
+          },
+          {
+            "type": "p",
+            "text": "WCAG 2.2 Level AA informs the design. We do not claim independently audited conformance. Automated checks alone do not establish that a website works for every person or assistive technology."
+          },
+          {
+            "type": "p",
+            "text": "Known limitations: supplied films do not yet have verified synchronised captions or audio description; text on an illustrative product screen may be small; downloadable PDFs are readable text documents but may not provide a fully tagged reading experience. Core product and privacy information is also available as HTML. Third-party email, app-store and payment services have their own accessibility behaviour."
+          },
+          {
+            "type": "h2",
+            "text": "Product accessibility"
+          },
+          {
+            "type": "p",
+            "text": "Website accessibility is separate from Bedbord or TESS accessibility. Ask us to demonstrate the current product release with the input methods, vision, hearing, cognitive or communication needs relevant to your setting. We do not promise every activity is suitable for every user."
+          },
+          {
+            "type": "h2",
+            "text": "Request an alternative"
+          },
+          {
+            "type": "p",
+            "text": "Email support@truselv.co.uk or call +44 7920 693839. Tell us the page or document, the difficulty you experienced and the format or adjustment that would help. You do not need to disclose a diagnosis."
+          },
+          {
+            "type": "link",
+            "text": "support@truselv.co.uk",
+            "href": "mailto:support@truselv.co.uk"
+          },
+          {
+            "type": "link",
+            "text": "+44 7920 693839",
+            "href": "tel:+447920693839"
+          },
+          {
+            "type": "p",
+            "text": "We will discuss a practical alternative. For feedback, browser and assistive-technology details are helpful if you are comfortable providing them."
+          },
+          {
+            "type": "h2",
+            "text": "Review and reference"
+          },
+          {
+            "type": "p",
+            "text": "This statement was prepared on 15 September 2026. The implementation is reviewed with keyboard, responsive-layout and automated checks. Further user testing, verified video captions and PDF accessibility review remain part of the improvement work."
+          },
+          {
+            "type": "p",
+            "text": "Reference: W3C Web Content Accessibility Guidelines 2.2."
+          },
+          {
+            "type": "link",
+            "text": "W3C Web Content Accessibility Guidelines 2.2",
+            "href": "https://www.w3.org/TR/WCAG22/"
+          }
+        ]
+      }
+    ]
+  },
+  "trust": {
+    "title": "Trust centre",
+    "description": "A transparent starting point for Bedbord and TESS safety, data protection, security, accessibility and procurement questions.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Trust centre"
+          },
+          {
+            "type": "h1",
+            "text": "Clear information. Considered decisions."
+          },
+          {
+            "type": "p",
+            "text": "Trust is built through evidence, good questions and clear responsibilities. Here is how to approach the assessment of Bedbord and TESS."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Our organisation"
+          },
+          {
+            "type": "h2",
+            "text": "Data protection and cyber security."
+          },
+          {
+            "type": "p",
+            "text": "ICO"
+          },
+          {
+            "type": "h3",
+            "text": "Information Commissioner’s Office"
+          },
+          {
+            "type": "p",
+            "text": "TruSelv Ltd is registered with the ICO as a data controller."
+          },
+          {
+            "type": "link",
+            "text": "Check the ICO register",
+            "href": "https://ico.org.uk/for-organisations/data-protection-fee/register/"
+          },
+          {
+            "type": "image",
+            "src": "/assets/cyber-essentials-certified.png",
+            "alt": "Cyber Essentials Certified mark"
+          },
+          {
+            "type": "h3",
+            "text": "Cyber Essentials certified"
+          },
+          {
+            "type": "p",
+            "text": "TruSelv Ltd holds Cyber Essentials certification."
+          },
+          {
+            "type": "link",
+            "text": "Check current certification",
+            "href": "https://iasme.co.uk/cyber-essentials/ncsc-certificate-search/"
+          },
+          {
+            "type": "p",
+            "text": "UK GDPR"
+          },
+          {
+            "type": "h3",
+            "text": "UK data protection"
+          },
+          {
+            "type": "p",
+            "text": "We handle personal information in line with our UK GDPR responsibilities. Read our privacy notice for details."
+          },
+          {
+            "type": "link",
+            "text": "Read the privacy notice",
+            "href": "/privacy"
+          },
+          {
+            "type": "p",
+            "text": "ICO registration is not an ICO approval or certification. UK GDPR does not have a single official compliance logo."
+          },
+          {
+            "type": "p",
+            "text": "A transparent starting point"
+          },
+          {
+            "type": "h2",
+            "text": "Ask for evidence. Know what it covers."
+          },
+          {
+            "type": "p",
+            "text": "Requirements depend on the product, software release, intended use and deployment setting."
+          },
+          {
+            "type": "p",
+            "text": "This website does not publish verified ISO certificates, NHS DSPT status, a completed DTAC assessment, product conformity declarations or a clinical safety case. Their availability and applicability must be confirmed for the product you are assessing. Nothing here claims NHS approval or universal compliance."
+          },
+          {
+            "type": "h3",
+            "text": "Data protection"
+          },
+          {
+            "type": "p",
+            "text": "Clarify controller and processor roles, data flows, lawful basis, retention, hosting and any international transfers."
+          },
+          {
+            "type": "h3",
+            "text": "Clinical safety"
+          },
+          {
+            "type": "p",
+            "text": "Assess whether DCB0129 and DCB0160 apply. Request release-specific safety documentation, residual risks and local deployment responsibilities."
+          },
+          {
+            "type": "h3",
+            "text": "Security"
+          },
+          {
+            "type": "p",
+            "text": "Discuss access controls, encryption, device updates, vulnerability handling, backups and incident response. Verify the implemented controls."
+          },
+          {
+            "type": "h3",
+            "text": "Product conformity"
+          },
+          {
+            "type": "p",
+            "text": "Ask for the exact hardware model, intended-use statement, relevant conformity documents, cleaning guidance and electrical-safety information."
+          },
+          {
+            "type": "h3",
+            "text": "Accessibility & usability"
+          },
+          {
+            "type": "p",
+            "text": "Test with representative users, realistic lighting and placement, and the interaction methods needed in your setting."
+          },
+          {
+            "type": "h3",
+            "text": "Integration & continuity"
+          },
+          {
+            "type": "p",
+            "text": "Confirm supported interfaces, update responsibility, downtime behaviour, data freshness and a safe fallback."
+          },
+          {
+            "type": "link",
+            "text": "Download the discussion checklist",
+            "href": "/downloads/procurement-checklist.pdf"
+          },
+          {
+            "type": "link",
+            "text": "Discuss an evidence request",
+            "href": "/contact?topic=Procurement%20evidence"
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "h3",
+            "text": "Product safety"
+          },
+          {
+            "type": "p",
+            "text": "Intended use, local checks and what to do when information is unavailable or wrong."
+          },
+          {
+            "type": "link",
+            "text": "Read the safety approach",
+            "href": "/safety"
+          },
+          {
+            "type": "h3",
+            "text": "Website privacy"
+          },
+          {
+            "type": "p",
+            "text": "What the enquiry forms do with your information, and how to exercise your rights."
+          },
+          {
+            "type": "link",
+            "text": "Read the privacy notice",
+            "href": "/privacy"
+          },
+          {
+            "type": "h3",
+            "text": "Accessible experiences"
+          },
+          {
+            "type": "p",
+            "text": "Website features, known limitations and how to request another format."
+          },
+          {
+            "type": "link",
+            "text": "Read accessibility information",
+            "href": "/accessibility"
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A conversation is a good start"
+          },
+          {
+            "type": "h2",
+            "text": "Let’s ask the right questions together."
+          },
+          {
+            "type": "p",
+            "text": "Bring your clinical, digital and procurement colleagues into the conversation."
+          },
+          {
+            "type": "link",
+            "text": "Book a demo",
+            "href": "/book-demo"
+          }
+        ]
+      }
+    ]
+  },
+  "safety": {
+    "title": "Product safety & responsible deployment",
+    "description": "Practical safety considerations for introducing Bedbord or TESS into a care setting.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Trust & legal"
+          },
+          {
+            "type": "h1",
+            "text": "Product safety & responsible deployment"
+          },
+          {
+            "type": "p",
+            "text": "Practical safety considerations for introducing Bedbord or TESS into a care setting."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "h2",
+            "text": "On this page"
+          },
+          {
+            "type": "link",
+            "text": "Intended use and limits",
+            "href": "#section-0"
+          },
+          {
+            "type": "link",
+            "text": "Bedbord information checks",
+            "href": "#section-1"
+          },
+          {
+            "type": "link",
+            "text": "TESS supported use",
+            "href": "#section-2"
+          },
+          {
+            "type": "link",
+            "text": "Local deployment assessment",
+            "href": "#section-3"
+          },
+          {
+            "type": "link",
+            "text": "Reporting and escalation",
+            "href": "#section-4"
+          },
+          {
+            "type": "link",
+            "text": "Evidence and references",
+            "href": "#section-5"
+          },
+          {
+            "type": "h2",
+            "text": "Intended use and limits"
+          },
+          {
+            "type": "p",
+            "text": "Bedbord is described on this website as a bedside information and communication display. TESS is described as a tablet-based engagement and communication experience. Neither is presented as a replacement for clinical judgement, approved records, staff observation or emergency systems."
+          },
+          {
+            "type": "p",
+            "text": "A product name or marketing description does not settle medical-device classification. Request the manufacturer’s current intended-use statement and any applicable regulatory assessment for the exact release and hardware."
+          },
+          {
+            "type": "h2",
+            "text": "Bedbord information checks"
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Agree which information can be visible, to whom and in which physical location.",
+              "Identify who is responsible for updates and verification, including admission, transfers and discharge.",
+              "Assess the risk of stale, missing or misattributed information and how the system makes it apparent.",
+              "Verify identity, allergies and clinical decisions through your approved records and procedures.",
+              "Define a usable fallback for device, network or power failure and train staff in it."
+            ]
+          },
+          {
+            "type": "h2",
+            "text": "TESS supported use"
+          },
+          {
+            "type": "p",
+            "text": "Choose activities around the person’s preferences and current support needs. AI conversation may be inaccurate; sign-based tools are not a substitute for a qualified interpreter. Do not use entertainment or AI outputs for clinical advice."
+          },
+          {
+            "type": "p",
+            "text": "Agree supervision, safeguarding, content permissions, volume and shared-account arrangements. Give the person a way to stop, change activity or decline. Confirm handling, charging, connectivity and cleaning instructions before introducing a device."
+          },
+          {
+            "type": "h2",
+            "text": "Local deployment assessment"
+          },
+          {
+            "type": "p",
+            "text": "Include clinical, digital, information-governance, accessibility, infection-prevention and procurement stakeholders as appropriate. Review device placement, mounting, cables, electrical requirements, visibility and cleaning. Do not infer approved disinfectants or electrical suitability from the look of a device."
+          },
+          {
+            "type": "p",
+            "text": "Where applicable, DCB0129 concerns clinical risk management by health IT manufacturers and DCB0160 concerns deployment and use by health and care organisations. Applicability and evidence must be assessed for the intended use; a marketing page cannot establish conformance."
+          },
+          {
+            "type": "h2",
+            "text": "Reporting and escalation"
+          },
+          {
+            "type": "p",
+            "text": "If an issue could affect immediate care, follow the local clinical escalation route first and use approved alternatives. Report the product issue to your organisation’s responsible lead and support@truselv.co.uk. Include the product, version, device identifier and a description without personal health data."
+          },
+          {
+            "type": "link",
+            "text": "support@truselv.co.uk",
+            "href": "mailto:support@truselv.co.uk"
+          },
+          {
+            "type": "p",
+            "text": "Product-specific support commitments, incident routes and responsibilities must be recorded in the deployment agreement. This website is not a continuously monitored clinical incident service."
+          },
+          {
+            "type": "h2",
+            "text": "Evidence and references"
+          },
+          {
+            "type": "p",
+            "text": "Use the trust centre and procurement discussion checklist to structure an evidence request."
+          },
+          {
+            "type": "link",
+            "text": "trust centre",
+            "href": "/trust"
+          },
+          {
+            "type": "link",
+            "text": "procurement discussion checklist",
+            "href": "/downloads/procurement-checklist.pdf"
+          },
+          {
+            "type": "p",
+            "text": "Reference: NHS service standard: make your service clinically safe. The NHS review of DCB0129 and DCB0160 provides current context on the standards review."
+          },
+          {
+            "type": "link",
+            "text": "NHS service standard: make your service clinically safe",
+            "href": "https://service-manual.nhs.uk/standards-and-technology/service-standard-points/16-make-your-service-clinically-safe"
+          },
+          {
+            "type": "link",
+            "text": "NHS review of DCB0129 and DCB0160",
+            "href": "https://www.england.nhs.uk/long-read/national-review-of-clinical-risk-management-standardsdcb0129-and-dcb0160-supporting-information/"
+          }
+        ]
+      }
+    ]
+  },
+  "integrations": {
+    "title": "Integrations",
+    "description": "Explore TESS device connections, facility workflows and scoped integration options for TruSelv solutions.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Connected care, considered carefully"
+          },
+          {
+            "type": "h1",
+            "text": "Integrations that fit your care setting."
+          },
+          {
+            "type": "p",
+            "text": "Start with the people, workflow and information you need to connect. We will help define the right approach for Bedbord and TESS."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Explore the possibilities"
+          },
+          {
+            "type": "h2",
+            "text": "One conversation. A clearer connection."
+          },
+          {
+            "type": "p",
+            "text": "Availability depends on your solution, release and agreed scope."
+          },
+          {
+            "type": "h3",
+            "text": "Team & facility management"
+          },
+          {
+            "type": "p",
+            "text": "Available in the TESS portal"
+          },
+          {
+            "type": "p",
+            "text": "Manage authorised staff, wards, licensed devices and resident access within the agreed TESS Organisation service."
+          },
+          {
+            "type": "link",
+            "text": "Discuss team & facility management",
+            "href": "/contact?topic=integrations"
+          },
+          {
+            "type": "h3",
+            "text": "Identity & sign-in"
+          },
+          {
+            "type": "p",
+            "text": "Discuss your requirements"
+          },
+          {
+            "type": "p",
+            "text": "The current portal uses email sign-in codes. Enterprise single sign-on and identity-provider connections need a scoped assessment."
+          },
+          {
+            "type": "link",
+            "text": "Discuss identity & sign-in",
+            "href": "/contact?topic=integrations"
+          },
+          {
+            "type": "h3",
+            "text": "Content & engagement"
+          },
+          {
+            "type": "p",
+            "text": "Release-dependent"
+          },
+          {
+            "type": "p",
+            "text": "Discuss the content, radio, entertainment and engagement services available in your TESS release, including connectivity and licensing."
+          },
+          {
+            "type": "link",
+            "text": "Discuss content & engagement",
+            "href": "/contact?topic=integrations"
+          },
+          {
+            "type": "h3",
+            "text": "Device API & data exchange"
+          },
+          {
+            "type": "p",
+            "text": "TESS device API available"
+          },
+          {
+            "type": "p",
+            "text": "The TESS app connects to the facility service for authorised device context and activity sessions. External APIs, SFTP and record-system connectors require separate scoping."
+          },
+          {
+            "type": "link",
+            "text": "Discuss device api & data exchange",
+            "href": "/contact?topic=integrations"
+          },
+          {
+            "type": "h3",
+            "text": "Reports & care workflows"
+          },
+          {
+            "type": "p",
+            "text": "Define your workflow"
+          },
+          {
+            "type": "p",
+            "text": "Use available activity reporting to support local review. Agree the format, purpose and approvals for any wider care-system workflow."
+          },
+          {
+            "type": "link",
+            "text": "Discuss reports & care workflows",
+            "href": "/contact?topic=integrations"
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "image",
+            "src": "/assets/tess-dashboard-tablet-medical-cart.png",
+            "alt": "TESS dashboard on a tablet and medical cart display"
+          },
+          {
+            "type": "p",
+            "text": "From discovery to deployment"
+          },
+          {
+            "type": "h2",
+            "text": "Connect with a clear plan."
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "Understand the workflow Identify the systems, people and practical problem.",
+              "Agree the information flow Define data, permissions, responsibilities and a safe fallback.",
+              "Confirm feasibility Review interfaces, supplier permissions, costs and assurance evidence.",
+              "Test and review Agree acceptance checks and support before a wider rollout."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A conversation is a good start"
+          },
+          {
+            "type": "h2",
+            "text": "Tell us what you want to connect."
+          },
+          {
+            "type": "p",
+            "text": "Bring your system names and workflow requirements to a demonstration. Please leave out identifiable patient information."
+          },
+          {
+            "type": "link",
+            "text": "Book a demo",
+            "href": "/book-demo"
+          }
+        ]
+      }
+    ]
+  },
+  "security": {
+    "title": "Security & information handling",
+    "description": "Clear responsibilities. Appropriate access. A considered deployment.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "How we work"
+          },
+          {
+            "type": "h1",
+            "text": "Security & information handling"
+          },
+          {
+            "type": "p",
+            "text": "Clear responsibilities. Appropriate access. A considered deployment."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "h2",
+            "text": "In this guide"
+          },
+          {
+            "type": "link",
+            "text": "Access with a purpose",
+            "href": "#section-0"
+          },
+          {
+            "type": "link",
+            "text": "Information that belongs in the service",
+            "href": "#section-1"
+          },
+          {
+            "type": "link",
+            "text": "Before connecting systems",
+            "href": "#section-2"
+          },
+          {
+            "type": "link",
+            "text": "Report a security concern",
+            "href": "#section-3"
+          },
+          {
+            "type": "link",
+            "text": "Evidence and assurance",
+            "href": "#section-4"
+          },
+          {
+            "type": "link",
+            "text": "Download PDF",
+            "href": "/downloads/security.pdf"
+          },
+          {
+            "type": "p",
+            "text": "Published 7 October 2026 · Version 1.0 · TRUSELV LTD"
+          },
+          {
+            "type": "h2",
+            "text": "Access with a purpose"
+          },
+          {
+            "type": "p",
+            "text": "The TESS facility portal supports role-based access, device licensing and activity reporting. Access should match each person’s responsibilities. Ask TruSelv to confirm the controls available for your contracted release."
+          },
+          {
+            "type": "h2",
+            "text": "Information that belongs in the service"
+          },
+          {
+            "type": "p",
+            "text": "Agree which resident information is necessary, who is responsible for it and how long it is retained. Do not submit patient records, passwords or payment-card details through website contact forms."
+          },
+          {
+            "type": "h2",
+            "text": "Before connecting systems"
+          },
+          {
+            "type": "p",
+            "text": "Scope the data flow, authentication, hosting, retention, supplier responsibilities and failure handling before enabling an integration. Request the relevant agreement and release-specific evidence during procurement."
+          },
+          {
+            "type": "h2",
+            "text": "Report a security concern"
+          },
+          {
+            "type": "p",
+            "text": "Email support@truselv.co.uk with the affected service and a brief description. Ask for a secure route before sharing sensitive evidence. Do not exploit an issue, access other people’s information or disrupt the service."
+          },
+          {
+            "type": "h2",
+            "text": "Evidence and assurance"
+          },
+          {
+            "type": "p",
+            "text": "This page describes our approach and available discussion routes. It does not claim ISO certification, NHS approval, a completed penetration test or a particular hosting location. Confirm evidence for the exact service you plan to use."
+          },
+          {
+            "type": "p",
+            "text": "Contact support@truselv.co.uk for questions or an alternative format."
+          },
+          {
+            "type": "link",
+            "text": "support@truselv.co.uk",
+            "href": "mailto:support@truselv.co.uk"
+          }
+        ]
+      }
+    ]
+  },
+  "responsible-ai": {
+    "title": "Responsible use of AI",
+    "description": "Useful assistance, with people in control.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "How we work"
+          },
+          {
+            "type": "h1",
+            "text": "Responsible use of AI"
+          },
+          {
+            "type": "p",
+            "text": "Useful assistance, with people in control."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "h2",
+            "text": "In this guide"
+          },
+          {
+            "type": "link",
+            "text": "Support everyday engagement",
+            "href": "#section-0"
+          },
+          {
+            "type": "link",
+            "text": "Check important information",
+            "href": "#section-1"
+          },
+          {
+            "type": "link",
+            "text": "Choice and supervision",
+            "href": "#section-2"
+          },
+          {
+            "type": "link",
+            "text": "Protect personal information",
+            "href": "#section-3"
+          },
+          {
+            "type": "link",
+            "text": "Raise a concern",
+            "href": "#section-4"
+          },
+          {
+            "type": "link",
+            "text": "Download PDF",
+            "href": "/downloads/responsible-ai.pdf"
+          },
+          {
+            "type": "p",
+            "text": "Published 7 October 2026 · Version 1.0 · TRUSELV LTD"
+          },
+          {
+            "type": "h2",
+            "text": "Support everyday engagement"
+          },
+          {
+            "type": "p",
+            "text": "Where available in the TESS release, AI can support conversation and engagement. It is not a clinician, emergency service, carer or qualified interpreter."
+          },
+          {
+            "type": "h2",
+            "text": "Check important information"
+          },
+          {
+            "type": "p",
+            "text": "AI-generated responses can be inaccurate, incomplete or inappropriate. Check important information against an authoritative source and follow the care organisation’s approved procedures."
+          },
+          {
+            "type": "h2",
+            "text": "Choice and supervision"
+          },
+          {
+            "type": "p",
+            "text": "Explain the experience in a way the person understands. Respect their decision to stop or choose another activity. Agree appropriate support and supervision for the individual and setting."
+          },
+          {
+            "type": "h2",
+            "text": "Protect personal information"
+          },
+          {
+            "type": "p",
+            "text": "Avoid entering confidential care information unless the feature, agreement and local information-governance arrangements explicitly permit it. Confirm the relevant AI providers and their data handling before deployment."
+          },
+          {
+            "type": "h2",
+            "text": "Raise a concern"
+          },
+          {
+            "type": "p",
+            "text": "Contact support@truselv.co.uk if an AI response causes concern. Describe the feature and issue without including identifiable resident information. Ask for a secure reporting route if necessary."
+          },
+          {
+            "type": "p",
+            "text": "Contact support@truselv.co.uk for questions or an alternative format."
+          },
+          {
+            "type": "link",
+            "text": "support@truselv.co.uk",
+            "href": "mailto:support@truselv.co.uk"
+          }
+        ]
+      }
+    ]
+  },
+  "sustainability": {
+    "title": "Sustainability & responsible technology",
+    "description": "Consider the whole life of the technology.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "How we work"
+          },
+          {
+            "type": "h1",
+            "text": "Sustainability & responsible technology"
+          },
+          {
+            "type": "p",
+            "text": "Consider the whole life of the technology."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "h2",
+            "text": "In this guide"
+          },
+          {
+            "type": "link",
+            "text": "Start with a useful need",
+            "href": "#section-0"
+          },
+          {
+            "type": "link",
+            "text": "Plan for the device lifecycle",
+            "href": "#section-1"
+          },
+          {
+            "type": "link",
+            "text": "Measure before making claims",
+            "href": "#section-2"
+          },
+          {
+            "type": "link",
+            "text": "Responsible disposal",
+            "href": "#section-3"
+          },
+          {
+            "type": "link",
+            "text": "A transparent approach",
+            "href": "#section-4"
+          },
+          {
+            "type": "link",
+            "text": "Download PDF",
+            "href": "/downloads/sustainability.pdf"
+          },
+          {
+            "type": "p",
+            "text": "Published 7 October 2026 · Version 1.0 · TRUSELV LTD"
+          },
+          {
+            "type": "h2",
+            "text": "Start with a useful need"
+          },
+          {
+            "type": "p",
+            "text": "Choose technology around a practical care need. Consider whether existing compatible equipment can meet it before buying additional hardware."
+          },
+          {
+            "type": "h2",
+            "text": "Plan for the device lifecycle"
+          },
+          {
+            "type": "p",
+            "text": "Discuss durability, maintenance, repair, software support, replacement and responsible disposal in procurement. Follow the device manufacturer’s charging, cleaning and battery instructions."
+          },
+          {
+            "type": "h2",
+            "text": "Measure before making claims"
+          },
+          {
+            "type": "p",
+            "text": "Assess energy use, device lifespan, consumables and end-of-life arrangements together. Reduced marker or paper use alone does not establish a net carbon saving."
+          },
+          {
+            "type": "h2",
+            "text": "Responsible disposal"
+          },
+          {
+            "type": "p",
+            "text": "Confirm an appropriate electrical-waste route and secure removal of personal information before a device is reused or recycled. Contact us before returning hardware."
+          },
+          {
+            "type": "h2",
+            "text": "A transparent approach"
+          },
+          {
+            "type": "p",
+            "text": "This page sets out practical considerations. It is not a measured carbon footprint, a carbon-neutral claim or a published net-zero commitment. Ask us for the evidence relevant to your project."
+          },
+          {
+            "type": "p",
+            "text": "Contact support@truselv.co.uk for questions or an alternative format."
+          },
+          {
+            "type": "link",
+            "text": "support@truselv.co.uk",
+            "href": "mailto:support@truselv.co.uk"
+          }
+        ]
+      }
+    ]
+  },
+  "code-of-conduct": {
+    "title": "Code of conduct",
+    "description": "Respect, honesty and care in how we work together.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "How we work"
+          },
+          {
+            "type": "h1",
+            "text": "Code of conduct"
+          },
+          {
+            "type": "p",
+            "text": "Respect, honesty and care in how we work together."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "h2",
+            "text": "In this guide"
+          },
+          {
+            "type": "link",
+            "text": "Treat people with dignity",
+            "href": "#section-0"
+          },
+          {
+            "type": "link",
+            "text": "Be clear and truthful",
+            "href": "#section-1"
+          },
+          {
+            "type": "link",
+            "text": "Protect trust",
+            "href": "#section-2"
+          },
+          {
+            "type": "link",
+            "text": "Work responsibly",
+            "href": "#section-3"
+          },
+          {
+            "type": "link",
+            "text": "Speak up",
+            "href": "#section-4"
+          },
+          {
+            "type": "link",
+            "text": "Download PDF",
+            "href": "/downloads/code-of-conduct.pdf"
+          },
+          {
+            "type": "p",
+            "text": "Published 7 October 2026 · Version 1.0 · TRUSELV LTD"
+          },
+          {
+            "type": "h2",
+            "text": "Treat people with dignity"
+          },
+          {
+            "type": "p",
+            "text": "Our standard is respectful, inclusive communication with colleagues, customers, partners and people receiving care. Harassment, discrimination and intimidation have no place in our working relationships."
+          },
+          {
+            "type": "h2",
+            "text": "Be clear and truthful"
+          },
+          {
+            "type": "p",
+            "text": "Describe solutions accurately. Distinguish an available feature from an idea, an illustrative calculation from a measured result, and a demonstration from a validated clinical outcome."
+          },
+          {
+            "type": "h2",
+            "text": "Protect trust"
+          },
+          {
+            "type": "p",
+            "text": "Handle confidential and personal information only for an appropriate purpose. Respect intellectual property, safeguard access credentials and raise potential conflicts of interest before they affect a decision."
+          },
+          {
+            "type": "h2",
+            "text": "Work responsibly"
+          },
+          {
+            "type": "p",
+            "text": "Do not offer or accept improper inducements. Follow agreed procurement, safety and information-handling requirements. Treat suppliers fairly and raise concerns about unsafe or exploitative practices."
+          },
+          {
+            "type": "h2",
+            "text": "Speak up"
+          },
+          {
+            "type": "p",
+            "text": "Raise a concern through support@truselv.co.uk and request confidential handling. Share only the information needed to explain the issue. See our Raising concerns page for other reporting routes."
+          },
+          {
+            "type": "p",
+            "text": "Contact support@truselv.co.uk for questions or an alternative format."
+          },
+          {
+            "type": "link",
+            "text": "support@truselv.co.uk",
+            "href": "mailto:support@truselv.co.uk"
+          }
+        ]
+      }
+    ]
+  },
+  "raising-concerns": {
+    "title": "Raising concerns",
+    "description": "A clear route for concerns about conduct, safety or service.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "How we work"
+          },
+          {
+            "type": "h1",
+            "text": "Raising concerns"
+          },
+          {
+            "type": "p",
+            "text": "A clear route for concerns about conduct, safety or service."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "h2",
+            "text": "In this guide"
+          },
+          {
+            "type": "link",
+            "text": "What to report",
+            "href": "#section-0"
+          },
+          {
+            "type": "link",
+            "text": "How to contact us",
+            "href": "#section-1"
+          },
+          {
+            "type": "link",
+            "text": "What to expect",
+            "href": "#section-2"
+          },
+          {
+            "type": "link",
+            "text": "Other routes remain available",
+            "href": "#section-3"
+          },
+          {
+            "type": "link",
+            "text": "Download PDF",
+            "href": "/downloads/raising-concerns.pdf"
+          },
+          {
+            "type": "p",
+            "text": "Published 7 October 2026 · Version 1.0 · TRUSELV LTD"
+          },
+          {
+            "type": "h2",
+            "text": "What to report"
+          },
+          {
+            "type": "p",
+            "text": "You can raise concerns about TruSelv’s conduct, misleading information, privacy, security, accessibility or the way a service is being delivered. Ordinary support requests can use the same contact address."
+          },
+          {
+            "type": "h2",
+            "text": "How to contact us"
+          },
+          {
+            "type": "p",
+            "text": "Email support@truselv.co.uk with a short description, relevant dates and a safe way to contact you. Mark the message “Confidential concern” if appropriate. Do not attach patient records, passwords or sensitive evidence; ask for a secure route first."
+          },
+          {
+            "type": "h2",
+            "text": "What to expect"
+          },
+          {
+            "type": "p",
+            "text": "We will use your report to understand the issue and identify an appropriate response. Confidentiality may have limits where information must be shared to investigate or meet a legal obligation. We cannot promise absolute anonymity."
+          },
+          {
+            "type": "h2",
+            "text": "Other routes remain available"
+          },
+          {
+            "type": "p",
+            "text": "This contact route does not restrict your ability to contact a regulator, obtain independent advice or use your employer’s reporting process. If there is immediate danger or a medical emergency, use the relevant emergency service rather than this inbox."
+          },
+          {
+            "type": "p",
+            "text": "Contact support@truselv.co.uk for questions or an alternative format."
+          },
+          {
+            "type": "link",
+            "text": "support@truselv.co.uk",
+            "href": "mailto:support@truselv.co.uk"
+          }
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "title": "TESS pricing & packages",
+    "description": "Compare TESS Standard, Organisation and Dedicated packages. Book a demo for personal use, managed care or your own server and integration.",
+    "sections": [
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "TESS pricing & packages"
+          },
+          {
+            "type": "h1",
+            "text": "Connection for every setting."
+          },
+          {
+            "type": "p",
+            "text": "From everyday moments at home to a connected organisation. Find the TESS package that fits the people you support."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "For individuals, families and households."
+          },
+          {
+            "type": "h2",
+            "text": "Standard"
+          },
+          {
+            "type": "p",
+            "text": "Personal TESS, made part of your day."
+          },
+          {
+            "type": "p",
+            "text": "Request a quote"
+          },
+          {
+            "type": "link",
+            "text": "Book a demo",
+            "href": "/book-demo?product=TESS&plan=Standard"
+          },
+          {
+            "type": "h3",
+            "text": "What you can expect"
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "The personal TESS experience for everyday use",
+              "Your own private account and preferences",
+              "Guest access for suitable non-personal content",
+              "Communication and accessibility tools",
+              "Family Moments and personal content",
+              "Books, audiobooks and familiar stories",
+              "Music, radio and podcasts",
+              "Games and cognitive activities",
+              "Reminiscence, places and shared discovery",
+              "AI conversation allowance agreed with your plan",
+              "Health and wellbeing content for your release",
+              "TruSelv-maintained layout and safety settings",
+              "Support arrangements confirmed in your quote",
+              "Personal use without a facility portal"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "For care homes, hospitals and care providers."
+          },
+          {
+            "type": "h2",
+            "text": "Organisation"
+          },
+          {
+            "type": "p",
+            "text": "More meaningful moments. One managed service."
+          },
+          {
+            "type": "p",
+            "text": "Request a quote"
+          },
+          {
+            "type": "link",
+            "text": "Book a demo",
+            "href": "/book-demo?product=TESS&plan=Organisation"
+          },
+          {
+            "type": "h3",
+            "text": "What you can expect"
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "TESS engagement tools in a managed care setting",
+              "Facility management portal",
+              "Staff access and role-based permissions",
+              "Wards, units and resident management",
+              "Tablet registration and licence management",
+              "Shared tablets for individual or group sessions",
+              "Resident-assigned tablet options",
+              "Organisation branding and terminology",
+              "Configurable features and home-screen order",
+              "Central configuration publishing",
+              "Activity reporting for local review",
+              "Audit history and device lifecycle controls",
+              "Support request management",
+              "Deployment and usage allowances agreed for your setting"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "For organisations needing their own server and integration."
+          },
+          {
+            "type": "h2",
+            "text": "Dedicated"
+          },
+          {
+            "type": "p",
+            "text": "Your environment. Your connected care."
+          },
+          {
+            "type": "p",
+            "text": "Tailored quote"
+          },
+          {
+            "type": "link",
+            "text": "Book a demo",
+            "href": "/book-demo?product=TESS&plan=Dedicated"
+          },
+          {
+            "type": "h3",
+            "text": "What you can expect"
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Organisation capabilities in a dedicated deployment",
+              "Your own dedicated server environment",
+              "Integration with your agreed systems",
+              "Technical discovery around your workflows",
+              "Hosting and deployment requirements scoped with you",
+              "Agreed data flows and access responsibilities",
+              "Identity and sign-in requirements assessed",
+              "API and data-exchange requirements scoped",
+              "Tailored configuration for your organisation",
+              "Integration testing and acceptance planning",
+              "Agreed rollout and handover plan",
+              "Maintenance and update arrangements defined",
+              "Support and service levels agreed in your contract",
+              "Capacity and usage planned for your deployment"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Content and features depend on the current release, connectivity and applicable content licences. We will confirm paid-plan allowances, support, hardware, VAT and any integration costs in your quote. No unlimited usage is implied."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "image",
+            "src": "/assets/tess-care-session.webp",
+            "alt": "An older person and care worker sharing an activity on TESS"
+          },
+          {
+            "type": "p",
+            "text": "A choice around you"
+          },
+          {
+            "type": "h2",
+            "text": "Start with the person. Build around the setting."
+          },
+          {
+            "type": "p",
+            "text": "Choose Standard for personal use, Organisation for centrally managed care, or Dedicated for your own server and an agreed integration."
+          },
+          {
+            "type": "p",
+            "text": "Your demonstration is a chance to explore the activities, see how accounts work and talk through the right setup."
+          },
+          {
+            "type": "link",
+            "text": "Explore integration options",
+            "href": "/integrations"
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A clearer choice"
+          },
+          {
+            "type": "h2",
+            "text": "Your package questions."
+          },
+          {
+            "type": "faq",
+            "question": "How do Standard and Organisation differ?",
+            "answer": "Standard is personal TESS for an individual or household, using guest access or a private account. Organisation adds central management: staff roles, wards, residents, licensed tablets, configuration and appropriate activity reporting."
+          },
+          {
+            "type": "faq",
+            "question": "What makes Dedicated different?",
+            "answer": "Dedicated includes your own server environment and a scoped integration. We agree the systems, hosting, interfaces, data responsibilities, testing, maintenance and support before deployment."
+          },
+          {
+            "type": "faq",
+            "question": "Why do paid plans say request a quote?",
+            "answer": "Your quote reflects your users, devices, usage allowances, support and deployment needs. Dedicated also includes the agreed server and integration scope. We confirm the price and terms before you decide."
+          },
+          {
+            "type": "faq",
+            "question": "Are tablets included?",
+            "answer": "Hardware is quoted separately unless your proposal explicitly includes it. Tell us about your existing devices or ask us about a suitable tablet setup."
+          },
+          {
+            "type": "faq",
+            "question": "Can I book a demo for any package?",
+            "answer": "Yes. Every package has a demo option, including Standard, Organisation and Dedicated. You can explore TESS and discuss your needs before choosing."
+          },
+          {
+            "type": "faq",
+            "question": "What about Bedbord pricing?",
+            "answer": "Bedbord is quoted separately for your setting, displays, installation and any integration. Select Bedbord on the demo form to discuss your project."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A conversation is a good start"
+          },
+          {
+            "type": "h2",
+            "text": "Let’s find your fit."
+          },
+          {
+            "type": "p",
+            "text": "See TESS in action and talk through the package that works for you."
+          },
+          {
+            "type": "link",
+            "text": "Book a demo",
+            "href": "/book-demo"
+          }
+        ]
+      }
+    ]
+  }
+}

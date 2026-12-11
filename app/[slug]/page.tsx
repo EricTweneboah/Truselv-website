@@ -1,0 +1,22 @@
+import type {Metadata} from 'next';
+import {notFound} from 'next/navigation';
+import {pageContent,slugs} from '@/lib/pages';
+import {ContentPage} from '@/components/content-page';
+import {InquiryPage} from '@/components/inquiry-page';
+import {ResourcesPage} from '@/components/resources-page';
+import {CalculatorPage} from '@/components/calculator-page';
+import {ShopPage} from '@/components/shop-page';
+import {OrderStatusPage} from '@/components/order-status-page';
+
+const extras=['tess-roi-calculator','shop','order-status'];
+export function generateStaticParams(){return [...slugs,...extras].map(slug=>({slug}));}
+export async function generateMetadata({params}:{params:Promise<{slug:string}>}):Promise<Metadata>{const {slug}=await params;const content=pageContent[slug];return {title:content?.title||({'tess-roi-calculator':'TESS engagement calculator','shop':'The TESS tablet','order-status':'Order status'} as Record<string,string>)[slug],description:content?.description||'Explore TruSelv care technology.',alternates:{canonical:`/${slug}`},robots:slug==='shop'||slug==='order-status'?{index:false,follow:true}:undefined};}
+export default async function SlugPage({params}:{params:Promise<{slug:string}>}){const {slug}=await params;
+  if(slug==='book-demo')return <InquiryPage kind="demo"/>;
+  if(slug==='contact')return <InquiryPage kind="contact"/>;
+  if(slug==='resources')return <ResourcesPage/>;
+  if(slug==='roi-calculator'||slug==='tess-roi-calculator')return <CalculatorPage kind={slug==='roi-calculator'?'bedbord':'tess'}/>;
+  if(slug==='shop')return <ShopPage/>;
+  if(slug==='order-status')return <OrderStatusPage/>;
+  const content=pageContent[slug];if(!content)notFound();return <ContentPage slug={slug} page={content}/>;
+}
