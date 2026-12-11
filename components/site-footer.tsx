@@ -50,12 +50,12 @@ const columns = [
 
 export function SiteFooter() {
   return (
-    <footer className="border-t-2 border-[#66bdad] bg-[#f7f3eb] text-[#11283a]">
+    <footer className="border-t-2 border-[#66bdad] bg-[#11283a] text-white">
       <div className="container-wide py-16 lg:py-24">
         <div className="grid gap-14 lg:grid-cols-[1.7fr_3fr] lg:gap-16">
           <div>
             <Link href="/" aria-label="TruSelv home" className="inline-block">
-              <img src="/assets/logo.svg" alt="TruSelv" width="186" height="67" />
+              <img src="/assets/logo.svg" alt="TruSelv" width="186" height="67" className="brightness-0 invert" />
             </Link>
             <p className="mt-11 max-w-sm font-display text-3xl font-semibold leading-tight tracking-tight lg:text-[2.45rem]">
               The person beyond<br />the diagnosis.
@@ -68,7 +68,7 @@ export function SiteFooter() {
                 <ul className="space-y-4">
                   {links.map(([label, href]) => (
                     <li key={label}>
-                      <Link href={href} className="text-base text-[#56697a] transition-colors hover:text-[#175b54] hover:underline">
+                      <Link href={href} className="text-base text-[#c5d5dc] transition-colors hover:text-white hover:underline">
                         {label}
                       </Link>
                     </li>
@@ -79,21 +79,21 @@ export function SiteFooter() {
           </nav>
         </div>
 
-        <div className="mt-20 grid gap-10 border-t border-[#d9d7d0] pt-12 text-[#56697a] md:grid-cols-3 lg:mt-24 lg:gap-16">
+        <div className="mt-20 grid gap-10 border-t border-white/20 pt-12 text-[#c5d5dc] md:grid-cols-3 lg:mt-24 lg:gap-16">
           <div>
-            <h2 className="mb-5 font-display text-lg font-semibold text-[#11283a] lg:text-xl">{siteConfig.legalName}</h2>
+            <h2 className="mb-5 font-display text-lg font-semibold text-white lg:text-xl">{siteConfig.legalName}</h2>
             <p>Registered in {siteConfig.registeredIn}.</p>
             <p>Company number: {siteConfig.companyNumber}</p>
             <p>VAT registration number: {siteConfig.vatNumber}</p>
           </div>
           <div>
-            <h2 className="mb-5 font-display text-lg font-semibold text-[#11283a] lg:text-xl">Registered office</h2>
+            <h2 className="mb-5 font-display text-lg font-semibold text-white lg:text-xl">Registered office</h2>
             <address className="max-w-xs not-italic">{siteConfig.registeredOffice}</address>
           </div>
           <div>
-            <h2 className="mb-5 font-display text-lg font-semibold text-[#11283a] lg:text-xl">Talk to TruSelv</h2>
-            <a className="block hover:text-[#175b54] hover:underline" href={`tel:${siteConfig.phone.replaceAll(' ', '')}`}>{siteConfig.phone}</a>
-            <a className="mt-2 block hover:text-[#175b54] hover:underline" href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>
+            <h2 className="mb-5 font-display text-lg font-semibold text-white lg:text-xl">Talk to TruSelv</h2>
+            <a className="block hover:text-white hover:underline" href={`tel:${siteConfig.phone.replaceAll(' ', '')}`}>{siteConfig.phone}</a>
+            <a className="mt-2 block hover:text-white hover:underline" href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>
           </div>
         </div>
       </div>
