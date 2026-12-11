@@ -57,6 +57,24 @@ test('Resend demo uses fixed support recipient and visitor Reply-To', async t =>
   const data = {kind:'demo',name:'Test Visitor',email:'visitor@example.com',organisation:'Example care',role:'Manager',product:'Bedbord',message:'Please arrange a product demonstration.',privacy:'on',to:'attacker@example.com'};
   assert.deepEqual(await (await api.post('/api/inquiries',data)).json(),{accepted:true});
 });
+
+test('trust requests require a work email and send only the selected framework to support', async t => {
+  let delivered = 0;
+  const api = await fixture(t, base, {RESEND_API_KEY:'secret-email-key',INQUIRY_FROM:'website@truselv.co.uk'}, async (url,options) => {
+    assert.equal(url,'https://api.resend.com/emails');
+    const email=JSON.parse(options.body);
+    assert.deepEqual(email.to,['support@truselv.co.uk']);
+    assert.equal(email.reply_to,'manager@carehome.example');
+    assert.match(email.subject,/Cyber Essentials/);
+    delivered++;
+    return new Response(JSON.stringify({id:'accepted-trust-request'}));
+  });
+  const request={framework:'Cyber Essentials',email:'manager@carehome.example',privacy:'on'};
+  assert.equal((await api.post('/api/trust-request',{...request,email:'person@gmail.com'})).status,422);
+  assert.equal((await api.post('/api/trust-request',{...request,framework:'ISO certified'})).status,422);
+  assert.deepEqual(await (await api.post('/api/trust-request',request)).json(),{accepted:true});
+  assert.equal(delivered,1);
+});
 test('resource access rejects personal email domains and issues a signed access cookie for work email', async t => {
   assert.equal(validWorkEmail('person@gmail.com'),false);
   assert.equal(validWorkEmail('manager@carehome.example'),true);

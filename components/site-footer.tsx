@@ -60,6 +60,9 @@ export function SiteFooter() {
             <p className="mt-11 max-w-sm font-display text-3xl font-semibold leading-tight tracking-tight lg:text-[2.45rem]">
               The person beyond<br />the diagnosis.
             </p>
+            <Link href="/trust" aria-label="Cyber Essentials certification and trust centre" className="mt-7 inline-block rounded-xl bg-white p-2.5 transition-transform hover:-translate-y-0.5">
+              <img src="/assets/cyber-essentials-certified.png" alt="Cyber Essentials Certified" width="84" height="101" className="h-auto w-[84px]" loading="lazy" />
+            </Link>
           </div>
           <nav aria-label="Footer" className="grid grid-cols-2 gap-x-8 gap-y-11 sm:grid-cols-4 lg:gap-x-10">
             {columns.map(({title, links}) => (

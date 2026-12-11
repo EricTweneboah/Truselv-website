@@ -1,7 +1,8 @@
 import {orderWebhook} from './order-emails.mjs';
-import {createResourceAccessToken, hasResourceAccess, validateResourceLead} from './resource-access.mjs';
+import {createResourceAccessToken, hasResourceAccess, validateResourceLead, validWorkEmail} from './resource-access.mjs';
 import {validatePurchaseToken} from './purchase-access.mjs';
 export const SHIPPING_COUNTRIES = ['GB'];
+const TRUST_FRAMEWORKS = new Set(['General trust information','Cyber Essentials','UK GDPR','NHS Data Security and Protection Toolkit','ISO/IEC 27001','Digital Technology Assessment Criteria','DCB0129 and DCB0160']);
 const STRIPE_VERSION = '2026-08-26.dahlia; custom_checkout_payment_form_preview=v1';
 export function validateInquiry(data) {
   if (!data || typeof data !== 'object' || Array.isArray(data)) return 'Invalid request.';
@@ -90,6 +91,19 @@ export function createApi({config, env, fetcher = fetch, rateLimit} = {}) {
           const sent = await response.json();
           if (!sent.id) return json(502, { error: 'Delivery could not be confirmed.' });
           return json(200, { accepted: true });
+        }
+        if (url.pathname === '/api/trust-request' && request.method === 'POST') {
+          if (!inquiriesEnabled) return json(503, {error:'Online requests are temporarily unavailable.'});
+          const data = await bodyJSON(request);
+          if (!data || typeof data !== 'object' || Array.isArray(data) || data.website || !TRUST_FRAMEWORKS.has(data.framework)) return json(422,{error:'Choose a valid topic.'});
+          if (!validWorkEmail(data.email)) return json(422,{error:'Enter a work email address. Personal email services cannot be used.'});
+          if (!['on',true].includes(data.privacy)) return json(422,{error:'Please acknowledge the privacy notice.'});
+          const response = await fetcher('https://api.resend.com/emails', {
+            method:'POST',headers:{Authorization:`Bearer ${env.RESEND_API_KEY}`,'Content-Type':'application/json'},
+            body:JSON.stringify({from:env.INQUIRY_FROM,to:['support@truselv.co.uk'],reply_to:data.email.trim().toLowerCase(),subject:`TruSelv trust information request: ${data.framework}`,text:`Framework: ${data.framework}\n\nWork email: ${data.email.trim().toLowerCase()}\n\nPlease confirm available information and its applicable product and release.`}),signal:AbortSignal.timeout(15000)
+          });
+          if (!response.ok || !(await response.json()).id) return json(502,{error:'The request could not be delivered. Please try again.'});
+          return json(200,{accepted:true});
         }
         if (url.pathname === '/api/resource-access' && request.method === 'GET') {
           return json(200, {allowed:await hasResourceAccess(request, env.RESOURCE_ACCESS_SECRET)});

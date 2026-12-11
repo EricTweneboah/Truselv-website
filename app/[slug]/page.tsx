@@ -7,6 +7,7 @@ import {ResourcesPage} from '@/components/resources-page';
 import {CalculatorPage} from '@/components/calculator-page';
 import {ShopPage} from '@/components/shop-page';
 import {OrderStatusPage} from '@/components/order-status-page';
+import {TrustPage} from '@/components/trust-page';
 
 const extras=['tess-roi-calculator','shop','order-status'];
 export function generateStaticParams(){return [...slugs,...extras].map(slug=>({slug}));}
@@ -18,5 +19,6 @@ export default async function SlugPage({params}:{params:Promise<{slug:string}>})
   if(slug==='roi-calculator'||slug==='tess-roi-calculator')return <CalculatorPage kind={slug==='roi-calculator'?'bedbord':'tess'}/>;
   if(slug==='shop')return <ShopPage/>;
   if(slug==='order-status')return <OrderStatusPage/>;
+  if(slug==='trust')return <TrustPage/>;
   const content=pageContent[slug];if(!content)notFound();return <ContentPage slug={slug} page={content}/>;
 }
