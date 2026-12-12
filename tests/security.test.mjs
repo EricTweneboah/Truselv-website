@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {createApi} from '../api.mjs';
+import {createApi,validateInquiry} from '../api.mjs';
 import config from '../site.config.json' with {type:'json'};
 
 // Malicious inputs must be rejected before a payment or email provider is called.
@@ -24,4 +24,10 @@ test('missing or hostile origin is rejected and local rate limit bounds repeated
   for(let i=0;i<12;i++) assert.equal((await f.api(f.request('{}'))).status,422);
   assert.equal((await f.api(f.request('{}'))).status,429);
   assert.equal(f.calls(),0);
+});
+test('individual TESS demos do not require an organisation; Bedbord demos do',()=>{
+  const data={kind:'demo',name:'Test Visitor',email:'visitor@example.com',role:'Family member / individual',product:'TESS',message:'I would like to see how TESS works at home.',privacy:'on'};
+  assert.equal(validateInquiry(data),null);
+  assert.match(validateInquiry({...data,product:'Bedbord'}),/organisation/);
+  assert.equal(validateInquiry({...data,product:'Bedbord',organisation:'Example care home'}),null);
 });

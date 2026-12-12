@@ -15,7 +15,7 @@ export function validateInquiry(data) {
   for (const field of ['organisation', 'postcode', 'role', 'product', 'topic', 'source']) {
     if (data[field] !== undefined && (typeof data[field] !== 'string' || data[field].length > 200)) return 'An enquiry field is too long.';
   }
-  if (data.kind === 'demo' && (!data.organisation?.trim() || !data.role?.trim() || !['Bedbord', 'TESS', 'Both products'].includes(data.product))) return 'Complete your organisation, role and product.';
+  if (data.kind === 'demo' && (!data.role?.trim() || !['Bedbord', 'TESS', 'Both products'].includes(data.product) || (data.product !== 'TESS' && !data.organisation?.trim()))) return 'Complete your organisation, role and product.';
   return null;
 }
 export function validEmail(value) { return typeof value === 'string' && value.length <= 254 && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value) && !/[\r\n]/.test(value); }
