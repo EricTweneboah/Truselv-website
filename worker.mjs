@@ -10,12 +10,10 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (['/shop', '/shop/', '/shop.html'].includes(url.pathname)) {
-      const invitation = await validatePurchaseToken(env.PURCHASE_LINK_SECRET, url.searchParams.get('invite'));
-      if (!invitation) {
-        const location = new URL('/book-demo', url.origin);
-        location.searchParams.set('purchase', 'demo-first');
-        return Response.redirect(location, 302);
-      }
+      const token = url.searchParams.get('invite');
+      if (!token) return env.ASSETS.fetch(request);
+      const invitation = await validatePurchaseToken(env.PURCHASE_LINK_SECRET, token);
+      if (!invitation) return Response.redirect(new URL('/shop', url.origin), 302);
       const response = await env.ASSETS.fetch(request);
       const headers = new Headers(response.headers);
       headers.set('Cache-Control', 'private, no-store');

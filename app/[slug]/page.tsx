@@ -12,7 +12,7 @@ import {TeamPage} from '@/components/team-page';
 
 const extras=['tess-roi-calculator','shop','order-status'];
 export function generateStaticParams(){return [...slugs,...extras].map(slug=>({slug}));}
-export async function generateMetadata({params}:{params:Promise<{slug:string}>}):Promise<Metadata>{const {slug}=await params;const content=pageContent[slug];return {title:content?.title||({'tess-roi-calculator':'TESS engagement calculator','shop':'The TESS tablet','order-status':'Order status'} as Record<string,string>)[slug],description:content?.description||'Explore TruSelv care technology.',alternates:{canonical:`/${slug}`},robots:slug==='shop'||slug==='order-status'?{index:false,follow:true}:undefined};}
+export async function generateMetadata({params}:{params:Promise<{slug:string}>}):Promise<Metadata>{const {slug}=await params;const content=pageContent[slug];return {title:content?.title||({'tess-roi-calculator':'TESS engagement calculator','shop':'Shop the TESS tablet','order-status':'Order status'} as Record<string,string>)[slug],description:content?.description||(slug==='shop'?'Explore the TESS tablet bundle, price, delivery and ordering steps. Choose your quantity and pay securely online.':'Explore TruSelv care technology.'),alternates:{canonical:`/${slug}`},robots:slug==='order-status'?{index:false,follow:true}:undefined};}
 export default async function SlugPage({params}:{params:Promise<{slug:string}>}){const {slug}=await params;
   if(slug==='book-demo')return <InquiryPage kind="demo"/>;
   if(slug==='contact')return <InquiryPage kind="contact"/>;
