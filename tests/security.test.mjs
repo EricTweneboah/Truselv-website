@@ -25,9 +25,10 @@ test('missing or hostile origin is rejected and local rate limit bounds repeated
   assert.equal((await f.api(f.request('{}'))).status,429);
   assert.equal(f.calls(),0);
 });
-test('individual TESS demos do not require an organisation; Bedbord demos do',()=>{
-  const data={kind:'demo',name:'Test Visitor',email:'visitor@example.com',role:'Family member / individual',product:'TESS',message:'I would like to see how TESS works at home.',privacy:'on'};
-  assert.equal(validateInquiry(data),null);
+test('TESS and Bedbord demos require an organisation',()=>{
+  const data={kind:'demo',name:'Test Visitor',email:'visitor@example.com',role:'Care home manager',product:'TESS',message:'I would like to see how TESS works in our care home.',privacy:'on'};
+  assert.match(validateInquiry(data),/organisation/);
+  assert.equal(validateInquiry({...data,organisation:'Example care home'}),null);
   assert.match(validateInquiry({...data,product:'Bedbord'}),/organisation/);
   assert.equal(validateInquiry({...data,product:'Bedbord',organisation:'Example care home'}),null);
 });

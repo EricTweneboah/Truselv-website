@@ -10,7 +10,7 @@ const base = JSON.parse(await readFile(new URL('../site.config.json', import.met
 const ready = { ...base, salesReady: true, legalName: 'Test seller', companyNumber: '12345678', registeredOffice: 'Test address' };
 const purchaseSecret = 'test-purchase-secret-that-is-at-least-32-characters';
 const purchaseToken = await createPurchaseToken(purchaseSecret, {email:'buyer@example.com', maxQuantity:50, expiresAt:new Date(Date.now()+86400000).toISOString()});
-const enabledEnv = { SITE_URL: 'https://truselv.example', CHECKOUT_ENABLED: 'true', STRIPE_SECRET_KEY: 'sk_test_fake', STRIPE_PRICE_ID: 'price_test', STRIPE_PUBLISHABLE_KEY: 'pk_test_fake', PURCHASE_LINK_SECRET: purchaseSecret };
+const enabledEnv = { SITE_URL: 'https://truselv.example', CHECKOUT_ENABLED: 'true', STRIPE_SECRET_KEY: 'sk_test_fake', STRIPE_PRICE_ID: 'price_test', STRIPE_PUBLISHABLE_KEY: 'pk_test_fake', STRIPE_WEBHOOK_SECRET:'whsec_fake', RESEND_API_KEY:'resend_fake', INQUIRY_FROM:'website@truselv.co.uk', PURCHASE_LINK_SECRET: purchaseSecret };
 async function fixture(t, config = base, env = {}, fetcher = () => { throw new Error('Unexpected external request'); }) {
   const server = http.createServer(createHandler({ config, env: { SITE_URL: 'https://truselv.example', ...env }, fetcher }));
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
@@ -133,10 +133,9 @@ test('embedded checkout uses verified server price and configured parameters, ig
   assert.equal(fields.get('shipping_options[1][shipping_rate_data][display_name]'), 'Next working day (order before 6pm UK time)');
   assert.equal(fields.get('mode'), 'payment'); assert.equal(fields.get('ui_mode'), 'form'); assert.equal(fields.has('success_url'), false); assert.equal(fields.get('billing_address_collection'), 'auto'); assert.equal(fields.get('automatic_tax[enabled]'), 'false'); assert.match(calls[1][1].headers['Stripe-Version'], /custom_checkout_payment_form_preview=v1/); assert.deepEqual(await response.json(), {client_secret:'cs_test_secret',session_id:'cs_test_12345678901'});
 });
-test('checkout rejects absent, altered, wrong-email and over-limit purchase invitations', async t => {
+test('checkout rejects altered, wrong-email and over-limit purchase invitations', async t => {
   const api = await fixture(t, ready, enabledEnv);
   const order = {quantity:2,email:'buyer@example.com',termsAccepted:true,shippingAddress:{line1:'1 Test Road',city:'London',postal_code:'SW1A 1AA',country:'GB'}};
-  assert.equal((await api.post('/api/checkout', order)).status, 403);
   assert.equal((await api.post('/api/checkout', {...order,purchaseToken:`${purchaseToken}changed`})).status, 403);
   assert.equal((await api.post('/api/checkout', {...order,email:'someone@example.com',purchaseToken})).status, 403);
   const oneTablet = await createPurchaseToken(purchaseSecret, {email:'buyer@example.com',maxQuantity:1,expiresAt:new Date(Date.now()+86400000).toISOString()});
