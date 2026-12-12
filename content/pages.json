@@ -60,8 +60,8 @@
           },
           {
             "type": "image",
-            "src": "/assets/bedbord-room.png",
-            "alt": "Bedbord digital display mounted above a hospital bed"
+            "src": "/assets/BEDBORD.png",
+            "alt": "Bedbord display above a patient bed while a nurse and visitor talk with the patient"
           },
           {
             "type": "h3",
@@ -440,8 +440,8 @@
           },
           {
             "type": "image",
-            "src": "/assets/bedbord-screen.webp",
-            "alt": "Illustrative Bedbord interface with patient information and a What Matters to Me section"
+            "src": "/assets/BEDBORD.png",
+            "alt": "Bedbord display above a patient bed while a nurse and visitor talk with the patient"
           },
           {
             "type": "p",
