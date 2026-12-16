@@ -49,13 +49,28 @@ test('checkout stays disabled without explicit complete configuration', async t 
 });
 test('Resend demo uses fixed support recipient and visitor Reply-To', async t => {
   const api = await fixture(t, base, {RESEND_API_KEY:'secret-email-key',INQUIRY_FROM:'website@truselv.co.uk'}, async (url,options) => {
-    assert.equal(url,'https://api.resend.com/emails');
-    const email = JSON.parse(options.body);
-    assert.deepEqual(email.to,['support@truselv.co.uk']); assert.equal(email.reply_to,'visitor@example.com'); assert.match(email.text,/Bedbord/);
-    return new Response(JSON.stringify({id:'accepted-message'}));
+    if(url.startsWith('https://api.resend.com/suppressions/'))return new Response(JSON.stringify({name:'not_found'}),{status:404});
+    assert.equal(url,'https://api.resend.com/emails/batch');
+    const emails = JSON.parse(options.body);
+    assert.equal(emails.length,2);
+    assert.deepEqual(emails[0].to,['support@truselv.co.uk']); assert.equal(emails[0].reply_to,'visitor@example.com'); assert.match(emails[0].text,/Bedbord/);
+    assert.deepEqual(emails[1].to,['visitor@example.com']); assert.equal(emails[1].reply_to,'support@truselv.co.uk'); assert.match(emails[1].text,/No demo time is confirmed yet/);
+    return new Response(JSON.stringify({data:[{id:'support-message'},{id:'visitor-message'}]}));
   });
   const data = {kind:'demo',name:'Test Visitor',email:'visitor@example.com',organisation:'Example care',role:'Manager',product:'Bedbord',message:'Please arrange a product demonstration.',privacy:'on',to:'attacker@example.com'};
-  assert.deepEqual(await (await api.post('/api/inquiries',data)).json(),{accepted:true});
+  assert.deepEqual(await (await api.post('/api/inquiries',data)).json(),{accepted:true,acknowledged:true});
+});
+
+test('suppressed support address prevents false success and sends no acknowledgement', async t => {
+  let sends=0;
+  const api=await fixture(t,base,{RESEND_API_KEY:'secret-email-key',INQUIRY_FROM:'website@truselv.co.uk'},async url=>{
+    if(url.endsWith('/suppressions/support%40truselv.co.uk'))return new Response(JSON.stringify({origin:'bounce'}));
+    sends++;return new Response('{}');
+  });
+  const data={kind:'demo',name:'Test Visitor',email:'visitor@example.com',organisation:'Example care',role:'Manager',product:'TESS',message:'Please arrange a demonstration.',privacy:'on'};
+  const response=await api.post('/api/inquiries',data);
+  assert.equal(response.status,503);
+  assert.equal(sends,0);
 });
 
 test('trust requests require a work email and send only the selected framework to support', async t => {
@@ -177,9 +192,12 @@ test('enquiry validation and provider failure cannot show false success', async 
   assert.notEqual(validateInquiry({ ...data, website: 'spam' }), null);
   assert.notEqual(validateInquiry({ ...data, privacy: false }), null);
   let success = false;
-  const api = await fixture(t, base, { RESEND_API_KEY: 'fake', INQUIRY_FROM: 'website@example.com' }, async () => new Response(JSON.stringify(success ? { id: 'test-message' } : { error: 'failed' }), { status: success ? 200 : 500 }));
+  const api = await fixture(t, base, { RESEND_API_KEY: 'fake', INQUIRY_FROM: 'website@example.com' }, async url => {
+    if(url.includes('/suppressions/'))return new Response('{}',{status:404});
+    return new Response(JSON.stringify(success ? {data:[{id:'support'},{id:'visitor'}]} : { error: 'failed' }), { status: success ? 200 : 500 });
+  });
   assert.equal((await api.post('/api/inquiries', data)).status, 502); success = true;
-  assert.deepEqual(await (await api.post('/api/inquiries', data)).json(), { accepted: true });
+  assert.deepEqual(await (await api.post('/api/inquiries', data)).json(), { accepted: true, acknowledged: true });
 });
 
 test('checkout requires a complete delivery address', async t => {

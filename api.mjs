@@ -81,16 +81,28 @@ export function createApi({config, env, fetcher = fetch, rateLimit} = {}) {
           const data = await bodyJSON(request);
           const invalid = validateInquiry(data);
           if (invalid) return json(422, { error: invalid });
+          const supportAddress = 'support@truselv.co.uk';
+          const suppression = await fetcher(`https://api.resend.com/suppressions/${encodeURIComponent(supportAddress)}`, {
+            headers: { Authorization: `Bearer ${env.RESEND_API_KEY}` }, signal: AbortSignal.timeout(10000)
+          });
+          if (suppression.ok) return json(503, {error:'Online enquiries are temporarily unavailable. Please email TruSelv directly.'});
+          if (suppression.status !== 404) return json(503, {error:'Email delivery could not be verified. Please email TruSelv directly.'});
           const allowed = ['name', 'email', 'organisation', 'postcode', 'role', 'product', 'topic', 'message', 'source'];
           const text = allowed.filter(k => data[k]).map(k => `${k}: ${data[k]}`).join('\n\n');
-          const response = await fetcher('https://api.resend.com/emails', {
+          const acknowledgement = data.kind === 'demo'
+            ? `Hi ${data.name.trim()},\n\nThank you for requesting a TruSelv demonstration of ${data.product}. We have received your request and will reply by email to arrange a suitable time. No demo time is confirmed yet.\n\nIf you need to add anything, reply to this message or email support@truselv.co.uk.\n\nTruSelv`
+            : `Hi ${data.name.trim()},\n\nThank you for contacting TruSelv. We have received your enquiry and will reply by email.\n\nIf you need to add anything, reply to this message or email support@truselv.co.uk.\n\nTruSelv`;
+          const response = await fetcher('https://api.resend.com/emails/batch', {
             method: 'POST', headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
-            body: JSON.stringify({ from: env.INQUIRY_FROM, to: ['support@truselv.co.uk'], reply_to: data.email, subject: `TruSelv ${data.kind} enquiry`, text }), signal: AbortSignal.timeout(15000)
+            body: JSON.stringify([
+              {from:env.INQUIRY_FROM,to:[supportAddress],reply_to:data.email,subject:`TruSelv ${data.kind} enquiry`,text},
+              {from:env.INQUIRY_FROM,to:[data.email],reply_to:supportAddress,subject:data.kind==='demo'?'We received your TruSelv demo request':'We received your TruSelv enquiry',text:acknowledgement}
+            ]), signal: AbortSignal.timeout(15000)
           });
           if (!response.ok) return json(502, { error: 'The enquiry could not be delivered. Please email TruSelv.' });
           const sent = await response.json();
-          if (!sent.id) return json(502, { error: 'Delivery could not be confirmed.' });
-          return json(200, { accepted: true });
+          if (sent.data?.length !== 2 || sent.data.some(item=>!item.id)) return json(502, { error: 'Email acceptance could not be confirmed. Please contact TruSelv.' });
+          return json(200, { accepted: true, acknowledged: true });
         }
         if (url.pathname === '/api/trust-request' && request.method === 'POST') {
           if (!inquiriesEnabled) return json(503, {error:'Online requests are temporarily unavailable.'});
