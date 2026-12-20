@@ -1,8 +1,7 @@
 ﻿'use client';
 
 import Link from 'next/link';
-import {usePathname} from 'next/navigation';
-import {Menu, ArrowUpRight, ChevronDown} from 'lucide-react';
+import {Menu, ChevronDown} from 'lucide-react';
 import {buttonVariants} from '@/components/ui/button';
 import {Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger} from '@/components/ui/sheet';
 import {useState} from 'react';
@@ -16,7 +15,6 @@ const links = [
 
 export function SiteNav() {
   const [open, setOpen] = useState(false);
-  const showPortal = usePathname() === '/tess';
 
   return <header className="glass-nav sticky top-0 z-50 border-b border-border">
     <div className="container-wide flex h-20 items-center justify-between gap-5">
@@ -36,7 +34,6 @@ export function SiteNav() {
         {links.map(([label, url]) => <Link key={url} href={url} className="hover:text-[#267e75]">{label}</Link>)}
       </nav>
       <div className="hidden items-center gap-3 xl:flex">
-        {showPortal && <a className={buttonVariants({variant:'outline', size:'lg', className:'h-12 px-5'})} href="https://tess.truselv.co.uk/login">Portal <ArrowUpRight size={15}/></a>}
         <Link className={buttonVariants({size:'lg', className:'h-12 px-5'})} href="/book-demo">Book a demo</Link>
       </div>
       <div className="xl:hidden">
@@ -48,7 +45,6 @@ export function SiteNav() {
               <Link href="/bedbord" onClick={() => setOpen(false)} className="rounded-lg px-3 py-2 hover:bg-secondary">Bedbord</Link>
               <a href="https://tess.truselv.co.uk" onClick={() => setOpen(false)} className="rounded-lg px-3 py-2 hover:bg-secondary">TESS</a>
               {links.map(([label, url]) => <Link key={url} href={url} onClick={() => setOpen(false)} className="rounded-lg px-3 py-2 hover:bg-secondary">{label}</Link>)}
-              {showPortal && <a href="https://tess.truselv.co.uk/login" onClick={() => setOpen(false)} className="rounded-lg px-3 py-2 hover:bg-secondary">Portal</a>}
               <Link className={buttonVariants({className:'mt-4 h-12'})} href="/book-demo" onClick={() => setOpen(false)}>Book a demo</Link>
             </nav>
           </SheetContent>
