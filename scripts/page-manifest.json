@@ -1,15 +1,15 @@
 {
   "index.html": {
     "title": "The person beyond the diagnosis",
-    "description": "Meet Bedbord and TESS: digital bedside information and meaningful engagement, designed around the person receiving care."
+    "description": "Meet Bedbord, TESS and Kasa Scribe: clearer bedside information, meaningful engagement and clinician-controlled documentation."
   },
   "bedbord.html": {
     "title": "Bedbord \u2014 a clearer, more personal bedside",
     "description": "Explore the digital alternative to bedside whiteboards: clearer information, personal preferences and a practical time-saving calculator."
   },
   "tess.html": {
-    "title": "TESS \u2014 more moments that matter",
-    "description": "Explore TESS communication, games, reminiscence, radio and entertainment, then book a demonstration for your setting."
+    "title": "TESS \u2014 activities, connection and family",
+    "description": "TESS gives carers more ways to engage residents and lets family join activities remotely."
   },
   "book-demo.html": {
     "title": "Book a free product demo",
@@ -112,7 +112,7 @@
     "description": "A clear route for concerns about conduct, safety or service."
   },
   "pricing.html": {
-    "title": "TESS pricing & packages",
-    "description": "Compare TESS Standard, Organisation and Dedicated packages. Book a demo for personal use, managed care or your own server and integration."
+    "title": "Pricing & packages",
+    "description": "Compare Kasa Scribe, TESS and Bedbord packages for clinicians, care homes and hospitals."
   }
 }

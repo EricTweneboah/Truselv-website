@@ -13,5 +13,5 @@ for(const directory of ['assets','downloads','documents']){
 }
 await mkdir(join(target,'js'),{recursive:true});
 await copyFile(join(root,'js/site-config.js'),join(target,'js/site-config.js'));
-for(const file of ['robots.txt','sitemap.xml'])await copyFile(join(root,file),join(target,file));
+for(const file of ['robots.txt','sitemap.xml','llms.txt','favicon.ico','kasa9f4e2a8c1b7d6e3a5f0c8b2d4e6a.txt'])await copyFile(join(root,file),join(target,file));
 console.log('Prepared public Next.js assets.');

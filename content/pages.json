@@ -1,7 +1,7 @@
 {
   "index": {
     "title": "The person beyond the diagnosis",
-    "description": "Meet Bedbord and TESS: digital bedside information and meaningful engagement, designed around the person receiving care.",
+    "description": "Meet Bedbord, TESS and Kasa Scribe: clearer bedside information, meaningful engagement and clinician-controlled documentation.",
     "sections": [
       {
         "id": "",
@@ -35,7 +35,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Two products. One purpose."
+            "text": "Three products. One purpose."
           },
           {
             "type": "h2",
@@ -60,8 +60,8 @@
           },
           {
             "type": "image",
-            "src": "/assets/BEDBORD.png",
-            "alt": "Bedbord display above a patient bed while a nurse and visitor talk with the patient"
+            "src": "/assets/bedbord-room.png",
+            "alt": "Bedbord digital display mounted above a hospital bed"
           },
           {
             "type": "h3",
@@ -80,6 +80,24 @@
             "type": "image",
             "src": "/assets/tess-dashboard-tablet-medical-cart.png",
             "alt": "TESS dashboard displayed on a tablet and a screen mounted on a medical cart"
+          },
+          {
+            "type": "h3",
+            "text": "Kasa Scribe"
+          },
+          {
+            "type": "p",
+            "text": "Spend consultations listening, not typing. Turn clinical conversations into structured notes you review and authorise."
+          },
+          {
+            "type": "link",
+            "text": "Discover Kasa Scribe",
+            "href": "https://kasa.truselv.co.uk"
+          },
+          {
+            "type": "image",
+            "src": "/assets/kasa-scribe-preview.svg",
+            "alt": "Kasa Scribe consultation and structured clinical note preview"
           }
         ]
       },
@@ -245,7 +263,7 @@
           },
           {
             "type": "p",
-            "text": "Let’s explore what Bedbord and TESS could bring to your setting."
+            "text": "Let’s explore what Bedbord, TESS and Kasa Scribe could bring to your setting."
           },
           {
             "type": "link",
@@ -440,8 +458,8 @@
           },
           {
             "type": "image",
-            "src": "/assets/BEDBORD.png",
-            "alt": "Bedbord display above a patient bed while a nurse and visitor talk with the patient"
+            "src": "/assets/bedbord-screen.webp",
+            "alt": "Illustrative Bedbord interface with patient information and a What Matters to Me section"
           },
           {
             "type": "p",
@@ -1195,7 +1213,7 @@
           },
           {
             "type": "p",
-            "text": "Let’s explore what Bedbord and TESS could bring to your setting."
+            "text": "Let’s explore what Bedbord, TESS and Kasa Scribe could bring to your setting."
           },
           {
             "type": "link",
@@ -1383,7 +1401,7 @@
           },
           {
             "type": "p",
-            "text": "Let’s explore what Bedbord and TESS could bring to your setting."
+            "text": "Let’s explore what Bedbord, TESS and Kasa Scribe could bring to your setting."
           },
           {
             "type": "link",
@@ -1616,7 +1634,7 @@
           },
           {
             "type": "p",
-            "text": "Let’s explore what Bedbord and TESS could bring to your setting."
+            "text": "Let’s explore what Bedbord, TESS and Kasa Scribe could bring to your setting."
           },
           {
             "type": "link",
@@ -1765,7 +1783,7 @@
           {
             "type": "faq",
             "question": "Which product should I explore?",
-            "answer": "Bedbord is for bedside information and a more personal alternative to whiteboards. TESS is for tablet-based communication and engagement. A demo can cover either product or both."
+            "answer": "Bedbord is for bedside information and a more personal alternative to whiteboards. TESS is for tablet-based communication and engagement. Kasa Scribe is for AI-assisted clinical documentation, helping clinicians turn consultations into structured notes they review and authorise. A demo can cover any product."
           },
           {
             "type": "faq",
@@ -4430,23 +4448,145 @@
     ]
   },
   "pricing": {
-    "title": "TESS pricing & packages",
-    "description": "Compare TESS Standard, Organisation and Dedicated packages. Book a demo for personal use, managed care or your own server and integration.",
+    "title": "Pricing & packages",
+    "description": "Compare Kasa Scribe, TESS and Bedbord packages for clinicians, care homes and hospitals.",
     "sections": [
       {
         "id": "",
         "blocks": [
           {
             "type": "p",
-            "text": "TESS pricing & packages"
+            "text": "Pricing & packages"
           },
           {
             "type": "h1",
-            "text": "Connection for every setting."
+            "text": "Clarity for every setting."
           },
           {
             "type": "p",
-            "text": "From everyday moments at home to a connected organisation. Find the TESS package that fits the people you support."
+            "text": "From Kasa Scribe for clinicians and clinics to TESS and Bedbord for care settings. Find the package that fits the people you support."
+          }
+        ]
+      },
+      {
+        "id": "",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Kasa Scribe"
+          },
+          {
+            "type": "h2",
+            "text": "Be present with your patient. Leave clinic with notes done."
+          },
+          {
+            "type": "p",
+            "text": "Individual clinician rates and team governance, with your clinical portal at kasa.truselv.co.uk."
+          },
+          {
+            "type": "p",
+            "text": "For an individual clinician getting started."
+          },
+          {
+            "type": "h2",
+            "text": "Free"
+          },
+          {
+            "type": "p",
+            "text": "Try Kasa Scribe in live clinics."
+          },
+          {
+            "type": "p",
+            "text": "£0 / month"
+          },
+          {
+            "type": "link",
+            "text": "View on Kasa Scribe",
+            "href": "https://kasa.truselv.co.uk/pricing"
+          },
+          {
+            "type": "h3",
+            "text": "Included"
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "3 consultations & AI notes per day",
+              "1 custom clinical template",
+              "Live transcription & copy to EPR",
+              "No file uploads or AI paperwork builder"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "For independent clinicians."
+          },
+          {
+            "type": "h2",
+            "text": "Clinician"
+          },
+          {
+            "type": "p",
+            "text": "Independent clinical practice, made calmer."
+          },
+          {
+            "type": "p",
+            "text": "£30 / mo (£20/mo annual)"
+          },
+          {
+            "type": "link",
+            "text": "View on Kasa Scribe",
+            "href": "https://kasa.truselv.co.uk/pricing"
+          },
+          {
+            "type": "h3",
+            "text": "Included"
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Unlimited consultations & AI clinical notes",
+              "Unlimited custom templates & AI paperwork builder",
+              "Upload audio, video & docs to generate notes",
+              "Template Hub publishing & PDF/Word export"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "For clinics coordinating a care team."
+          },
+          {
+            "type": "h2",
+            "text": "Practice Team"
+          },
+          {
+            "type": "p",
+            "text": "Shared governance for clinics."
+          },
+          {
+            "type": "p",
+            "text": "£20 / seat / mo (min. 2 seats)"
+          },
+          {
+            "type": "link",
+            "text": "View on Kasa Scribe",
+            "href": "https://kasa.truselv.co.uk/pricing"
+          },
+          {
+            "type": "h3",
+            "text": "Included"
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Everything in Clinician for every seat",
+              "Centralised billing & shared locked templates",
+              "Free non-clinical admin seats",
+              "Enterprise custom contracts available"
+            ]
           }
         ]
       },
@@ -4663,6 +4803,11 @@
           },
           {
             "type": "faq",
+            "question": "What about Kasa Scribe pricing?",
+            "answer": "Kasa Scribe offers Free (£0 — 3 consultations/day & 1 custom template), Clinician (£30/mo or £20/mo annual — unlimited notes, templates, AI paperwork builder & file uploads), Practice Team (£20/seat/mo or £15/seat/mo annual, min. 2 seats, with free admin seats), and custom Enterprise agreements at kasa.truselv.co.uk/pricing."
+          },
+          {
+            "type": "faq",
             "question": "What about Bedbord pricing?",
             "answer": "Bedbord is quoted separately for your setting, displays, installation and any integration. Select Bedbord on the demo form to discuss your project."
           }
@@ -4681,7 +4826,7 @@
           },
           {
             "type": "p",
-            "text": "See TESS in action and talk through the package that works for you."
+            "text": "See TESS, Bedbord or Kasa Scribe in action and talk through the package that works for you."
           },
           {
             "type": "link",

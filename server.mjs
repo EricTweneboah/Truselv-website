@@ -71,7 +71,7 @@ export function createHandler({ config, env = process.env, fetcher = fetch, root
       if (/^\/[a-zA-Z0-9-]+$/.test(pathname)) {
         try { await stat(resolve(root, '.' + pathname + '.html')); pathname += '.html'; } catch { /* Use the useful 404 below. */ }
       }
-      const permitted = /^\/[a-zA-Z0-9-]+\.html$/.test(pathname) || /^\/(assets|downloads)\/[a-zA-Z0-9_.-]+$/.test(pathname) || /^\/(css\/site\.css|js\/site\.js|robots\.txt|sitemap\.xml)$/.test(pathname) || /^\/documents\/(Bedbord-solution|TruSelv-Investor-ready)\.pdf$/.test(pathname);
+      const permitted = /^\/[a-zA-Z0-9-]+\.html$/.test(pathname) || /^\/(assets|downloads)\/[a-zA-Z0-9_.-]+$/.test(pathname) || /^\/site-build\/assets\/[a-zA-Z0-9_.-]+\.(?:js|css)$/.test(pathname) || /^\/(css\/site\.css|css\/site-minimal\.css|css\/team\.css|css\/tess-spec\.css|css\/facility\.css|js\/site\.js|js\/tess-carousel\.js|js\/tess-home-carousel\.js|js\/tess-roi-calculator\.js|robots\.txt|sitemap\.xml)$/.test(pathname) || /^\/documents\/(Bedbord-solution|TruSelv-Investor-ready)\.pdf$/.test(pathname);
       const path = resolve(root, '.' + pathname);
       if (!permitted || !path.startsWith(resolve(root) + sep)) { res.writeHead(404, { 'Content-Type': MIME['.html'] }); return res.end(await readFile(resolve(root, '404.html'))); }
       let info;

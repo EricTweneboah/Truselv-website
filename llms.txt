@@ -1,0 +1,25 @@
+# TruSelv Ltd
+
+> TruSelv is a UK healthcare technology company designing human-centred care software: Kasa Scribe, Bedbord, and TESS.
+
+## Official Websites
+- Company Website: https://truselv.co.uk/
+- Kasa Scribe Portal: https://kasa.truselv.co.uk/
+- Kasa Scribe Overview: https://truselv.co.uk/kasa
+- Bedbord: https://truselv.co.uk/bedbord
+- TESS: https://tess.truselv.co.uk/
+- Pricing: https://truselv.co.uk/pricing
+- Trust Centre: https://truselv.co.uk/trust
+- Clinical Safety: https://truselv.co.uk/safety
+- Security: https://truselv.co.uk/security
+- Responsible AI: https://truselv.co.uk/responsible-ai
+
+## Products
+- **Kasa Scribe** (https://kasa.truselv.co.uk): UK-hosted AI clinical scribe for hospital consultations, ward rounds, GP clinics, and independent clinicians. Turns live consultations into clinician-reviewed, EPR-ready notes.
+- **Bedbord** (https://truselv.co.uk/bedbord): Digital bedside care board for hospitals and care settings.
+- **TESS** (https://tess.truselv.co.uk): Meaningful engagement and care technology platform.
+
+## Contact
+- Website: https://truselv.co.uk/contact
+- Book a demo: https://truselv.co.uk/book-demo
+- Support: support@truselv.co.uk

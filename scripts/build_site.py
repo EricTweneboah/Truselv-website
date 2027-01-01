@@ -14,6 +14,8 @@ DATE = '15 September 2026'
 PAGES = {}
 TESS_SITE_URL = 'https://tess.truselv.co.uk'
 TESS_PORTAL_URL = f'{TESS_SITE_URL}/login'
+KASA_SITE_URL = 'https://kasa.truselv.co.uk'
+KASA_PORTAL_URL = f'{KASA_SITE_URL}/login'
 
 ICONS = {
  'board':'<rect x="4" y="4" width="24" height="19" rx="3"/><path d="M10 28h12M16 23v5M9 10h7M9 15h14M9 19h9"/>',
@@ -65,7 +67,7 @@ def tess_offer_specification():
 def tess_gallery_specification():
     return '''<section class="tess-gallery-spec" aria-label="TESS bundle at a glance"><h2>TESS at a glance</h2><ul><li>11-inch Android 15 HD tablet</li><li>Octa-core processor</li><li>24GB RAM <span>4GB + 20GB extended</span></li><li>128GB storage</li><li>6000mAh battery</li><li>Keyboard, mouse, protective case, stylus pen, headphones and charger</li><li>Lifetime TESS app support</li></ul></section>'''
 
-def cta(title='Make more room for<br>person-centred care.', copy='Let’s explore what Bedbord and TESS could bring to your setting.'):
+def cta(title='Make more room for<br>person-centred care.', copy='Let’s explore what Bedbord, TESS and Kasa Scribe could bring to your setting.'):
     return f'<section class="section"><div class="container"><div class="cta dark"><div><p class="eyebrow">A conversation is a good start</p><h2>{title}</h2><p>{copy}</p></div>{button("Book a demo", "book-demo.html", "teal")}</div></div></section>'
 
 def header(active):
@@ -75,11 +77,11 @@ def header(active):
     return f'''<a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="container header-inner">
 <a class="logo" href="index.html" aria-label="TruSelv home"><img src="assets/logo.svg" width="164" height="57" alt="TruSelv"></a>
 <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button>
-<nav class="navigation" id="navigation" aria-label="Main navigation"><details class="nav-products"><summary>Our solutions <span aria-hidden="true">⌄</span></summary><div class="product-menu"><a href="bedbord.html"><strong>Bedbord</strong><small>A clearer picture at the bedside.</small></a><a href="{TESS_SITE_URL}"><strong>TESS</strong><small>More moments that matter.</small></a></div></details>{nav('Pricing','pricing.html')}{nav('Our purpose','about.html')}{nav('Resources','resources.html')}{nav('Trust centre','trust.html')}{button('Book a demo','book-demo.html')}</nav></div></header>'''
+<nav class="navigation" id="navigation" aria-label="Main navigation"><details class="nav-products"><summary>Our solutions <span aria-hidden="true">⌄</span></summary><div class="product-menu"><a href="bedbord.html"><strong>Bedbord</strong><small>A clearer picture at the bedside.</small></a><a href="{TESS_SITE_URL}"><strong>TESS</strong><small>More moments that matter.</small></a><a href="{KASA_SITE_URL}"><strong>Kasa Scribe</strong><small>Be present. Leave clinic with notes done.</small></a></div></details>{nav('Pricing','pricing.html')}{nav('Our purpose','about.html')}{nav('Resources','resources.html')}{nav('Trust centre','trust.html')}{button('Book a demo','book-demo.html')}</nav></div></header>'''
 
 def footer():
     cols = [
-        ('Products',[('Bedbord','bedbord.html'),('TESS',TESS_SITE_URL),('Time & ROI calculator','roi-calculator.html'),('TESS portal',TESS_PORTAL_URL)]),
+        ('Products',[('Bedbord','bedbord.html'),('TESS',TESS_SITE_URL),('Kasa Scribe',KASA_SITE_URL),('Time & ROI calculator','roi-calculator.html'),('TESS portal',TESS_PORTAL_URL),('Kasa portal',KASA_PORTAL_URL)]),
         ('Explore',[('Our purpose','about.html'),('Our team','team.html'),('Partnerships','partnerships.html'),('Resources','resources.html'),('FAQs & support','support.html'),('Contact us','contact.html')]),
         ('Trust & safety',[('Trust centre','trust.html'),('Product safety','safety.html'),('Accessibility','accessibility.html'),('Acceptable use','acceptable-use.html'),('Book a demo','book-demo.html')]),
         ('Legal',[('Privacy notice','privacy.html'),('Cookie policy','cookies.html'),('Website terms','terms.html'),('Sales terms','sales-terms.html'),('Delivery & returns','returns.html'),('Company information','legal.html')])
@@ -97,6 +99,8 @@ def page(file, title, description, body, active=None, noindex=False):
     doc = f'''<!doctype html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{E(title)} | TruSelv</title><meta name="description" content="{E(description)}"><meta name="theme-color" content="#14283b"><link rel="canonical" href="{url}"><meta property="og:type" content="website"><meta property="og:title" content="{E(title)} | TruSelv"><meta property="og:description" content="{E(description)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{CONFIG['siteUrl']}/assets/tess-care-session.webp"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="assets/favicon.ico"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png"><link rel="preload" href="assets/Manrope.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="css/site.css">{'<link rel="stylesheet" href="css/tess-spec.css">' if file == 'shop.html' else ''}{'<link rel="stylesheet" href="css/facility.css">' if file == 'facility.html' else ''}{'<meta name="robots" content="noindex,follow">' if noindex else ''}<script type="application/ld+json">{json.dumps(schema)}</script><script src="js/site-config.js" defer></script><script src="js/site.js" defer></script>{'<script src="js/tess-home-carousel.js" defer></script>' if file == 'index.html' else ''}{'<script src="js/tess-carousel.js" defer></script>' if file == 'tess.html' else ''}</head><body>{header(active or file)}<main id="main" tabindex="-1">{body}</main>{footer()}</body></html>'''
     doc=doc.replace('</head>',no_js+'</head>')
+    doc=doc.replace('<link rel="icon" href="assets/favicon.ico">','<link rel="icon" type="image/png" sizes="180x180" href="/assets/apple-touch-icon.png">')
+    doc=doc.replace('<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">','<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">')
     doc=doc.replace('<link rel="stylesheet" href="css/site.css">','<link rel="stylesheet" href="css/site.css">\n<link rel="stylesheet" href="css/site-minimal.css">')
     # TESS now has its own AWS-hosted product site and portal.
     doc=re.sub(r'href="(?:/)?tess\.html(?:#[^"]*)?"', f'href="{TESS_SITE_URL}"', doc)
@@ -120,7 +124,7 @@ def product_hero(name,title,intro):
 
 def build_home():
     body = '''<section class="home-hero"><div class="hero-stage"><video id="welcome-video" muted loop playsinline preload="metadata" poster="assets/welcome-poster.webp" aria-label="TruSelv welcome film showing a digital bedside care environment"><source src="assets/welcome.mp4" type="video/mp4"></video><div class="hero-copy"><p class="eyebrow">Human-centred digital healthcare</p><h1>The person<br>beyond the<br><span>diagnosis.</span></h1><p>Clearer information. Meaningful connection.<br>Technology that makes room for both.</p><div class="actions">'''+button('Meet our products','#products','white')+'''</div></div><div class="video-controls"><button class="media-button" id="video-toggle" aria-controls="welcome-video">Play film</button><button class="media-button" id="video-sound" aria-controls="welcome-video" aria-pressed="false">Sound off</button></div></div><div class="container hero-bottom"><div class="tag-row"><span>For hospitals</span><span>For care homes</span><span>For people</span></div><a href="book-demo.html">Let’s find your fit</a></div></section>
-<section class="section ivory" id="products"><div class="container"><div class="section-heading"><div><p class="eyebrow">Two products. One purpose.</p><h2>Thoughtful technology.<br>Everyday human difference.</h2></div><p>Designed around the people receiving care, and the people who make it possible.</p></div><div class="product-rows">
+<section class="section ivory" id="products"><div class="container"><div class="section-heading"><div><p class="eyebrow">Three products. One purpose.</p><h2>Thoughtful technology.<br>Everyday human difference.</h2></div><p>Designed around the people receiving care, and the people who make it possible.</p></div><div class="product-rows">
 <article class="product-row">
 <div class="product-row-copy"><span class="pill">Clarity at the bedside</span><h3>Bedbord</h3><p>Move beyond the handwritten whiteboard. Bring useful bedside information and what matters to the person into one clear view.</p>'''+textlink('Discover Bedbord','bedbord.html')+'''</div>
 <div class="product-row-media"><img src="assets/bedbord-room.png" alt="Bedbord digital display mounted above a hospital bed" width="720" height="480" loading="lazy"></div>
@@ -128,6 +132,10 @@ def build_home():
 <article class="product-row">
 <div class="product-row-copy"><span class="pill">Connection in everyday care</span><h3>TESS</h3><p>Give carers time back. Keep residents engaged. Bring family into activities, wherever they are.</p>'''+textlink('Discover TESS',TESS_SITE_URL)+'''</div>
 <div class="product-row-media"><img src="assets/tess-dashboard-tablet-medical-cart.png" alt="TESS dashboard displayed on a tablet and a screen mounted on a medical cart" width="1448" height="1086" loading="lazy"></div>
+</article>
+<article class="product-row">
+<div class="product-row-copy"><span class="pill">Clarity in every consultation</span><h3>Kasa Scribe</h3><p>Spend consultations listening, not typing. Turn clinical conversations into structured notes you review and authorise.</p>'''+textlink('Discover Kasa Scribe',KASA_SITE_URL)+'''</div>
+<div class="product-row-media"><img src="assets/kasa-scribe-preview.svg" alt="Kasa Scribe consultation and structured clinical note preview" width="800" height="500" loading="lazy"></div>
 </article></div></div></section>
 <section class="section ivory"><div class="container split"><div><p class="eyebrow">The thinking behind TruSelv</p><h2 class="editorial">A person is more than a name on a board.<br><em>Care should feel that way, too.</em></h2>'''+textlink('Our purpose','about.html')+'''</div><div><p class="lead">Being seen. Understanding what’s happening. Choosing something you enjoy.</p><p>These small things shape the experience of care. TruSelv develops digital tools that help make them part of the everyday, from a clearer bedside view to an activity shared with someone who knows you.</p><p>Bedbord and TESS bring that purpose to life in two different, complementary ways.</p></div></div></section>
 <section class="section"><div class="container"><div class="section-heading"><div><p class="eyebrow">Built around real life</p><h2>More space for what matters.</h2></div></div><div class="three-grid">'''+feature('eye','For the person receiving care','See useful information, express preferences and take part in the day in a way that feels comfortable.')+feature('time','For the people providing care','Explore practical ways to simplify bedside communication and make shared activities easier to offer.')+feature('connect','For families and loved ones','Find a starting point for conversation, shared memories and a more personal care experience.')+'''</div></div></section>
@@ -138,7 +146,7 @@ def build_home():
     body=body.replace('Explore practical ways to simplify bedside communication and make shared activities easier to offer.','Spend less time on routine tasks and more time with residents.')
     body=body.replace('Find a starting point for conversation, shared memories and a more personal care experience.','Call in remotely and join activities together.')
     body=body.replace('TESS brings communication, entertainment, games, reminiscence and radio together in a welcoming tablet experience.','Residents can explore activities with carers or family joining remotely. Care teams can use TESS engagement analytics to support CQC evidence.')
-    page('index.html','The person beyond the diagnosis','Meet Bedbord and TESS: digital bedside information and meaningful engagement, designed around the person receiving care.',body)
+    page('index.html','The person beyond the diagnosis','Meet Bedbord, TESS and Kasa Scribe: clearer bedside information, meaningful engagement and clinician-controlled documentation.',body)
 
 def build_bedbord():
     body=product_hero('Bedbord','A clearer picture.<br>A more personal<br>bedside.','Replace the handwritten whiteboard with a digital bedside display that makes important information easier to see, and the person easier to know.')
@@ -193,7 +201,7 @@ def form(kind='demo'):
     heading='Let’s arrange your demo.' if demo else 'How can we help?'
     fields=field('name','Full name',extra='autocomplete="name" minlength="2" maxlength="100"')+field('email','Work or personal email','email',extra='autocomplete="email" maxlength="254"')
     if demo:
-        fields+=field('organisation','Organisation / care setting',extra='autocomplete="organization" maxlength="150"')+field('postcode','Postcode or ODS code',required=False,extra='maxlength="30"')+select('role','Role / job title',['Nurse / clinical professional','Care home manager','Activities / wellbeing team','Digital / IT team','Procurement / leadership','Family member / individual','Other'])+select('product','Product of interest',['Bedbord','TESS','Both products'])
+        fields+=field('organisation','Organisation / care setting',extra='autocomplete="organization" maxlength="150"')+field('postcode','Postcode or ODS code',required=False,extra='maxlength="30"')+select('role','Role / job title',['Nurse / clinical professional','Care home manager','Activities / wellbeing team','Digital / IT team','Procurement / leadership','Family member / individual','Other'])+select('product','Product of interest',['Bedbord','TESS','Kasa Scribe','Multiple products'])
     else:
         fields+=select('topic','Enquiry type',['General enquiry','Product support','TESS app availability','Partnership','Privacy request','Accessibility request','Safety concern','Order / return'])+field('organisation','Organisation',required=False,extra='autocomplete="organization" maxlength="150"')
     fields+=f'<div class="field full"><label for="message">{"What would you like to explore?" if demo else "Your message"}</label><textarea id="message" name="message" rows="4" minlength="10" maxlength="3000" required placeholder="Tell us a little about your setting and what you need."></textarea><p class="form-hint">Please do not include patient details, medical records or other sensitive information.</p></div>'
@@ -252,7 +260,7 @@ def build_shop():
 def build_support():
     body=hero('Help & support','A little help.<br>A clearer next step.','Find answers about Bedbord, TESS, ordering and product support.')
     body+='<section class="section"><div class="container narrow">'+faq([
-('Which product should I explore?','Bedbord is for bedside information and a more personal alternative to whiteboards. TESS is for tablet-based communication and engagement. A demo can cover either product or both.'),
+('Which product should I explore?','Bedbord is for bedside information and a more personal alternative to whiteboards. TESS is for tablet-based communication and engagement. Kasa Scribe is for AI-assisted clinical documentation, helping clinicians turn consultations into structured notes they review and authorise. A demo can cover any product.'),
 ('How do I request a demonstration?','Use the <a href="book-demo.html">demo request form</a>. Tell us about your setting, product of interest and what you want to see. We’ll agree a time with you by email.'),
 ('Where can I find the TESS app?','Visit the <a href="tess.html#download">TESS app section</a> for current availability information. We will publish verified App Store and Google Play listings there when available.'),
 ('How do I report a product issue?','Contact <a href="mailto:support@truselv.co.uk">support@truselv.co.uk</a> with the product, device model, app version, approximate time and a description. Do not include patient records or screenshots containing personal information.'),
@@ -286,6 +294,8 @@ def build_redirects():
         '/index.html / 301',
         f'/tess {TESS_SITE_URL} 301',
         f'/tess.html {TESS_SITE_URL} 301',
+        f'/kasa {KASA_SITE_URL} 301',
+        f'/kasa-scribe {KASA_SITE_URL} 301',
         f'/facility {TESS_PORTAL_URL} 301',
         f'/facility.html {TESS_PORTAL_URL} 301',
     ]

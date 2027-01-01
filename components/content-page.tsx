@@ -4,7 +4,7 @@ import {Card, CardContent} from '@/components/ui/card';
 import {buttonVariants} from '@/components/ui/button';
 import type {Block,PageContent} from '@/lib/pages';
 
-const imageFor:Record<string,string>={bedbord:'/assets/BEDBORD.png',tess:'/assets/tess-care-session.webp',about:'/assets/tess-care-team.webp',team:'/assets/tess-care-team.webp',partnerships:'/assets/tess-care-ward.webp',trust:'/assets/tess-care-bedside.webp',pricing:'/assets/tess-care-session.webp',sustainability:'/assets/tess-care_home_lifestyle.webp',integrations:'/assets/tess-dashboard-tablet-medical-cart.png'};
+const imageFor:Record<string,string>={bedbord:'/assets/BEDBORD.png',tess:'/assets/tess-care-session.webp',about:'/assets/tess-care-team.webp',team:'/assets/tess-care-team.webp',partnerships:'/assets/tess-care-ward.webp',trust:'/assets/tess-care-bedside.webp',pricing:'/assets/tess-care-session.webp',sustainability:'/assets/tess-care-bedside.webp',integrations:'/assets/tess-dashboard-tablet-medical-cart.png'};
 const referencePages=new Set(['privacy','cookies','terms','sales-terms','returns','acceptable-use','legal','accessibility','security','responsible-ai','code-of-conduct','raising-concerns','safety']);
 const text = (blocks:Block[],type:string)=>blocks.find(b=>b.type===type)?.text || '';
 function Item({block}:{block:Block}){

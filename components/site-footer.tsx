@@ -6,11 +6,12 @@ const columns = [
     title: 'Our solutions',
     links: [
       ['Bedbord', '/bedbord'],
-      ['TESS', '/tess'],
+      ['TESS', 'https://tess.truselv.co.uk'],
+      ['Kasa Scribe', 'https://kasa.truselv.co.uk'],
+      ['Kasa portal', 'https://kasa.truselv.co.uk/login'],
       ['Pricing', '/pricing'],
       ['Integrations', '/integrations'],
       ['Time & ROI calculator', '/roi-calculator'],
-      ['Get the TESS app', 'https://tess.truselv.co.uk'],
     ],
   },
   {
